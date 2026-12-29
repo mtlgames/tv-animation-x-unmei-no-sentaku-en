@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [disc.md](disc.md) | disc layout, `PSY2.D` archive table, first look at the text files | archive verified, text guessed |
+| [disc.md](disc.md) | disc layout, `PSY2.D` loader, EXE/overlay RAM map, `.D` containers, LZSS, free space, built-in Debug MENU | verified (free-space candidates marked guess until write-watched) |
+| [text.md](text.md) | `.MSG` engine (`0_C.MSG`, `2_T.MSG`), Staff Roll credits (`1_PFS.B` + `0_SR00.D`), Memory Card save title, fonts (`0_CS00.D#55`, `2_TEACH.D#51`) | verified |
+| [graphics.md](graphics.md) | full Phase-1 graphics-text survey (236 live JP TIMs, duplicate map, all 270 `GP*.D` & 465 stage TIMs audited) | verified (`4_P*.D` / `2_PM*.H` confirmed in Phase 2/8 emulator tour) |
+| [media.md](media.md) | STR movies (`OP`, `ED_1`, `ED_2` voiced endings), XA audio banks (`*.XA`/`*.XCH`), prior-work research | verified |

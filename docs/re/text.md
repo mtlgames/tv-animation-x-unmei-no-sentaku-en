@@ -1,0 +1,91 @@
+# Text engines, encoding, pointers, and fonts
+
+All findings below are **verified** by MIPS disassembly and decoded-glyph rendering unless marked **guess**.
+
+## Overview
+There are **4 text sources** in the game (besides bitmap TIM graphics in `docs/re/graphics.md`):
+1. **`0_C.MSG`** — 64 character special-move names (Character Select / Command display, drawn by `1_PFS.B`).
+2. **`2_T.MSG`** — 24 tutorial instruction strings (Introduction / Tutorial mode, drawn by `1_PFM.B`).
+3. **`1_PFS.B` Staff Roll table** — 415 credit lines (312 non-empty: 200 JP-only, 96 mixed, 16 EN-only) drawn with `0_SR00.D`'s 6 font TIMs.
+4. **`1_PFS.B` Memory Card Save Title** — 1 Shift-JIS string (`+0x7A0`, RAM `0x8009CCC0`).
+
+**Verified absent:**
+- Zero PS1 BIOS kanji font calls (`Krom2RawAdd`, `B0:51h`/`B0:53h`) in `SLPS_034.59`. **verified** (instruction scan).
+- Zero Shift-JIS text in `SLPS_034.59`, `1_PFM.B`, `1_PFR.B`, `1_P*_*.B`, `1_WLD*.B`, `*.PRM`, `*.DAT`, `*.H`, `*.M`, `*.MT`, `*.HD`. **verified** (full archive scan).
+- `0_FONT.TIM` (16×16 older font, missing 11 glyphs at the end) and `2_FONT.TIM` (exact pixel/CLUT duplicate of `0_CS00.D` TIM#55 at VRAM `896,256`) are **never loaded by any code** in the EXE or overlays. **verified** (case-insensitive string scan across EXE and all 791 archive files).
+
+---
+
+## 1. Shared `.MSG` engine (`0_C.MSG` and `2_T.MSG`)
+
+### Binary format (identical for `0_C.MSG` and `2_T.MSG`)
+- Offset `0x0000`: `u16 count` (`0x0040` = 64 in `0_C.MSG`; `0x0018` = 24 in `2_T.MSG`).
+- Offset `0x0002`: `u16 offsets[count]` — byte offsets **relative to file offset `0x0002`** (`ptr = data + 2 + offsets[id]`).
+- String body at `data + 2 + offsets[id]`: sequence of `u16` glyph cell indices terminated by **`0xFFFF`**.
+- **Control codes:** **None.** Every `u16 != 0xFFFF` is drawn directly as a font cell index (`row = code / cols`, `col = code % cols`). **verified** (disassembly of `0x80019E64` and rendering all 64 + 24 strings).
+
+### Code in `SLPS_034.59`
+- **`msg_init(void *msg_buf)` at `0x80019E48`:**
+  - `*(u16*)0x800233F0 = *(u16*)msg_buf` (string count).
+  - `*(void**)0x800233F4 = msg_buf + 2` (offset table base).
+  - Called from exactly 2 sites: `1_PFS.B` `0x800A15CC` (for `0_C.MSG`) and `1_PFM.B` `0x800E13CC` (for `2_T.MSG`). **verified** (xref).
+- **Font descriptor struct at `0x800203F0`:**
+  - `+0x00`: `u16 cell_w` (glyph width AND x-advance in pixels)
+  - `+0x02`: `u16 cell_h` (glyph height in pixels)
+  - `+0x04`: `u16 tpage` (PS1 GPU texture page)
+  - `+0x06`: `u16 clut` (PS1 GPU CLUT ID)
+  - `+0x09..+0x0B`: `u8 r, g, b` (SPRT vertex tint, neutral `0x80`)
+- **`msg_draw(ot, prim_buf, x, y, string_id)` at `0x80019E64..0x8001A0D4`:**
+  - Bounds-checks `string_id < *(u16*)0x800233F0`.
+  - Computes `cols = 256 / cell_w`.
+  - Loops `code = *(u16*)ptr` until `0xFFFF`:
+    - `row = code / cols`, `col = code % cols`, `u = col * cell_w`, `v = row * cell_h`.
+    - Emits a `0x14`-byte `SPRT` packet (`SetSprt` at `0x8005BD44`) at `(x, y)` with `(u, v, cell_w, cell_h, clut, r, g, b)`.
+    - Advances `x += cell_w` (`0x8001A03C`).
+  - Appends a `0x0C`-byte `DR_TPAGE` packet (`0xE1000200 | (tpage & 0x9FF)`).
+  - Called from: `1_PFS.B` `0x800B103C`, `0x800B1138`, `0x800B11F0` (Character Select move lists) and `1_PFM.B` `0x800E2050` (Tutorial text). **verified** (disassembly + xref).
+
+### `0_C.MSG` details
+- **File size:** 2,048 B (1 sector); used bytes `0x000..0x3B6` (950 B); **1,098 B free** in place.
+- **Strings:** 64 special move names (`00: なし`, `01: 投げ`, `02: エナジーヒート`, ..., `63: 暗黒拳`), length 1–12 glyphs.
+- **Font:** `0_CS00.D` TIM#55 (4bpp, 256×256, VRAM `(960, 256)`, CLUT `(640, 477)` -> `tpage = 0x1F`, `clut = 0x7768`).
+- **Grid:** `18×18` px cells, `cols = 256 // 18 = 14`, `14×14 = 196` cells (`0x00..0xC3`).
+- **Used glyph range:** `0x00..0xBC` (189 cells, kanji + katakana + minimal hiragana; **no Latin letters**). Cells `0xBD..0xC3` (7 cells) are empty.
+- **Setup site:** `1_PFS.B` `0x800A15D4..0x800A15F4` writes `cell_w = 18`, `cell_h = 18`, `tpage = 0x1F`, `clut = 0x7768`.
+- **Phase 5 English strategy:** Replace `0_CS00.D` TIM#55 glyphs with an English proportional/half-width font (e.g. 9×18 or 8×18 / VWF width table) and hook `msg_draw` (`0x80019E64`) to advance `x` by each glyph's width (and use narrower `SPRT` width) so full English move names fit comfortably without abbreviation.
+
+### `2_T.MSG` details
+- **File size:** 2,048 B (1 sector); used bytes `0x000..0x1CC` (460 B); **1,588 B free** in place.
+- **Strings:** 24 tutorial lines (`00: メニューを選んでください`, ..., `23: を連打します`), length 2–16 glyphs. Note that lines `02..09`, `14..23` are fragments placed adjacent to PS1 button-icon sprites drawn from `2_TEACH.D` (`1_PFM.B` callers of `0x800E2010` pass explicit `(x, y)` coordinates).
+- **Font:** `2_TEACH.D` TIM#51 (4bpp, 256×256, VRAM `(832, 0)`, CLUT `(816, 255)` -> `tpage = 0x0D`, `clut = 0x3FF3`).
+- **Grid:** `12×12` px cells, `cols = 256 // 12 = 21`, `21×21 = 441` cells (`0x000..0x1B8`).
+- **Used glyph range:** `0x025..0x151` (82 unique codes). **Already contains `0-9` and uppercase `A-Z`** at the top left (rows 0–2, cols 0–15), hiragana/katakana below, kanji + `□○△×` in cols 16–20.
+- **Setup site:** `1_PFM.B` `0x800E13D4..0x800E1404` writes `cell_w = 12`, `cell_h = 12`, `tpage = 0x0D`, `clut = 0x3FF3`, `rgb = 0x80`.
+- **Phase 5 English strategy:** Add lowercase `a-z` + punctuation to `2_TEACH.D` TIM#51 (plenty of empty/freed JP cells!) and share the VWF/narrow-advance hook in `msg_draw` (`0x80019E64`) so English tutorial explanations fit cleanly alongside the button icons.
+
+---
+
+## 2. Staff Roll (Credits) engine (`1_PFS.B` + `0_SR00.D`)
+
+- **Loader & controller:** `1_PFS.B` `0x800A62DC..0x800A6708` loads `@0:sr00.d` (6 font TIMs) and `@0:sr0%x.d` (sepia character stills).
+- **Line drawer:** `1_PFS.B` `0x800B5908..0x800B5CA0`.
+- **Pointer table:** `0x800C56E0` (file offset `0x291C0` in `1_PFS.B`), **415 (`0x19F`) `u32` pointers** into the string pool at **`0x800C2FFC..0x800C56DE`** (file `0x26ADC..0x291BE`, 9,954 bytes).
+  - Breakdown: 103 empty lines, 200 JP-only lines, 96 mixed lines, 16 EN-only lines (312 non-empty).
+  - Cast/staff entries alternate an uppercase romaji/English line (e.g. `KAMUI SHIROU <tab> KENICHI SUZUMURA`) with a kanji line (`司狼 神威 <tab> 鈴村 健一`), followed by Japanese production roles/company credits.
+- **Encoding:** signed 16-bit (`s16`) stream per line:
+  - **`-1` (`0xFFFF`)**: end of line.
+  - **`-2` (`0xFFFE`)**: column tab — sets `x = 0` (lines start at `x = -300` = `-0x12C` relative to screen center; 2-column role / name layout).
+  - **`0..999`**: 24×24 large glyph from `0_SR00.D` TIMs `0..5` (10×10 = 100 glyphs per 240×240 TIM; `page = code // 100`, `row = (code % 100) // 10`, `col = code % 10`; VRAM X = `640 + page*64`, CLUT `0x3C28 + (page << 6)`). Already contains 24×24 uppercase `A-Z` and `0-9` in `SR00#02` and `SR00#04`!
+  - **`1000..1999`**: 14×14 small ASCII glyph in `0_SR00.D` TIM#00 bottom area (`v = 0xC0 + row*14`, `u = col*14`, 17 cols/row, `y_offset = +24`, `tpage = 0x4F`, `clut = 0x3D68`). Codes `1000..1025` = `A..Z`, `1033` = space.
+  - **`>= 2000`**: 14×20 small digits in `0_SR00.D` TIM#00 (`v = 0xDC`, `u = (code - 2000)*14`, `y_offset = +4`).
+- **Phase 6/7 English strategy (D3: Credits in English):** Translate all Japanese credit lines into English using the existing 24×24 and 14×14 Latin glyphs in `0_SR00.D` (and add lowercase or punctuation if desired), repacking into the 9,954-byte pool inside `1_PFS.B`.
+
+---
+
+## 3. Memory Card Save Title (`1_PFS.B`)
+
+- **Save filename:** `BISLPS-03459` at `1_PFS.B` `+0x7EC` (RAM `0x8009CD0C`) — **DO NOT MODIFY** (must match disc product code).
+- **Save title (Shift-JIS):** `1_PFS.B` `+0x7A0` (RAM `0x8009CCC0`):
+  - Original: `Ｘ　ＴＶ　ａｎｉｍａｔｉｏｎ　エックス　運命の選択` (48 bytes Shift-JIS + NUL).
+  - PS1 Memory Card header title field accepts up to 64 bytes of Shift-JIS (e.g. fullwidth `Ｘ：　Ｕｎｍｅｉ　ｎｏ　Ｓｅｎｔａｋｕ` or `Ｘ：　Ｔｈｅ　Ｓｅｌｅｃｔｉｏｎ　ｏｆ　ｔｈｅ　Ｄｅｓｔｉｎｙ` — check exact byte length & copy size in `1_PFS.B` before editing).
+- **Save icon:** `0_ICON.D` (3 animated 16×16 4bpp TIMs of the red `X` logo; no Japanese text).

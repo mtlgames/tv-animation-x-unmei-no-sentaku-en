@@ -5,3 +5,4 @@ One line each: the reference file it belongs in, then the fact.
 - `setup.md`: `setup_repo.py --rom X.cue` hashes only the cue; list the track .bin files in `rom.sha1` by hand, or a wrong dump passes.
 - `setup.md`: PCSX-Redux's window ignores a tap from `orca computer press-key` (too short). WM_KEYDOWN, 400 ms, WM_KEYUP posted to the window registers, without focus.
 - `platform-ps1.md`: some TIMs carry VRAM coordinates past 512 lines (y 316, height 480) that the game overrides: validate a TIM by its block sizes, not its VRAM bounds.
+- `platform-ps1.md`: `faster_whisper.WhisperModel.transcribe(wav_path)` fails with `TypeError: av.open() got an unexpected keyword argument 'metadata_errors'` on older PyAV; load the WAV with `wave` + `numpy` as a 16 kHz `float32` array and pass the array directly.
