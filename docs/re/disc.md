@@ -25,6 +25,10 @@
 
 ## Text and pictures (first look: **guess** unless marked)
 Most text is drawn as pictures: uncompressed TIMs, several back to back in one `.D` file (`tools/tim.py` lists them and writes PNGs).
+Every `.D`, `.DT` and `.TIM` file holding a TIM is TIMs plus under 2 KB of other bytes, so nothing big hides in them. **verified** (count).
+Survey groups by TIM count: `P*.D` 4,476 (character textures), `G??.DT` 468 (stages), `GP*.D` 270, `GC*.D` 286, `G*.D` 199, `LD*.D` 182,
+`OP*.D` 138, `BTL.D` 117, `CS*.D` 93, `TEACH.D` 81, `CL*.D` 74, `TT*.D` 73, `SCR.D` 59, `SR*.D` 50, `COM.D` 48, `CFACE.D` 44, `OPTN.D` 40,
+`MCMSG.D` 26, `CNAME.D` 22, `ASAVE.D` 19, `RESLT.D` 12, `OB*.TIM` 12, `E*.TIM` 11, `JYU*.D` 10, `PMENU.D` 7, and single ones.
 - `FONT.TIM` (one in dir 0, one in dir 2, not identical): 4bpp 256x256, 16x16 cells. The dir 0 one holds move-name kanji, then katakana
   from cell 0x60 (ァ), last glyph ヴ at 0xB1. No Latin letters; cells from 0xB2 on are empty. **verified** (rendered).
 - `C.MSG`, `T.MSG`: u16 byte-offset table, then strings of u16 codes ending in 0xFFFF; probably code = font cell, i.e. move names.
