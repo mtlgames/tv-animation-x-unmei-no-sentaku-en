@@ -1,2 +1,4 @@
-# Cold boot with no input: logos, then the opening movie or title. Smoke only needs a non-flat picture.
-1500 -
+# Cold boot: Bandai logo, opening movie, Start skips the movie, title screen
+2400 -
+20 start
+900 -
