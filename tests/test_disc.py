@@ -8,6 +8,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT))
 import build
 
+sys.path.append(str(ROOT / "tools"))
+import archive
+
 TRACKS = sorted((ROOT / "rom").glob("*(Track ?).bin"))
 
 
@@ -22,5 +25,10 @@ def test_identity():
                 with open(track, "rb") as old:
                     while chunk := old.read(1 << 24):
                         assert new.read(len(chunk)) == chunk, f"{track.name} differs before {old.tell():#x}"
+        # the archive's files cover PSY2.D end to end, in order
+        tree = ROOT / "work/disc-identity/tree"
+        entries = archive.files(tree)
+        assert len(entries) == 791
+        assert b"".join(body for _, _, body in entries) == (tree / archive.ARC).read_bytes()
     finally:
         out.unlink(missing_ok=True)
