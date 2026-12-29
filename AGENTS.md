@@ -13,7 +13,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Paths
 - Original disc: `rom/*.cue` + 2 tracks (gitignored; SHA-1s in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked by each build into `work/disc-<name>/tree`.
-- Emulator: this repo's own copy in `tools/pcsx/` (PCSX-Redux QA fork qa-3; version and URL in its `SOURCE.txt`; gitignored), BIOS `tools/bios/scph5500.bin`. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
+- Emulator: this repo's own copy in `tools/pcsx/` (PCSX-Redux QA fork qa-3; version and URL in its `SOURCE.txt`; gitignored), BIOS `tools/bios/scph5500.bin`, settings that took keyboard input in `tools/emu-config/pcsx/` (copy `pcsx.json` beside the exe; its Bios path is absolute). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
 - Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
