@@ -25,7 +25,7 @@
 
 ## Text and pictures (first look: **guess** unless marked)
 Most text is drawn as pictures: uncompressed TIMs, several back to back in one `.D` file (`tools/tim.py` lists them and writes PNGs).
-Every `.D`, `.DT` and `.TIM` file holding a TIM is TIMs plus under 2 KB of other bytes, so nothing big hides in them. **verified** (count).
+Every `.D`, `.DT` and `.TIM` file holding a TIM is TIMs plus at most 2,072 other bytes (mostly sector padding), so nothing big hides in them. **verified** (count).
 Survey groups by TIM count: `P*.D` 4,476 (character textures), `G??.DT` 468 (stages), `GP*.D` 270, `GC*.D` 286, `G*.D` 199, `LD*.D` 182,
 `OP*.D` 138, `BTL.D` 117, `CS*.D` 93, `TEACH.D` 81, `CL*.D` 74, `TT*.D` 73, `SCR.D` 59, `SR*.D` 50, `COM.D` 48, `CFACE.D` 44, `OPTN.D` 40,
 `MCMSG.D` 26, `CNAME.D` 22, `ASAVE.D` 19, `RESLT.D` 12, `OB*.TIM` 12, `E*.TIM` 11, `JYU*.D` 10, `PMENU.D` 7, and single ones.
