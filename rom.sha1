@@ -1,2 +1,4 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+ca404b17a7c9d670bc7e13980ab1dd8f49e0832e  rom/TV Animation X - Unmei no Sentaku (Japan).cue
+c62b67ead09ee3e8702ceea31cfdcb5f355cf10a  rom/TV Animation X - Unmei no Sentaku (Japan) (Track 1).bin
+db68bf3349ece8300d06e45037431773edd5ae25  rom/TV Animation X - Unmei no Sentaku (Japan) (Track 2).bin

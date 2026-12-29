@@ -1,0 +1,2 @@
+# Cold boot with no input: logos, then the opening movie or title. Smoke only needs a non-flat picture.
+1500 -
