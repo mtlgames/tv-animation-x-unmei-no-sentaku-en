@@ -332,7 +332,25 @@ def insert(assets):
     done |= gfx_lists.insert(paths, english, store)
     if missing := {k for k in english if k[0] in "GL"} - done:
         raise ValueError(f"not drawn: {sorted(missing)}")
+    compare(done)
     return done
+
+
+def inventory():
+    """Every id docs/re/graphics_ids.txt lists, so a row deleted from script/ can't go unnoticed."""
+    out = set()
+    for line in (ROOT / "docs/re/graphics_ids.txt").read_text(encoding="utf8").splitlines():
+        if line and not line.startswith("#"):
+            head, *ids = line.split()
+            out |= {f"{head}:{i}" if head.startswith("L:") else f"G:{head}#{i}" for i in ids}
+    return out
+
+
+def compare(done):
+    if lost := inventory() - done:
+        raise ValueError(f"in the survey but not drawn: {sorted(lost)}")
+    if new := done - inventory():
+        raise ValueError(f"add to docs/re/graphics_ids.txt: {sorted(new)}")
 
 
 def preview(out):
@@ -369,7 +387,8 @@ def preview(out):
             sheet.paste(im, (x, y))
             x, tall = x + im.width + 8, max(tall, im.height)
         sheet.crop((0, 0, sheet.width, y + tall)).save(out / f"{name[:-2]}.png")
-    print(f"{len(done)} pictures in {out}")
+    fields = sum(k.startswith("L:") for k in done)
+    print(f"{len(done) - fields} labels and 11 command lists ({fields} text fields) redrawn in {out}")
 
 
 if __name__ == "__main__":

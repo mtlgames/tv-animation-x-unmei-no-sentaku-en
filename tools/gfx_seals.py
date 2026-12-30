@@ -152,5 +152,5 @@ def insert(packs, english, store, pfs):
             box = slice(y, y + h), slice(x, x + w)
             if touched[box].any():
                 store(tims[n], out[box], touched[box])
-        done.add(f"G:{pack}#10")
+                done.add(f"G:{pack}#{n:02d}")
     return done

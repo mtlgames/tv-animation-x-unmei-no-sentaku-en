@@ -11,3 +11,5 @@ One line each: the reference file it belongs in, then the fact.
 - `platform-ps1.md`: some TIMs carry VRAM coordinates past 512 lines (y 316, height 480) that the game overrides: validate a TIM by its block sizes, not its VRAM bounds.
 - `platform-ps1.md` — Check the records after the last named archive member. In SLPS-03459 the end sector belongs to a blank directory-4 record and the following 0xFF terminator holds zero.
 - `platform-ps1.md`: `faster_whisper.WhisperModel.transcribe(wav_path)` fails with `TypeError: av.open() got an unexpected keyword argument 'metadata_errors'` on older PyAV; load the WAV with `wave` + `numpy` as a 16 kHz `float32` array and pass the array directly.
+- `translation.md` §Story pass: `qa_gate.py check` compares the manifest with the saved chapter files only, so a script edited after the review still passes. Regenerate the chapters into a temp dir in `batches.py lint` and compare those hashes with the manifest.
+- `graphics.md`: a redraw tool that checks "every row in the TSV was drawn" passes when a row is deleted. Keep an id inventory taken from the survey and compare against that.

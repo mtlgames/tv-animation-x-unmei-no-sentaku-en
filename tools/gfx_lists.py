@@ -11,6 +11,8 @@ NAMES = [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]  # list -> G:0_CS00.D#.. ro
 HEAVEN = {0, 1, 2, 3, 4, 10}
 TITLE = {True: (312, 40, 614, 134), False: (18, 42, 376, 134)}
 MOTIF = {True: (26, 22, 114, 160), False: (518, 22, 616, 131)}
+COVERED = {2, 3, 6, 8, 10}  # these fighters stand in front of the emblem: the English goes level, on bare backdrop
+LEVEL = {True: (340, 47, 466, 71), False: (176, 47, 300, 71)}
 LABEL = (20, 138, 113, 164)
 PLATE = (62, 209)
 
@@ -89,7 +91,7 @@ def motifs(images, english):
             gone = near >= 5  # majority of the 3x3 around it: no specks either way
             part = np.where(gone[..., None], base, part)
             bare = (np.abs(part - base).max(2) < 14)[..., None]
-            images[c][y0:y1, x0:x1] = np.where(bare, part + 58 * m, part)
+            images[c][y0:y1, x0:x1] = np.where(bare, part + 58 * m, part) if c not in COVERED else part
 
 
 def label_mask(img):
@@ -129,6 +131,7 @@ def heading(img, heaven, name, techniques):
 
 
 def insert(paths, english, store):
+    from gfx import layout
     images, files = {}, {}
     for c in range(11):
         path = paths[f"0_GP{c:X}00.D"]
@@ -142,6 +145,10 @@ def insert(paths, english, store):
     for c, img in images.items():
         rows = lines(before[c])
         heading(img, c in HEAVEN, english[f"G:0_CS00.D#{NAMES[c]}"], english["H:techniques"])
+        if c in COVERED:
+            x0, y0, x1, y1 = LEVEL[c in HEAVEN]
+            word = english["H:heaven" if c in HEAVEN else "H:earth"].upper()
+            img[y0:y1, x0:x1] += 58 * layout((y1 - y0, x1 - x0), word, "italic", 30)[..., None]
         top = rows[0][0]
         for key, box in (("H:command", (272, top - 22, 400, top - 1)), ("H:gauge", (460, top - 22, 590, top - 1))):
             x0, y0, x1, y1 = box

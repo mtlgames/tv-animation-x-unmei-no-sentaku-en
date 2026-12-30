@@ -27,6 +27,16 @@ def test_text_that_cannot_fit_is_refused():
         gfx.layout((22, 46), "a note far too long for the cell", "narrow", 14)
 
 
+def test_a_deleted_picture_row_is_noticed():
+    """The drawer only knew the rows still in script/, so a deleted one left its Japanese picture and passed."""
+    ids = gfx.inventory()
+    assert {k for k in gfx.rows() if k[0] in "GL"} <= ids
+    gfx.compare(ids)
+    for lost in ("G:0_TT01.D#31", "L:0:01:name"):
+        with pytest.raises(ValueError, match=lost):
+            gfx.compare(ids - {lost})
+
+
 def test_only_credits_can_be_merged():
     assert english.columns({"id": "S:0001", "jp": "名前", "en": english.MERGED}) == []
     with pytest.raises(ValueError):

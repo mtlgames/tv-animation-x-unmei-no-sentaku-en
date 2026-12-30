@@ -23,8 +23,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/check.py` passed 19 tests. `build/x_en.cue` cold-booted to the title. Its BIN matched `build/markers.bin` (SHA-1 `3f41a0456202889685a029909036bf0f0cfce147`). The earlier `work/states/` files still have original code and VRAM. Regenerate states on the new build before using them.
   - Phase 6 (translate) passed 2026-12-30:
     - `python -X utf8 tools/batches.py lint`: 881 entries (moves, tutorial, staff roll, save title, picture labels, command lists, 21 movie subtitles in `script/fmv.tsv`), 0 problems. `tools/markers.py english`: 0 width problems.
-    - `python -X utf8 tools/gfx.py` redraws all 436 pictures into `work/gfx/` (see `docs/re/graphics.md`). Checked by eye on the before/after sheets only, not yet in the game.
+    - `lint` also fails when a chapter's text differs from what the story pass read: after a script edit, run `batches.py chapters`, `qa_gate.py init`, and review the changed chapters again.
+    - `python -X utf8 tools/gfx.py` redraws all 237 pictures into `work/gfx/` and fails if an id in `docs/re/graphics_ids.txt` is missing (see `docs/re/graphics.md`). Checked by eye on the before/after sheets only, not yet in the game.
     - Codex reviewed all four chapters for accuracy, then again as a story pass: every chapter `ok`, Minors fixed or waived in `docs/polish.md`.
+    - The phase review's findings are fixed: "TV" in the staff roll's copyright notice, Korean staff names given name first, the two checks above, and whole HEAVEN / EARTH emblems on five command lists. `F:2:09` has speaker `?` (Fuma or Kamui).
 - **Next:** Phase 7.
   1. Make English the default in `build.py` (now `--english`) and call `gfx.insert(assets)` there, after `english.insert`. `gfx.insert` also edits the `1_PFS.B` sprite table.
   2. Draw the `script/fmv.tsv` subtitles at runtime from a hook in the movie player (`docs/re/media.md`): white, 2 px dark outline, no box, 2 lines of 40.

@@ -11,7 +11,8 @@
                                                           (default: the work/review/ one FILE is named after, as
                                                           fix_b012.tsv for b012.txt; `--since none` turns it off)
     python -X utf8 tools/batches.py lint                  whole script: check, and every JP line has English or a
-                                                          script/keep_jp.txt line "id reason" (the one-command check)
+                                                          script/keep_jp.txt line "id reason" (the one-command check);
+                                                          fails too when a chapter changed since its story pass
     python -X utf8 tools/batches.py pairs bNNN ... --out FILE [--lang2 FIELD]   reviewer pairs file, +-2 context lines;
                                                           --lang2 also lists each entry's FIELD (the existing translation)
     python -X utf8 tools/batches.py chapters [--synopsis docs/synopsis.md] [--out work/qa/story/chapters]
@@ -29,6 +30,7 @@ import hashlib
 import json
 import re
 import sys
+import tempfile
 from collections import Counter
 from pathlib import Path
 
@@ -38,6 +40,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TL= ROOT / "work/tl"
 SCRIPT = ROOT / "script"
 GLOSSARY = ROOT / "glossary.md"
+STORY = ROOT / "work/qa/story/manifest.tsv"
 MAX_ENTRIES = 150
 STUB = 6  # a multi-line entry's last line shorter than this is an orphaned word
 JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
@@ -525,6 +528,17 @@ def chapters(synopsis, out):
     return 1 if lost or not written else 0
 
 
+def unreviewed(manifest):
+    """Chapters whose text, generated from the script now, isn't what the story pass reviewed (qa_gate.py only compares
+    the saved chapter files with its manifest, so it misses a script edited since)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        if chapters(ROOT / "docs/synopsis.md", Path(tmp)):
+            return ["entries in no chapter"]
+        now = {p.name: hashlib.sha1(p.read_bytes()).hexdigest() for p in Path(tmp).glob("*.txt")}
+    seen = {Path(r[1]).name: r[2] for r in read_tsv(manifest)}
+    return sorted(n for n in now.keys() | seen.keys() if now.get(n) != seen.get(n))
+
+
 def fit(text, box=None, key=None):
     """Dry run for translators: width per line against the limit of an entry in that box; with key, that entry's
     own limit and every check problems() runs (codes, glossary, stub against its JP), as check would see it."""
@@ -623,7 +637,11 @@ def main(argv):
         overflow(ROOT / over, [r for b in names for r in read_out(b)] if names else
                  [(i, e.get("en", "")) for i, e in entries.items()], entries)
     if cmd == "lint" or cmd == "check" and not names:
-        return check_all(entries, terms_, cmd == "lint")
+        failed = check_all(entries, terms_, cmd == "lint")
+        if cmd == "lint" and STORY.exists() and (old := unreviewed(STORY)):  # no manifest: qa_gate.py check fails on that
+            print(f"changed since the story pass: {old} (regenerate the chapters, review them again)")
+            failed = 1
+        return failed
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)
     failed = 0
