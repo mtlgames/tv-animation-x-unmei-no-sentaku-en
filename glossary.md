@@ -19,7 +19,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 司狼神威 / 神威 | Kamui Shiro / Kamui | | Protagonist, Dragons of Heaven | Kamui Shirou, Shiro Kamui |
 | 皇 昴流 / 昴流 | Subaru Sumeragi / Subaru | | Dragons of Heaven | Sumeragi Subaru |
 | 有洙川空汰 / 空汰 | Sorata Arisugawa / Sorata | | Dragons of Heaven | Arisugawa Sorata |
-| 鬼呪 嵐 / 嵐 | Arashi Kishu / Arashi | | Dragons of Heaven | Kishuu, Kishu Arashi |
+| 鬼咒 嵐 / 鬼呪 嵐 / 嵐 | Arashi Kishu / Arashi | | Dragons of Heaven. Staff roll S:000D uses 咒. | Kishuu, Kishu Arashi |
 | 猫依護刃 / 護刃 | Yuzuriha Nekoi / Yuzuriha | | Dragons of Heaven (partner: Inuki) | Nekoi Yuzuriha |
 | 犬鬼 | Inuki | | Yuzuriha's guardian wolf spirit | |
 | 桃生封真 / 封真 | Fuma Monou / Fuma | | Dragons of Earth | Fuuma, Monou Fuma |

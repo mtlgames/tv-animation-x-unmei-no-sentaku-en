@@ -6,7 +6,7 @@ All findings below are **verified** by MIPS disassembly and decoded-glyph render
 There are **4 text sources** in the game (besides bitmap TIM graphics in `docs/re/graphics.md`):
 1. **`0_C.MSG`** — 64 character special-move names (Character Select / Command display, drawn by `1_PFS.B`).
 2. **`2_T.MSG`** — 24 tutorial instruction strings (Introduction / Tutorial mode, drawn by `1_PFM.B`).
-3. **`1_PFS.B` Staff Roll table** — 415 credit lines (312 non-empty: 200 JP-only, 96 mixed, 16 EN-only) drawn with `0_SR00.D`'s 6 font TIMs.
+3. **`1_PFS.B` Staff Roll table** — 415 credit lines (312 non-empty) drawn with `0_SR00.D`'s 6 font TIMs.
 4. **`1_PFS.B` Memory Card Save Title** — 1 Shift-JIS string (`+0x7A0`, RAM `0x8009CCC0`).
 
 **Verified absent:**
@@ -15,6 +15,21 @@ There are **4 text sources** in the game (besides bitmap TIM graphics in `docs/r
 - `0_FONT.TIM` (16×16 older font, missing 11 glyphs at the end) and `2_FONT.TIM` (exact pixel/CLUT duplicate of `0_CS00.D` TIM#55 at VRAM `896,256`) are **never loaded by any code** in the EXE or overlays. **verified** (case-insensitive string scan across EXE and all 791 archive files).
 
 ---
+
+## Extracted script
+
+Run `python -X utf8 tools/extract.py check` to verify the original tracks against `rom.sha1`, unpack to a temporary directory, and check all 504 records against `script/*.json`. The check follows every pointer in order, validates each start against the previous encoded end plus required alignment, and compares the regenerated pools, terminators and padding byte for byte. It rejects unknown glyphs and checks the source fields in committed order. The test suite also checks known readings. Byte identity cannot by itself distinguish visually similar characters or detect text outside these four ranges.
+
+`python -X utf8 tools/extract.py dump [--lang en]` prints a JSON object keyed by script filename stem. It leaves translated files untouched. Each file holds the corresponding array. IDs use the viewer's zero-based hexadecimal index, including the blank credit lines. `ptr` is the pointer slot's file offset (null for the fixed title), `offset` the string's file offset, and `bytes` the original length through the terminator, excluding alignment. Keep these fields, `id`, `box` and `jp` unchanged. The other fields can change during translation. `max` awaits in-game measurements except for the title's in-place byte budget.
+
+| File | IDs | Source range, end exclusive | Bytes through terminators | Remaining bytes |
+|---|---|---|---:|---|
+| `c_msg.json` | C:0000–003F | `0_C.MSG` 0x82–0x3B6 | 820 | 130-byte count and offsets before, 1,098 zeros after |
+| `t_msg.json` | T:0000–0017 | `2_T.MSG` 0x32–0x1CC | 410 | 50-byte count and offsets before, 1,588 zeros after |
+| `staff.json` | S:0000–019E | `1_PFS.B` 0x26ADC–0x291C0 | 9,404 | 552 bytes of zero alignment within the range |
+| `save_title.json` | M:0000 | `1_PFS.B` 0x7A0–0x7D4 | 51 | 1 zero pad byte |
+
+`tbl/*.tbl` list only referenced cells as little-endian byte pairs. `tools/tbl.py` consumes `{end}` on decode and the extractor omits it from JSON. Preserve the credit column control `{tab}`, even the trailing one on S:0044. Fullwidth Latin letters and spaces are large glyphs. ASCII letters and spaces use the small font. Keep the 103 `spacer` rows in order. Identical tutorial fragments retain independent IDs because their button contexts differ. The separate gallery command-list images include additional moves and conditions (see [graphics.md](graphics.md)).
 
 ## 1. Shared `.MSG` engine (`0_C.MSG` and `2_T.MSG`)
 
@@ -50,7 +65,7 @@ There are **4 text sources** in the game (besides bitmap TIM graphics in `docs/r
 - **Strings:** 64 special move names (`00: なし`, `01: 投げ`, `02: エナジーヒート`, ..., `63: 暗黒拳`), length 1–12 glyphs.
 - **Font:** `0_CS00.D` TIM#55 (4bpp, 256×256, VRAM `(960, 256)`, CLUT `(640, 477)` -> `tpage = 0x1F`, `clut = 0x7768`).
 - **Grid:** `18×18` px cells, `cols = 256 // 18 = 14`, `14×14 = 196` cells (`0x00..0xC3`).
-- **Used glyph range:** `0x00..0xBC` (189 cells, kanji + katakana + minimal hiragana; **no Latin letters**). Cells `0xBD..0xC3` (7 cells) are empty.
+- **Used glyph range:** 142 distinct codes within `0x00..0xBC` (189 cells, kanji + katakana + minimal hiragana, **no Latin letters**). `0xBC` is a space. Cells `0xBD..0xC3` (7 cells) are empty.
 - **Setup site:** `1_PFS.B` `0x800A15D4..0x800A15F4` writes `cell_w = 18`, `cell_h = 18`, `tpage = 0x1F`, `clut = 0x7768`.
 - **Phase 5 English strategy:** Replace `0_CS00.D` TIM#55 glyphs with an English proportional/half-width font (e.g. 9×18 or 8×18 / VWF width table) and hook `msg_draw` (`0x80019E64`) to advance `x` by each glyph's width (and use narrower `SPRT` width) so full English move names fit comfortably without abbreviation.
 
@@ -70,12 +85,13 @@ There are **4 text sources** in the game (besides bitmap TIM graphics in `docs/r
 - **Loader & controller:** `1_PFS.B` `0x800A62DC..0x800A6708` loads `@0:sr00.d` (6 font TIMs) and `@0:sr0%x.d` (sepia character stills).
 - **Line drawer:** `1_PFS.B` `0x800B5908..0x800B5CA0`.
 - **Pointer table:** `0x800C56E0` (file offset `0x291C0` in `1_PFS.B`), **415 (`0x19F`) `u32` pointers** into the string pool at **`0x800C2FFC..0x800C56DE`** (file `0x26ADC..0x291BE`, 9,954 bytes).
-  - Breakdown: 103 empty lines, 200 JP-only lines, 96 mixed lines, 16 EN-only lines (312 non-empty).
+  - Each of the 415 pointers targets a separate four-byte-aligned line. 275 lines have two zero bytes before the next line, and the last line has two zero bytes before the pointer table. The table ends at file offset `0x2983C` exclusive. No other aligned u32 in this overlay points into the pool.
+  - The counts describe fonts. There are 103 empty lines, 200 large-only lines (including fullwidth Latin), 96 mixed lines (including large indents) and 16 small-only lines.
   - Cast/staff entries alternate an uppercase romaji/English line (e.g. `KAMUI SHIROU <tab> KENICHI SUZUMURA`) with a kanji line (`司狼 神威 <tab> 鈴村 健一`), followed by Japanese production roles/company credits.
 - **Encoding:** signed 16-bit (`s16`) stream per line:
   - **`-1` (`0xFFFF`)**: end of line.
   - **`-2` (`0xFFFE`)**: column tab — sets `x = 0` (lines start at `x = -300` = `-0x12C` relative to screen center; 2-column role / name layout).
-  - **`0..999`**: 24×24 large glyph from `0_SR00.D` TIMs `0..5` (10×10 = 100 glyphs per 240×240 TIM; `page = code // 100`, `row = (code % 100) // 10`, `col = code % 10`; VRAM X = `640 + page*64`, CLUT `0x3C28 + (page << 6)`). Already contains 24×24 uppercase `A-Z` and `0-9` in `SR00#02` and `SR00#04`!
+  - **`0..999`**: 24×24 large glyph from `0_SR00.D` (10×10 cells per page, `page = code // 100`, `row = (code % 100) // 10`, `col = code % 10`, VRAM X = `640 + page*64`, CLUT `0x3C28 + (page << 6)`). VRAM pages 0–5 correspond to TIM indices **1, 2, 4, 5, 3, 0** in file order, verified with `tools/tim.py`. The last page shares space with the small fonts. Large uppercase letters are at codes 190–215 and digits at 220–229.
   - **`1000..1999`**: 14×14 small ASCII glyph in `0_SR00.D` TIM#00 bottom area (`v = 0xC0 + row*14`, `u = col*14`, 17 cols/row, `y_offset = +24`, `tpage = 0x4F`, `clut = 0x3D68`). Codes `1000..1025` = `A..Z`, `1033` = space.
   - **`>= 2000`**: 14×20 small digits in `0_SR00.D` TIM#00 (`v = 0xDC`, `u = (code - 2000)*14`, `y_offset = +4`).
 - **Phase 6/7 English strategy (D3: Credits in English):** Translate all Japanese credit lines into English using the existing 24×24 and 14×14 Latin glyphs in `0_SR00.D` (and add lowercase or punctuation if desired), repacking into the 9,954-byte pool inside `1_PFS.B`.
@@ -86,6 +102,6 @@ There are **4 text sources** in the game (besides bitmap TIM graphics in `docs/r
 
 - **Save filename:** `BISLPS-03459` at `1_PFS.B` `+0x7EC` (RAM `0x8009CD0C`) — **DO NOT MODIFY** (must match disc product code).
 - **Save title (Shift-JIS):** `1_PFS.B` `+0x7A0` (RAM `0x8009CCC0`):
-  - Original: `Ｘ　ＴＶ　ａｎｉｍａｔｉｏｎ　エックス　運命の選択` (48 bytes Shift-JIS + NUL).
+  - Original: `Ｘ　ＴＶ　ａｎｉｍａｔｉｏｎ　エックス　運命の選択` (50 bytes Shift-JIS + NUL at `+0x7D2`, then one zero). The next string `mcard_w` starts at `+0x7D4`. Keep the encoded title within 50 bytes in place.
   - PS1 Memory Card header title field accepts up to 64 bytes of Shift-JIS (e.g. fullwidth `Ｘ：　Ｕｎｍｅｉ　ｎｏ　Ｓｅｎｔａｋｕ` or `Ｘ：　Ｔｈｅ　Ｓｅｌｅｃｔｉｏｎ　ｏｆ　ｔｈｅ　Ｄｅｓｔｉｎｙ` — check exact byte length & copy size in `1_PFS.B` before editing).
 - **Save icon:** `0_ICON.D` (3 animated 16×16 4bpp TIMs of the red `X` logo; no Japanese text).

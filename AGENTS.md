@@ -5,6 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py`        -> build/x_en.cue + .bin (checks the dump against `rom.sha1` first; `--identity` packs it unpatched)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Extract:  `python -X utf8 tools/extract.py check` verifies all four script groups against the original dump. Use `dump` to print fresh JSON without touching translations.
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/x_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/x_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --resume --sav-cases "work/saves/unlocked.mcd" --sav-route "2400 -;20 start;900 -" --sav-flag 0x8002855A=0xFF` (27 scenes in `tools/debug/scenes.tsv`; single scene: `emu.py ... --script tools/debug/warp.lua --var "SCENE='...'"`; string viewer: `tools/debug/viewer.lua` with `VIEW='c_msg'|'t_msg'|'staff'`; save editor: `tools/debug/save.py`; never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9; patch + verify; never publish without the user)

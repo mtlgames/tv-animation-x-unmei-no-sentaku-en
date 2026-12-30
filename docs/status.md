@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract — next (Phase 3 passed 2026-12-30). The build still contains the original Japanese assets.
+- **Phase:** 5. Engine spike and marker build — next (Phase 4 passed 2026-12-30). The build still contains the original Japanese assets.
 - **Done:**
   - Phase 0 (setup) passed 2026-12-30: repo wired, emulator/BIOS/mkpsxiso/armips/xdelta3 fetched, `emu.py --selfcheck` passed, `tools/routes/boot.txt` reaches the title screen, disc unpack+repack byte-identical (`tests/test_disc.py`).
   - Phase 1 (research and recon) passed 2026-12-30:
@@ -15,7 +15,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3 (identity build) passed 2026-12-30:
     - Both build modes unpack all 791 `PSY2.D` members to `work/disc-<name>/assets/`, then rebuild the archive and EXE sector table. See `docs/re/disc.md` for hashes and the two trailing records.
     - `python -X utf8 build.py --identity` compared the raw BIN byte for byte with both original tracks. `tools/check.py` passed all 6 tests, including archive and EXE SHA-1 checks, relocation, padding, size mismatch and overflow. The regular `build/x_en.cue` passed the cold-boot smoke test at the title screen (`work/qa/smoke/final.png`). Both BINs had SHA-1 `9cfa6017a8579b39c90779c6ae2f01e131b6aa83`.
-- **Next:** Phase 4 (extract). Use `docs/re/text.md` to extract `0_C.MSG`, `2_T.MSG`, the staff roll and memory card save title in `1_PFS.B`. Test byte-exact decode/encode and complete text-range coverage.
+  - Phase 4 (extract) passed 2026-12-30:
+    - `python -X utf8 tools/extract.py check` verified 504 records against a fresh unpack of the original dump. All 10,685 bytes of text and terminators roundtrip with no unknown glyphs or unexplained gaps. `tools/check.py` passed 13 tests.
+    - `script/` holds 64 moves, 24 tutorial entries, 415 credit lines (103 spacers) and the Shift-JIS save title. See `docs/re/text.md` for the JSON fields, control codes, font page order, alignment and 50-byte in-place title limit. The gallery command lists also have bitmap-only text.
+- **Next:** Phase 5. Patch fonts and rendering, insert markers using the script IDs, measure each text group in game, and run the width gate. Keep blank credit rows and the save filename unchanged. The viewer logs C/T/S IDs. Verify M:0000 through a newly created memory card save.
 - **Emulator slots:** the 8 machine-wide slots can stay full for 20-35 minutes at a time; queue emulator runs in the background and do static work meanwhile.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

@@ -2,6 +2,7 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `platform-ps1.md` — Sort staff font pages by VRAM X before mapping cells. SLPS-03459 loads TIMs 1, 2, 4, 5, 3, 0 in page order and shares the last page with two smaller fonts.
 - `setup.md`: `setup_repo.py --rom X.cue` hashes only the cue; list the track .bin files in `rom.sha1` by hand, or a wrong dump passes.
 - `setup.md`: PCSX-Redux's window ignores a tap from `orca computer press-key` (too short). WM_KEYDOWN, 400 ms, WM_KEYUP posted to the window registers, without focus.
 - `platform-ps1.md`: some TIMs carry VRAM coordinates past 512 lines (y 316, height 480) that the game overrides: validate a TIM by its block sizes, not its VRAM bounds.
