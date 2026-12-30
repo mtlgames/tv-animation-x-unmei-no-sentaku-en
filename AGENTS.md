@@ -6,7 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 build.py`        -> build/x_en.cue + .bin (checks the dump against `rom.sha1` first; `--identity` packs it unpatched)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/x_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     not built yet (phase 2: `tools/debug/warp.lua`, scenes in `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/x_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --resume --sav-cases "work/saves/unlocked.mcd" --sav-route "2400 -;20 start;900 -" --sav-flag 0x8002855A=0xFF` (27 scenes in `tools/debug/scenes.tsv`; single scene: `emu.py ... --script tools/debug/warp.lua --var "SCENE='...'"`; string viewer: `tools/debug/viewer.lua` with `VIEW='c_msg'|'t_msg'|'staff'`; save editor: `tools/debug/save.py`; never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, then `python -X utf8 tools/skill.py fetch_emu.py <pcsx|psx-bios|mkpsxiso|armips|xdelta3>`, one call each.

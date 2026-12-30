@@ -2,17 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool — next (Phase 1 passed 2026-12-30). The build packs the disc unpatched so far.
+- **Phase:** 3. Identity build — next (Phase 2 passed 2026-12-30). The build packs the disc unpatched so far.
 - **Done:**
   - Phase 0 (setup) passed 2026-12-30: repo wired, emulator/BIOS/mkpsxiso/armips/xdelta3 fetched, `emu.py --selfcheck` passed, `tools/routes/boot.txt` reaches the title screen, disc unpack+repack byte-identical (`tests/test_disc.py`).
   - Phase 1 (research and recon) passed 2026-12-30:
-    - `docs/re/disc.md`: verified `PSY2.D` loader (`0x80010BD8`/`0x80010D74`/`0x80010DA0`/`0x80047A40`, zero hardcoded sectors/sizes outside `0xBF3C`), overlay RAM layout (`1_PFS.B` / `1_PFM.B` load at `0x8009C520`, `1_PFR.B` at `0x800E8800`, `1_P*_*.B` at `0x800E9800`, `1_WLD*.B` at `0x800FFD00`, `heep_top = 0x8012CA00`), BSS vs free-space candidates, `.D` container format (all 373 non-character `.D` packs are raw back-to-back TIMs with zero headers/gaps), `lzss0.01` (`2_PM*.H` 3D models only), and built-in **`Debug MENU`** in `1_PFS.B` (`0x800A0FC0`, 12 modes at `0x800C1EC8`).
-    - `docs/re/text.md`: verified all 4 text systems — shared `.MSG` engine (`0x80019E48`/`0x80019E64`, font struct `0x800203F0`, no control codes, `0xFFFF` terminator) driving `0_C.MSG` (64 moves, font `0_CS00.D#55` 18×18) and `2_T.MSG` (24 tutorial lines, font `2_TEACH.D#51` 12×12); Staff Roll credits in `1_PFS.B` (`0x800B5908`, 415 lines at `0x800C56E0` / `0x800C2FFC..0x800C56DE`, `0_SR00.D#00..#05`); Memory Card save title in `1_PFS.B` `+0x7A0` (Shift-JIS). Confirmed 0 BIOS `Krom2RawAdd` calls and unused `0_FONT.TIM`/`2_FONT.TIM`.
-    - `docs/re/graphics.md`: full graphics-text survey of all 791 archive files — 236 live Japanese TIMs (with complete duplicate-copy map catching `0_G001.D`, `0_G002.D`, `0_LDT1.D`, `2_TEACH.D`), all 270 `GP*.D` scanned (only 11 command-list pages `GP000..GPA00.D` have JP UI text), all 465 unique stage TIMs verified clean.
-    - `docs/re/media.md`: verified `STR/OP.STR` (OP song, no dialogue), `STR/ED_1.STR` & `STR/ED_2.STR` (voiced endings needing runtime GPU English subtitles via movie player at `0x80026894`/`0x8002824C`), all 8 `XA/*.XA` banks, and no prior English patch.
-    - `glossary.md`: populated with official English *X* names, stages, factions, and terms per D1/D2.
-- **Next:** Phase 2 (Debug tool). Build `tools/debug/warp.lua`, `tools/debug/scenes.tsv`, and a string viewer (reaching Title, Main Menu, Mode Select, Character Select/Move List, Tutorial, Battle, Pause Menu, VS Result, Clear Heaven/Earth, Endings 1/2 + stills, Staff Roll, Gallery + Command Lists, Option, Memory Card / Auto-Save). Leverage the built-in `Debug MENU` (`1_PFS.B` `0x800A0FC0`, 12 modes at `0x800C1EC8`) and verify `scene_states.py regen` exits 0. Also check `2_PM*.H` 3D battle text in live battle screenshots.
+    - `docs/re/disc.md`, `docs/re/text.md`, `docs/re/graphics.md`, `docs/re/media.md`, `glossary.md` complete and verified.
+  - Phase 2 (debug tool) passed 2026-12-30:
+    - `tools/debug/warp.lua` + `tools/debug/scenes.tsv`: 27 scenes reached from cold boot (Title, Auto-Save, Main Menu, Character Select, Char Moves / Direct Key `0_C.MSG`, VS Select, Battle Load, Battle, Pause, VS Result, Tutorial Satsuki/Seiichiro/Menu `2_T.MSG`, Clear Heaven/Earth, Ending Still, Ending Heaven/Earth FMVs, Staff Roll, Gallery + Command List, Option + Game/Ctrl/Sound/Memory Card/Save prompt), with `GOD=1`, `FAST=1`, `CHAR`, `P2_CHAR`, `STAGE`, `CONFIRM_SAVE=1`. All 27 states + proof PNGs generated in `work/states/`.
+    - `tools/debug/save_layout.md` + `tools/debug/save.py` + `tests/test_save.py`: full PS1 Memory Card (`BISLPS-03459-X`) 17-block XOR-checksummed save format documented, CLI `inspect`/`edit`, unit tests passing (`tools/check.py`). Real `work/saves/base.mcd` captured from game and edited into `work/saves/unlocked.mcd` (all 11 fighters, all 344/344 gallery items, 99999 pts), verified auto-loading on cold boot via `--sav-cases` (`0x8002855A=0xFF`, `28/28 ok`).
+    - `tools/debug/viewer.lua`: renders any string id in the game's own renderer with `TEXT <group>:<hex>` logging for all three text tables — `0_C.MSG` (64/64 verified), `2_T.MSG` (24/24 verified), and Staff Roll (415 lines via `SR_BASE`, verified).
+    - `docs/re/graphics.md`: live 3D battle intro (`2_PM*.H`) visually verified 100% English (`READY` / `GO`), no Japanese 3D text.
+- **Next:** Phase 3 (Identity build). The disc half already passes (`tests/test_disc.py`); implement `PSY2.D` unpack + byte-identical repack (updating directory/sector table if needed, identity mode matching original `PSY2.D` SHA-1) and wire into `build.py` + tests.
 - **Emulator slots:** the 8 machine-wide slots can stay full for 20-35 minutes at a time; queue emulator runs in the background and do static work meanwhile.
-- **Phase 3 note:** the disc half already passes (`tests/test_disc.py`); what's left there is writing `PSY2.D` back from its unpacked files byte-identically.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.
