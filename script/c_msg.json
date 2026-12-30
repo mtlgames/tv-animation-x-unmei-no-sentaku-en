@@ -6,9 +6,9 @@
   "bytes": 6,
   "box": "c_msg",
   "jp": "なし",
-  "en": "",
+  "en": "None",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18,9 +18,9 @@
   "bytes": 6,
   "box": "c_msg",
   "jp": "投げ",
-  "en": "",
+  "en": "Throw",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30,9 +30,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "エナジーヒート",
-  "en": "",
+  "en": "Energy Heat",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,9 +42,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "エナジーフレア",
-  "en": "",
+  "en": "Energy Flare",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,9 +54,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "スパウトエッジ",
-  "en": "",
+  "en": "Spout Edge",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,9 +66,9 @@
   "bytes": 22,
   "box": "c_msg",
   "jp": "エナジーエミッション",
-  "en": "",
+  "en": "Energy Emission",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,9 +78,9 @@
   "bytes": 24,
   "box": "c_msg",
   "jp": "プロヴィデンス　ヘヴン",
-  "en": "",
+  "en": "Providence Heaven",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "bytes": 14,
   "box": "c_msg",
   "jp": "護法「降雷」",
-  "en": "",
+  "en": "Dharma: Thunderfall",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,9 +102,9 @@
   "bytes": 8,
   "box": "c_msg",
   "jp": "空破雷",
-  "en": "",
+  "en": "Sky-Rending Thunder",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,9 +114,9 @@
   "bytes": 8,
   "box": "c_msg",
   "jp": "呪雷獣",
-  "en": "",
+  "en": "Cursed Thunder Beast",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,9 +126,9 @@
   "bytes": 8,
   "box": "c_msg",
   "jp": "雷降珠",
-  "en": "",
+  "en": "Thunderfall Orb",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "bytes": 14,
   "box": "c_msg",
   "jp": "護法「雷激」",
-  "en": "",
+  "en": "Dharma: Thunder Rage",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,9 +150,9 @@
   "bytes": 6,
   "box": "c_msg",
   "jp": "旋風",
-  "en": "",
+  "en": "Whirlwind",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,9 +162,9 @@
   "bytes": 6,
   "box": "c_msg",
   "jp": "隼人",
-  "en": "",
+  "en": "Hayato",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,9 +174,9 @@
   "bytes": 8,
   "box": "c_msg",
   "jp": "神斬釿",
-  "en": "",
+  "en": "God-Cleaving Adze",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "bytes": 8,
   "box": "c_msg",
   "jp": "鍼鋭斬",
-  "en": "",
+  "en": "Piercing Needle Slash",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,9 +198,9 @@
   "bytes": 6,
   "box": "c_msg",
   "jp": "神醒",
-  "en": "",
+  "en": "Divine Awakening",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
   "offset": 322,
   "bytes": 8,
   "box": "c_msg",
-  "jp": "神暝響",
-  "en": "",
+  "jp": "神瞑響",
+  "en": "Divine Slumber Echo",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,9 +222,9 @@
   "bytes": 8,
   "box": "c_msg",
   "jp": "牙爆突",
-  "en": "",
+  "en": "Fang Burst Thrust",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "bytes": 8,
   "box": "c_msg",
   "jp": "斬光刃",
-  "en": "",
+  "en": "Slashing Light Blade",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,9 +246,9 @@
   "bytes": 10,
   "box": "c_msg",
   "jp": "犬鬼留置",
-  "en": "",
+  "en": "Inuki: Stay",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,9 +258,9 @@
   "bytes": 8,
   "box": "c_msg",
   "jp": "符縛紡",
-  "en": "",
+  "en": "Binding Talisman Weave",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,9 +270,9 @@
   "bytes": 8,
   "box": "c_msg",
   "jp": "五芒円",
-  "en": "",
+  "en": "Pentagram Circle",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "宿陽動「蒼符」",
-  "en": "",
+  "en": "Yang Rite: Blue Talisman",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,9 +294,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "宿陽動「紅符」",
-  "en": "",
+  "en": "Yang Rite: Red Talisman",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,9 +306,9 @@
   "bytes": 10,
   "box": "c_msg",
   "jp": "鳳夢封波",
-  "en": "",
+  "en": "Phoenix Dream Seal Wave",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,9 +318,9 @@
   "bytes": 10,
   "box": "c_msg",
   "jp": "凰翼封波",
-  "en": "",
+  "en": "Phoenix Wing Seal Wave",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "bytes": 10,
   "box": "c_msg",
   "jp": "浄魂星蓮",
-  "en": "",
+  "en": "Soul-Purging Star Lotus",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,9 +342,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "バーストレイン",
-  "en": "",
+  "en": "Burst Rain",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,9 +354,9 @@
   "bytes": 22,
   "box": "c_msg",
   "jp": "フレアイグニッション",
-  "en": "",
+  "en": "Flare Ignition",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,9 +366,9 @@
   "bytes": 18,
   "box": "c_msg",
   "jp": "ブラストウィップ",
-  "en": "",
+  "en": "Blast Whip",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "bytes": 20,
   "box": "c_msg",
   "jp": "ブレイズチェイサー",
-  "en": "",
+  "en": "Blaze Chaser",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -390,9 +390,9 @@
   "bytes": 24,
   "box": "c_msg",
   "jp": "ヴォルケニックスパーク",
-  "en": "",
+  "en": "Volcanic Spark",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,9 +402,9 @@
   "bytes": 18,
   "box": "c_msg",
   "jp": "ホーリーバーナー",
-  "en": "",
+  "en": "Holy Burner",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,9 +414,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "フォースシェル",
-  "en": "",
+  "en": "Force Shell",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "bytes": 24,
   "box": "c_msg",
   "jp": "プロヴィデンス　ソード",
-  "en": "",
+  "en": "Providence Sword",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,9 +438,9 @@
   "bytes": 14,
   "box": "c_msg",
   "jp": "フレアエッジ",
-  "en": "",
+  "en": "Flare Edge",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,9 +450,9 @@
   "bytes": 18,
   "box": "c_msg",
   "jp": "フォースブラスト",
-  "en": "",
+  "en": "Force Blast",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,9 +462,9 @@
   "bytes": 22,
   "box": "c_msg",
   "jp": "プロヴィデンス　ヘル",
-  "en": "",
+  "en": "Providence Hell",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "アクアスピアー",
-  "en": "",
+  "en": "Aqua Spear",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
   "bytes": 18,
   "box": "c_msg",
   "jp": "アクアパニッシュ",
-  "en": "",
+  "en": "Aqua Punish",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -498,9 +498,9 @@
   "bytes": 18,
   "box": "c_msg",
   "jp": "フロードステルス",
-  "en": "",
+  "en": "Fraud Stealth",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -510,9 +510,9 @@
   "bytes": 20,
   "box": "c_msg",
   "jp": "スパイラルブレード",
-  "en": "",
+  "en": "Spiral Blade",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,9 +522,9 @@
   "bytes": 26,
   "box": "c_msg",
   "jp": "バブルエクスプロージョン",
-  "en": "",
+  "en": "Bubble Explosion",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,9 +534,9 @@
   "bytes": 20,
   "box": "c_msg",
   "jp": "ハイドロプレシャー",
-  "en": "",
+  "en": "Hydro Pressure",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,9 +546,9 @@
   "bytes": 4,
   "box": "c_msg",
   "jp": "蒐",
-  "en": "",
+  "en": "Gather",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -558,9 +558,9 @@
   "bytes": 6,
   "box": "c_msg",
   "jp": "龍牙",
-  "en": "",
+  "en": "Dragon Fang",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "bytes": 4,
   "box": "c_msg",
   "jp": "疾",
-  "en": "",
+  "en": "Gale",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -582,9 +582,9 @@
   "bytes": 4,
   "box": "c_msg",
   "jp": "焉",
-  "en": "",
+  "en": "End",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
   "offset": 782,
   "bytes": 4,
   "box": "c_msg",
-  "jp": "極",
-  "en": "",
+  "jp": "纏",
+  "en": "Entwine",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,9 +606,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "宿陰動「飛影」",
-  "en": "",
+  "en": "Yin Rite: Flying Shadow",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "bytes": 10,
   "box": "c_msg",
   "jp": "緋消天移",
-  "en": "",
+  "en": "Scarlet Vanishing Shift",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -630,9 +630,9 @@
   "bytes": 6,
   "box": "c_msg",
   "jp": "舞桜",
-  "en": "",
+  "en": "Dancing Sakura",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -642,9 +642,9 @@
   "bytes": 6,
   "box": "c_msg",
   "jp": "双桜",
-  "en": "",
+  "en": "Twin Sakura",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -654,9 +654,9 @@
   "bytes": 6,
   "box": "c_msg",
   "jp": "影桜",
-  "en": "",
+  "en": "Shadow Sakura",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "宿陰動「閻還」",
-  "en": "",
+  "en": "Yin Rite: Hell's Return",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -678,9 +678,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "宿陰動「闇鏡」",
-  "en": "",
+  "en": "Yin Rite: Dark Mirror",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -690,9 +690,9 @@
   "bytes": 16,
   "box": "c_msg",
   "jp": "宿陰動「呪縛」",
-  "en": "",
+  "en": "Yin Rite: Curse Bind",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -702,9 +702,9 @@
   "bytes": 10,
   "box": "c_msg",
   "jp": "岩石潰し",
-  "en": "",
+  "en": "Rock Crush",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,9 +714,9 @@
   "bytes": 20,
   "box": "c_msg",
   "jp": "岩石囲い・全弾投げ",
-  "en": "",
+  "en": "Rock Ring: Throw All",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -726,9 +726,9 @@
   "bytes": 14,
   "box": "c_msg",
   "jp": "岩石単発投げ",
-  "en": "",
+  "en": "Single Rock Throw",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -738,9 +738,9 @@
   "bytes": 10,
   "box": "c_msg",
   "jp": "岩石落し",
-  "en": "",
+  "en": "Rock Drop",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -750,9 +750,9 @@
   "bytes": 10,
   "box": "c_msg",
   "jp": "地球割り",
-  "en": "",
+  "en": "Earth Splitter",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "bytes": 8,
   "box": "c_msg",
   "jp": "暗黒拳",
-  "en": "",
+  "en": "Dark Fist",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

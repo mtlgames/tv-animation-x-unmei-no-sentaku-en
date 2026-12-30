@@ -1,0 +1,219 @@
+id	jp	en
+L:0:01:name	ブローウィンスマッシュ	Blowin' Smash
+L:0:01:299-338	または	or
+L:0:02:name	プラズマバレット	Plasma Bullet
+L:0:02:212-338	（相手に近付いて）	(near opponent)
+L:0:02:555-608	※投げ技	*Throw
+L:0:03:name	エナジーヒート	Energy Heat
+L:0:03:555-608	※強化技	*Power-up
+L:0:04:name	追加コマンド	Follow-up
+L:0:04:299-338	または	or
+L:0:04:430-608	（発動後PSYゲージ徐々に減少）	(PSY Gauge drains while active)
+L:0:05:name	エナジーフレア	Energy Flare
+L:0:06:name	スパウトエッジ	Spout Edge
+L:0:07:name	エナジーエミッション	Energy Emission
+L:0:08:name	プロヴィデンス ヘヴン	Providence Heaven
+L:0:08:212-325	（相手に近付いて）	(near opponent)
+L:0:08:326-364	一回転	360°
+L:0:08:549-608	※コマンド\n投げ技	*Command\nThrow
+L:1:00:name	宿陽動「飛空」	Yang Rite: Skyward Flight
+L:1:00:302-342	または	or
+L:1:01:name	追加コマンド	Follow-up
+L:1:01:213-303	護符分裂	Talisman Split
+L:1:01:327-495	長く押して離す	hold, then release
+L:1:02:name	呪符爆	Cursed Talisman Blast
+L:1:02:212-342	（相手に近付いて）	(near opponent)
+L:1:02:558-608	※投げ技	*Throw
+L:1:03:name	符縛紡	Binding Talisman Weave
+L:1:03:212-340	（吹き飛び中に）	(when sent flying)
+L:1:03:558-608	※返し技	*Reversal
+L:1:04:name	五芒円	Pentagram Circle
+L:1:05:name	宿陽動「蒼符」	Yang Rite: Blue Talisman
+L:1:06:name	宿陽動「紅符」	Yang Rite: Red Talisman
+L:1:07:212-606	※「蒼符」「紅符」ともに凰翼封波、鳳夢封波を反射可能	*Both Talismans reflect Phoenix Wing and Phoenix Dream Seal Waves
+L:1:08:name	凰翼封波	Phoenix Wing Seal Wave
+L:1:09:name	追加コマンド	Follow-up
+L:1:09:214-304	方向キー＋	D-Pad +
+L:1:09:329-497	で反射の順番を指定可能	sets the reflection order
+L:1:10:name	鳳夢封波	Phoenix Dream Seal Wave
+L:1:11:name	浄魂星蓮	Soul-Purging Star Lotus
+L:2:01:name	雷鳴龍	Thunderclap Dragon
+L:2:01:299-339	または	or
+L:2:02:name	追加コマンド	Follow-up
+L:2:02:211-301	方向転換	Change direction
+L:2:02:325-495	長く押して離す	hold, then release
+L:2:03:name	縛流弾	Binding Flow Shot
+L:2:03:211-339	（相手に近付いて）	(near opponent)
+L:2:03:555-608	※投げ技	*Throw
+L:2:04:name	護法「降雷」	Dharma: Thunderfall
+L:2:04:555-608	※強化技	*Power-up
+L:2:05:name	空破雷	Sky-Rending Thunder
+L:2:05:322-362	一回転	360°
+L:2:06:name	呪雷獣	Cursed Thunder Beast
+L:2:07:name	追加コマンド	Follow-up
+L:2:07:172-314	方向転換（２回まで可能）	Change direction (up to twice)
+L:2:07:318-442	方向キーで方向指定＋	aim with the D-Pad +
+L:2:08:name	雷降珠	Thunderfall Orb
+L:2:09:name	護法「雷激」	Dharma: Thunder Rage
+L:2:10:name	追加コマンド	Follow-up
+L:2:10:211-298	攻撃力UP	Attack power up
+L:2:10:322-495	長く押して離す	hold, then release
+L:3:01:name	飛火斬	Leaping Flame Slash
+L:3:01:212-340	（相手に近付いて）	(near opponent)
+L:3:01:555-608	※投げ技	*Throw
+L:3:02:name	旋風	Whirlwind
+L:3:03:212-606	※コマンド入力直後の方向キーの入力で、3方向に撃ち分け可能	*Press the D-Pad right after the command to aim in 3 directions
+L:3:04:name	隼人	Hayato
+L:3:05:212-606	※発動中（移動中）は超能力技すり抜け	*Passes through Psychic Techniques while active (moving)
+L:3:06:name	鍼鋭斬	Piercing Needle Slash
+L:3:06:212-338	（ガード不能技）	(unblockable)
+L:3:07:name	神斬釿	God-Cleaving Adze
+L:3:08:name	神醒	Divine Awakening
+L:3:08:354-392	一回転	360°
+L:3:08:555-608	※強化技	*Power-up
+L:3:09:212-606	※LIFE20%と引き換えに攻撃力20%UP	*Trades 20% LIFE for 20% more attack power
+L:4:00:name	追牙狼	Wolf Fang Pursuit
+L:4:00:300-339	または	or
+L:4:01:209-221	※	*
+L:4:01:247-497	を押し続けると犬鬼が別の場所に出現し攻撃	hold: Inuki appears elsewhere and attacks
+L:4:02:name	犬鬼留置	Inuki: Stay
+L:4:02:209-334	※犬鬼がその場に待機	*Inuki waits on the spot
+L:4:03:name	犬鬼強襲	Inuki: Assault
+L:4:03:212-340	（相手に近付いて）	(near opponent)
+L:4:03:555-608	※投げ技	*Throw
+L:4:04:name	神瞑響	Divine Slumber Echo
+L:4:04:413-608	（犬鬼剣化中PSYゲージ徐々に減少）	(PSY Gauge drains in sword form)
+L:4:05:212-606	※剣化＜＞犬化のモードを切り替える犬鬼コマンド	*Command that switches Inuki between sword and wolf form
+L:4:06:gold	魔光斬り（弱）	Dark Ray Slash (Light)
+L:4:06:211-414	※犬鬼剣化モード時のみ	*Inuki in sword form only
+L:4:07:gold	魔光斬り（強）	Dark Ray Slash (Strong)
+L:4:07:211-414	※犬鬼剣化モード時のみ	*Inuki in sword form only
+L:4:08:gold	牙爆突	Fang Burst Thrust
+L:4:09:212-606	※犬鬼剣化モード時のみ（ガード不能技）	*Inuki in sword form only (unblockable)
+L:4:10:gold	斬光刃	Slashing Light Blade
+L:4:10:211-357	※犬鬼剣化モード時のみ	*Inuki in sword form only
+L:4:11:name	追加コマンド	Follow-up
+L:4:11:211-356	犬鬼咆哮（追加攻撃）	Inuki: Howl (extra attack)
+L:5:01:name	スプレッドダガー	Spread Dagger
+L:5:01:299-338	または	or
+L:5:02:name	追加コマンド	Follow-up
+L:5:02:258-497	長く押して離す（押した時間で弾数が変化）	hold, then release (time sets shot count)
+L:5:03:name	ナイトメアピアス	Nightmare Pierce
+L:5:03:212-340	（相手に近付いて）	(near opponent)
+L:5:03:555-608	※投げ技	*Throw
+L:5:04:name	フォースシェル	Force Shell
+L:5:04:211-313	超能力技無効	Nullifies Psychic\nTechniques
+L:5:04:555-608	※強化技	*Power-up
+L:5:05:name	プロヴィデンスソード	Providence Sword
+L:5:06:name	フレアエッジ	Flare Edge
+L:5:07:name	追加コマンド	Follow-up
+L:5:07:212-335	（硬直中に）	(during recovery)
+L:5:08:name	フォースブラスト	Force Blast
+L:5:08:212-314	（相手に近付いて）	(near opponent)
+L:5:08:549-608	※コマンド\n投げ技	*Command\nThrow
+L:5:09:name	プロヴィデンス ヘル	Providence Hell
+L:5:09:212-327	（相手に近付いて）	(near opponent)
+L:5:09:328-366	一回転	360°
+L:5:09:549-608	※コマンド\n投げ技	*Command\nThrow
+L:6:00:name	宿陰動「飛空」	Yin Rite: Skyward Flight
+L:6:00:298-337	または	or
+L:6:01:name	手刀	Knife Hand
+L:6:01:212-339	（相手に近付いて）	(near opponent)
+L:6:01:555-608	※投げ技	*Throw
+L:6:02:name	宿陰動「飛影」	Yin Rite: Flying Shadow
+L:6:03:name	緋消天移	Scarlet Vanishing Shift
+L:6:04:name	舞桜	Dancing Sakura
+L:6:04:414-453	または	or
+L:6:05:name	追加コマンド	Follow-up
+L:6:05:212-328	フェイント	Feint
+L:6:05:351-390	または	or
+L:6:06:name	双桜	Twin Sakura
+L:6:06:326-363	一回転	360°
+L:6:06:414-453	または	or
+L:6:06:555-608	※分身技	*Clone move
+L:6:07:name	影桜	Shadow Sakura
+L:6:07:212-333	（吹き飛び中に）	(when sent flying)
+L:6:07:555-608	※返し技	*Reversal
+L:6:08:name	宿陰動「閻還」	Yin Rite: Hell's Return
+L:6:08:555-608	※超能力\n当て身技	*Psychic\nCounter
+L:6:09:name	宿陰動「闇鏡」	Yin Rite: Dark Mirror
+L:6:10:name	宿陰動「呪縛」	Yin Rite: Curse Bind
+L:6:11:name	追加コマンド	Follow-up
+L:6:11:414-453	または	or
+L:7:01:name	ハイドロトルネード	Hydro Tornado
+L:7:01:298-337	または	or
+L:7:02:name	ネプチューンストリーム	Neptune Stream
+L:7:02:211-339	（相手に近付いて）	(near opponent)
+L:7:02:555-608	※投げ技	*Throw
+L:7:03:name	アクアスピアー	Aqua Spear
+L:7:04:name	追加コマンド	Follow-up
+L:7:04:174-310	ヒット数変化　発射後	Vary hits after firing:
+L:7:04:333-371	または	or
+L:7:04:394-433	または	or
+L:7:05:name	アクアパニッシュ	Aqua Punish
+L:7:06:58-130	追加コマンド	Follow-up
+L:7:06:134-409	回転方向に対し、水平または垂直方向に水流発生	Jet fires with the spin or at right angles
+L:7:06:431-470	または	or
+L:7:07:name	フロードステルス	Fraud Stealth
+L:7:07:556-608	※打撃\n返し技	*Strike\nReversal
+L:7:08:name	スパイラルブレード	Spiral Blade
+L:7:09:name	バブルエクスプロージョン	Bubble Explosion
+L:7:10:name	追加コマンド	Follow-up
+L:7:11:name	ハイドロプレシャー	Hydro Pressure
+L:8:01:name	迅	Swift
+L:8:01:298-337	または	or
+L:8:02:name	擲	Hurl
+L:8:02:211-339	（相手に近付いて）	(near opponent)
+L:8:02:555-608	※投げ技	*Throw
+L:8:03:name	蒐	Gather
+L:8:04:212-606	※布で相手を引き寄せる特殊技	*Special move that reels the opponent in with the cloth
+L:8:05:name	龍牙	Dragon Fang
+L:8:06:name	疾	Gale
+L:8:07:name	追加コマンド	Follow-up
+L:8:07:212-497	発動時、方向キーで布の軌道が変化	D-Pad changes the cloth's path on activation
+L:8:08:name	焉	End
+L:8:09:name	追加コマンド	Follow-up
+L:8:09:212-336	拘束後に爆発	Explodes after binding
+L:8:10:name	纏	Entwine
+L:8:11:212-606	※突進し、布で相手を捕まえ振り回す	*Charges in, catches the opponent in the cloth and swings them
+L:9:01:name	轟重拳	Roaring Heavy Fist
+L:9:01:297-337	または	or
+L:9:02:name	追加コマンド	Follow-up
+L:9:02:211-274	設置	Plant
+L:9:02:297-495	長く押して離す	hold, then release
+L:9:03:name	真空投げ	Vacuum Throw
+L:9:03:211-338	（相手に近付いて）	(near opponent)
+L:9:03:555-608	※投げ技	*Throw
+L:9:04:name	岩石潰し	Rock Crush
+L:9:05:name	岩石囲い	Rock Ring
+L:9:06:name	追加コマンド	Follow-up
+L:9:06:174-312	岩石投げ　瓦礫単発発射	Single Rock Throw
+L:9:07:name	追加コマンド	Follow-up
+L:9:07:174-312	岩石投げ　瓦礫全弾発射	Rock Ring: Throw All
+L:9:08:name	岩石落し	Rock Drop
+L:9:08:211-326	（相手に近付いて）	(near opponent)
+L:9:08:327-364	一回転	360°
+L:9:08:549-608	※コマンド\n投げ技	*Command\nThrow
+L:9:09:name	地球割り	Earth Splitter
+L:9:09:549-608	※コマンド\n投げ技	*Command\nThrow
+L:9:10:name	暗黒拳	Dark Fist
+L:A:01:name	フレイムブラスト	Flame Blast
+L:A:01:301-341	または	or
+L:A:02:name	追加コマンド	Follow-up
+L:A:02:322-495	長く押して離す	hold, then release
+L:A:02:551-608	※炎分裂	*Flame splits
+L:A:03:name	インブレイスファイア	Embrace Fire
+L:A:03:212-341	（相手に近付いて）	(near opponent)
+L:A:03:551-608	※投げ技	*Throw
+L:A:04:name	バーストレイン	Burst Rain
+L:A:05:name	フレアイグニッション	Flare Ignition
+L:A:06:name	ブラストウィップ	Blast Whip
+L:A:07:212-606	※発射時方向キーで軌道を操作可能	*Steer its path with the D-Pad when firing
+L:A:08:name	ブレイズチェイサー	Blaze Chaser
+L:A:08:211-372	ダッシュの軌跡に炎が出現	Flames appear along your dash
+L:A:08:551-608	※強化技	*Power-up
+L:A:09:name	ヴォルケニックスパーク	Volcanic Spark
+L:A:09:211-372	相手の技相殺で爆発	Explodes if it cancels a move
+L:A:10:name	追加コマンド	Follow-up
+L:A:10:211-340	爆発させる	Detonates it
+L:A:11:name	ホーリーバーナー	Holy Burner

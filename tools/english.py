@@ -15,6 +15,8 @@ TUTORIAL = ("menu", "topic", *["button"]*6, "psy", "psy", *["lesson"]*4,
             "button", "button", "down", "down")
 LIMIT = dict(move=24, header=24, menu=24, topic=26, button=13, psy=20, lesson=37,
              down=16, near=16, staff=48, left=24, right=24, card=25)
+# The disc credits each name twice, romaji then kanji. English uses the first row; this blanks the second.
+MERGED = "{merged}"
 
 
 def groups(row):
@@ -46,6 +48,10 @@ def columns(row):
     if not row["jp"]:
         if en:
             raise ValueError(f"{row['id']}: spacer changed")
+        return []
+    if en == MERGED:
+        if not row["id"].startswith("S"):
+            raise ValueError(f"{row['id']}: only a credit line can be merged")
         return []
     tail = "{tab}" if row["jp"].endswith("{tab}") else ""
     if not en.endswith(tail) or en.count("{tab}") != row["jp"].count("{tab}"):
@@ -106,7 +112,7 @@ def staff(rows):
     ptrs = bytearray()
     for row in rows:
         ptrs.extend(struct.pack("<I", BASE + POOL + len(data)))
-        for n, s in enumerate(row["en"].split("{tab}")):
+        for n, s in enumerate(row["en"].replace(MERGED, "").split("{tab}")):
             if n:
                 data.append(254)
             for i in range(0, len(s), 2):

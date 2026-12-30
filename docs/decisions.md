@@ -16,3 +16,11 @@ D1-D8 are the owner's standing answers for unattended runs, given with the harne
 | D6 | 2026-12-30 | Specs and plans | need approval, pre-approved | Pre-approved; carry on through every checkpoint |
 | D7 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` |
 | D8 | 2026-12-30 | Publishing | - | Stop at a built and verified release zip: never `gh release create`, never change the repo's visibility |
+
+Defaults the agent picked on its own, for the owner to overrule:
+
+| # | Date | Question | Options | Choice and reason |
+|---|---|---|---|---|
+| D9 | 2026-12-30 | Names the disc shows twice, kanji plus romaji (loading screens, staff roll) | repeat the English, blank one | One English name; the second row or picture is blank |
+| D10 | 2026-12-30 | Faded 天の龍 / 地の龍 emblem on the gallery command lists | keep as art, redraw | Redrawn as HEAVEN / EARTH. A faint piece of 龍 stays under the translucent panel of the Earth lists: it is about 6 levels of brightness and blends with each fighter's artwork |
+| D11 | 2026-12-30 | Voice clips with no text on screen (win, clear and ending lines, tutorial narration) | subtitle, leave | Left as they are; only the two ending movies get subtitles. The tutorial's captions carry the instructions |

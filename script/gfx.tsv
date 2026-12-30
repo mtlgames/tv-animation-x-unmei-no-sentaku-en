@@ -1,0 +1,139 @@
+id	jp	en
+G:0_TT00.D#00	© CLAMP・角川書店/TV「X」製作委員会\n©BANDAI 2002	© CLAMP/Kadokawa Shoten/\nTV "X" Production Committee\n© BANDAI 2002
+G:0_TT00.D#03	TV animation エックス\n運命の選択	TV animation X\nThe Selection\nof the Destiny
+G:0_TT00.D#04	TV animation エックス\n運命の選択	TV animation X\nThe Selection\nof the Destiny
+G:0_TT01.D#00	予兆	Omen
+G:0_TT01.D#03	神威	Kamui
+G:0_TT01.D#04	対峙	Face-Off
+G:0_TT01.D#05	夢見	Dreamgazer
+G:0_TT01.D#06	獣	Beast
+G:0_TT01.D#12	予兆	Omen
+G:0_TT01.D#13	神威	Kamui
+G:0_TT01.D#14	対峙	Face-Off
+G:0_TT01.D#15	夢見	Dreamgazer
+G:0_TT01.D#16	獣	Beast
+G:0_TT01.D#25	八頭司颯姫	Satsuki Yatoji
+G:0_TT01.D#26	蒼軌征一狼	Seiichiro Aoki
+G:0_TT01.D#27	イントロダクション：\n画面や基本操作など説明を\n受けることが出来ます。	Introduction:\nLearn about the screen\nand the basic controls.
+G:0_TT01.D#28	バトルモード：\nコンピュータの操る敵対勢力の\nキャラクター５人と戦います。	Battle Mode:\nFight five CPU opponents\nfrom the enemy faction.
+G:0_TT01.D#29	VSモード：\n任意のキャラクター同士で自由\n対戦をすることが出来ます。	VS Mode:\nPick any characters\nand battle freely.
+G:0_TT01.D#30	ギャラリー：\n手に入れたイラストやムービー\nなどを見ることが出来ます。	Gallery:\nView the illustrations and\nmovies you've unlocked.
+G:0_TT01.D#31	オプション：\n各種設定を行います。	Option:\nChange various settings.
+G:0_ASAVE.D#00	メモリーカードをチェックしています。	Checking the memory card.
+G:0_ASAVE.D#01	スロット１にメモリーカードが\n差さっていません。	There is no memory card\nin slot 1.
+G:0_ASAVE.D#02	セーブに失敗しました。	Save failed.
+G:0_ASAVE.D#03	セーブしています。	Saving.
+G:0_ASAVE.D#04	メモリーカードの空きがありません。	The memory card is full.
+G:0_ASAVE.D#05	メモリーカードが\nフォーマットされていません。\nフォーマットしますか？	The memory card\nis not formatted.\nFormat it?
+G:0_ASAVE.D#06	セーブしました。	Data saved.
+G:0_ASAVE.D#07	メモリーカードをスロット１に差して\n○ボタンを押してください。	Insert a memory card in slot 1\nand press the ○ button.
+G:0_ASAVE.D#08	×ボタンでキャンセルできます。	Press the × button to cancel.
+G:0_ASAVE.D#11	このゲームは１ブロック必要です。	This game needs 1 free block.
+G:0_ASAVE.D#12	メモリーカードにはすでにデータが\nあります。\nデータを上書きすると古いデータは\n消えてしまいます。\n上書きしてもよろしいですか？	The memory card already\ncontains data.\nIf you overwrite it, the old\ndata will be lost.\nOverwrite it?
+G:0_ASAVE.D#13	フォーマットしています・・・・	Formatting...
+G:0_ASAVE.D#14	フォーマット失敗しました。	Format failed.
+G:0_ASAVE.D#15	メモリーカードを抜かないで下さい。	Do not remove the memory card.
+G:0_ASAVE.D#17	メモリーカードをスロット１に\n差してください。	Please insert a memory card\nin slot 1.
+G:0_ASAVE.D#18	別のメモリーカードをスロット１に\n差してください。	Please insert a different\nmemory card in slot 1.
+G:0_MCMSG.D#10	データがありません。	There is no data.
+G:0_MCMSG.D#11	ロードしています。	Loading.
+G:0_MCMSG.D#12	データが壊れています。	The data is corrupted.
+G:0_MCMSG.D#13	ロードしました。	Data loaded.
+G:0_MCMSG.D#14	ロードに失敗しました。	Load failed.
+G:0_MCMSG.D#18	セーブしますか？	Save your data?
+G:0_MCMSG.D#19	ロードしますか？	Load your data?
+G:0_MCMSG.D#21	○ボタンを押してください。	Press the ○ button.
+G:0_CS00.D#02	天の龍	Dragons of\nHeaven
+G:0_CS00.D#03	地の龍	Dragons of\nEarth
+G:0_CS00.D#13	超能力技の方向\n撃ち分けが可能	Psychic Techniques can be\naimed in different directions
+G:0_CS00.D#20	司狼神威	Kamui Shiro
+G:0_CS00.D#21	皇 昴流	Subaru Sumeragi
+G:0_CS00.D#22	有洙川空汰	Sorata Arisugawa
+G:0_G000.D#02	有洙川空汰	Sorata Arisugawa
+G:0_CS00.D#23	鬼咒 嵐	Arashi Kishu
+G:0_CS00.D#24	猫依護刃	Yuzuriha Nekoi
+G:0_CS00.D#25	桃生封真	Fuma Monou
+G:0_CS00.D#26	桜塚星史郎	Seishiro Sakurazuka
+G:0_CS00.D#27	麒飼遊人	Yuto Kigai
+G:0_CS00.D#28	那吒	Nataku
+G:0_CS00.D#29	志勇草薙	Shiyu Kusanagi
+G:0_CS00.D#30	夏澄火煉	Karen Kasumi
+G:0_CS00.D#31	天の龍	Dragons of Heaven
+G:0_CS00.D#32	地の龍	Dragons of Earth
+G:0_CS00.D#44	東京タワー（夕方）	Tokyo Tower (Evening)
+G:0_CS00.D#45	東京タワー（夜）	Tokyo Tower (Night)
+G:0_CS00.D#46	サンシャイン60	Sunshine 60
+G:0_CS00.D#47	レインボーブリッジ	Rainbow Bridge
+G:0_CS00.D#48	国会議事堂	National Diet Building
+G:0_CS00.D#49	東京駅	Tokyo Station
+G:0_CS00.D#50	井の頭公園	Inokashira Park
+G:0_CS00.D#51	刀隠神社	Togakushi Shrine
+G:0_CS00.D#52	都庁	Tokyo Metropolitan\nGovernment Building
+G:0_CS00.D#53	新宿	Shinjuku
+G:0_CS00.D#54	オートガードが可能	Auto Guard available
+G:0_CS00.D#57	夢の中	Inside a Dream
+G:0_CS00.D#58	夢の中２	Inside a Dream 2
+G:0_CS00.D#59	ランダム	Random
+G:0_CS00.D#60	PSYゲージを消費しない\nオートガードが可能	Auto Guard available without\nusing the PSY Gauge
+G:0_CS00.D#61	ポイントは入りません	No points awarded
+G:0_CS00.D#68	HANDYCAP	HANDICAP
+G:0_CS00.D#72	ダイレクトキー	DIRECT KEY
+G:0_CL00.D#00	神威	Kamui
+G:0_CL00.D#01	昴流	Subaru
+G:0_CL00.D#02	空汰	Sorata
+G:0_CL00.D#03	嵐	Arashi
+G:0_CL00.D#04	護刃	Yuzuriha
+G:0_CL00.D#10	天の龍の封印は護られた	The Dragons of Heaven's Seal Holds
+G:0_CL01.D#00	封真	Fuma
+G:0_CL01.D#01	星史郎	Seishiro
+G:0_CL01.D#02	遊人	Yuto
+G:0_CL01.D#03	那吒	Nataku
+G:0_CL01.D#04	草薙	Kusanagi
+G:0_CL01.D#10	地の龍が解き放たれた	The Dragons of Earth Have Been Unleashed
+G:0_G000.D#11	八頭司颯姫	Satsuki Yatoji
+G:0_G000.D#12	蒼軌征一狼	Seiichiro Aoki
+G:0_G000.D#13	玖月牙暁	Kakyo Kuzuki
+G:0_G000.D#14	その他	Others
+G:0_G000.D#30	夢見 gallery	Dreamgazer gallery
+G:0_OP00.D#00	獣 option	Beast option
+G:0_LD00.D#05	Kamui Shirou	Kamui Shiro
+G:0_LD09.D#05	Kusanagi Shiyu	Shiyu Kusanagi
+G:0_LDT0.D#03	予兆	Omen
+G:0_LDT0.D#04	予兆	Omen
+G:0_LDT0.D#10	Satsuki Yatouji	Satsuki Yatoji
+G:2_TEACH.D#00	ガード	GUARD
+G:2_TEACH.D#01	強攻撃	STRONG ATTACK
+G:2_TEACH.D#02	ダッシュ	DASH
+G:2_TEACH.D#03	方向キー	D-PAD
+G:2_TEACH.D#21	クイックダッシュについて	About Quick Dash
+G:2_TEACH.D#23	サイキックインパルス	Psychic Impulse
+G:2_TEACH.D#24	バリアブレイクについて	About Barrier Break
+G:2_TEACH.D#25	連続攻撃について	About Combos
+G:2_TEACH.D#26	超能力技のサンプル	Psychic Technique Demo
+G:2_TEACH.D#27	PSYゲージ・チャージ	PSY Gauge Charge
+G:2_TEACH.D#28	普通の攻撃について	About Normal Attacks
+G:2_TEACH.D#29	スライドダッシュについて	About Slide Dash
+G:2_TEACH.D#30	移動について	About Moving
+G:2_TEACH.D#31	バリアガードについて	About Barrier Guard
+G:2_TEACH.D#32	ダッシュ	DASH
+G:2_TEACH.D#34	PSYゲージ\n減　少	PSY Gauge\ndecrease
+G:2_TEACH.D#35	スライドダッシュ	SLIDE DASH
+G:2_TEACH.D#36	スライドダッシュ	SLIDE DASH
+G:2_TEACH.D#37	バリアガード	BARRIER GUARD
+G:2_TEACH.D#46	バリアガード	BARRIER GUARD
+G:2_TEACH.D#43	予兆	Omen
+G:2_TEACH.D#47	ティーチについて	About Teach Mode
+G:2_TEACH.D#48	ダッシュについて	About Dash
+G:2_TEACH.D#49	回避バリアについて	About Retreat Barrier
+G:2_TEACH.D#50	PSYインパルスについて	About PSY Impulse
+G:2_TEACH.D#53	チャージボタン	CHARGE BUTTON
+G:2_TEACH.D#54	弱攻撃	LIGHT ATTACK
+G:2_TEACH.D#55	攻撃ボタン	ATTACK BUTTON
+G:2_TEACH.D#61	PSYゲージ	PSY Gauge
+G:2_TEACH.D#62	掴み攻撃について	About Grab Attacks
+G:2_TEACH.D#63	ガードについて	About Guard
+H:command	コマンド	Command
+H:gauge	ゲージ消費量	Gauge Cost
+H:techniques	超能力技	Psychic\nTechniques
+H:heaven	天の龍	Heaven
+H:earth	地の龍	Earth

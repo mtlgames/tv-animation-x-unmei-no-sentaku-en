@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate — next (Phase 5 passed 2026-12-30). The default build contains IDs and test text. Japanese bitmap labels and movies are unchanged.
+- **Phase:** 7. Insert, fit, check: next (Phase 6 passed 2026-12-30). All text is translated and all pictures are drawn, but the default build still contains IDs and test text, Japanese pictures and unsubtitled movies.
 - **Done:**
   - Phase 0 (setup) passed 2026-12-30: repo wired, emulator/BIOS/mkpsxiso/armips/xdelta3 fetched, `emu.py --selfcheck` passed, `tools/routes/boot.txt` reaches the title screen, disc unpack+repack byte-identical (`tests/test_disc.py`).
   - Phase 1 (research and recon) passed 2026-12-30:
@@ -21,7 +21,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 5 (engine spike and marker build) passed 2026-12-30:
     - `python -X utf8 tools/markers.py check` passed. All 401 nonempty IDs rendered, including the 25-character M:0000 save in the BIOS. The 103 staff spacers stay blank. Original message tails were write-watched. All printable ASCII and double spaces passed the glyph tour. The 13 layouts in `docs/boxes.tsv` passed `boxes.py` with zero problems.
     - `tools/check.py` passed 19 tests. `build/x_en.cue` cold-booted to the title. Its BIN matched `build/markers.bin` (SHA-1 `3f41a0456202889685a029909036bf0f0cfce147`). The earlier `work/states/` files still have original code and VRAM. Regenerate states on the new build before using them.
-- **Next:** Phase 6. Adapt the skill's batch tooling to `script/*.json` and the per-ID and per-column limits in `tools/english.py`. Read the Phase 5 section of `docs/re/text.md`. Preserve tabs, spacers, and the save filename. Use `tools/markers.py english` for the translated width gate and `build.py --english` for insertion. Switch the default once the script is populated. Include graphic redraws from `docs/re/graphics.md` (the C/T/staff font cells are already handled), voiced movies per `docs/re/media.md`, and independent Codex reviews. Set the Phase 6 check to cover its full done-when.
+  - Phase 6 (translate) passed 2026-12-30:
+    - `python -X utf8 tools/batches.py lint`: 881 entries (moves, tutorial, staff roll, save title, picture labels, command lists, 21 movie subtitles in `script/fmv.tsv`), 0 problems. `tools/markers.py english`: 0 width problems.
+    - `python -X utf8 tools/gfx.py` redraws all 436 pictures into `work/gfx/` (see `docs/re/graphics.md`). Checked by eye on the before/after sheets only, not yet in the game.
+    - Codex reviewed all four chapters for accuracy, then again as a story pass: every chapter `ok`, Minors fixed or waived in `docs/polish.md`.
+- **Next:** Phase 7.
+  1. Make English the default in `build.py` (now `--english`) and call `gfx.insert(assets)` there, after `english.insert`. `gfx.insert` also edits the `1_PFS.B` sprite table.
+  2. Draw the `script/fmv.tsv` subtitles at runtime from a hook in the movie player (`docs/re/media.md`): white, 2 px dark outline, no box, 2 lines of 40.
+  3. Set the phase 7 check: lint, tests, build, `romdiff.py` on allowed ranges, `docs/polish.md` ticked.
+  4. Look first at: the widened Arashi seal on the Clear screen, `HEAVEN`/`EARTH` on the command lists, tutorial button plates.
 - **Emulator slots:** the 8 machine-wide slots can stay full for 20-35 minutes at a time; queue emulator runs in the background and do static work meanwhile.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing.
+- **Waiting on the user:** nothing that stops work. Three defaults to overrule if you disagree, D9 to D11 in `docs/decisions.md`: doubled names shown once, the faded command-list emblem redrawn as HEAVEN / EARTH, voice clips outside the two ending movies left without subtitles. One subtitle rests on a mumbled word: `F:1:04`, "20 parfaits".

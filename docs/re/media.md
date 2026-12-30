@@ -17,7 +17,8 @@ All findings below are **verified** against the disc in `rom.sha1` (`work/disc-i
 | 2 | `\STR\ED_2.STR;1` | 20,860 | 48.7 MB | MDEC 320×240 15fps + XA 37.8 kHz stereo | `0x820` (2,080 f / 139.0 s) | **Dragons of Earth Ending — VOICED STORY CUTSCENE** (~10 spoken lines: Kanoe/narration over burning Tokyo, Kamui vs Fuma final exchange, Fuma's promise under the tree, Kamui's farewell). No burned-in text. **Needs English subtitles.** |
 | 3 | `\STR\ED_3.STR;1` | — | — | (unused entry in EXE table) | `0x820` | Not present on disc. |
 
-- **Subtitle strategy (Phase 5/6):** Per `SKILL.md` ("Voiced FMVs get English subtitles: plain outlined text, no background box, each line in its speaker's voice") and `platform-ps1.md` (`patchaudit.py` fails patches carrying >16 MB of re-encoded original movie footage), **draw subtitles at runtime** from a hook in the movie player (`0x80026894..0x80026B50`) rather than re-encoding `ED_1.STR` / `ED_2.STR` (93.7 MB combined).
+- **Subtitle script:** `script/fmv.tsv` (`F:1` = `ED_1`, `F:2` = `ED_2`; start and end in seconds of the movie). Transcribed with faster-whisper large-v3; speakers named from the frame at each line, off-screen ones from voice pitch. Unsure: `F:1:04`, where パフェ is the best fit for a mumbled word; the narrator of `F:2:01`; whether Fuma or Kamui says `F:2:09`.
+- **Subtitle strategy (Phase 7):** Per `SKILL.md` ("Voiced FMVs get English subtitles: plain outlined text, no background box, each line in its speaker's voice") and `platform-ps1.md` (`patchaudit.py` fails patches carrying >16 MB of re-encoded original movie footage), **draw subtitles at runtime** from a hook in the movie player (`0x80026894..0x80026B50`) rather than re-encoding `ED_1.STR` / `ED_2.STR` (93.7 MB combined).
 
 ## XA Audio (`XA/*.XA` + `1_*.XCH`)
 - Master table in `SLPS_034.59` at **`0x8001E794`** (8 `XA` path pointers) and **`0x8001E7B4`** (8 `.XCH` name pointers).

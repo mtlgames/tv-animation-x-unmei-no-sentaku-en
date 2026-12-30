@@ -134,7 +134,7 @@ def width_gate(mode):
     with path.open("w", encoding="utf8") as f:
         for table in script(mode).values():
             for r in table:
-                if not r["jp"]:
+                if not columns(r):
                     continue
                 jp = r["jp"].removesuffix("{tab}").split("{tab}")
                 for g, src, en in zip(groups(r), jp, columns(r), strict=True):

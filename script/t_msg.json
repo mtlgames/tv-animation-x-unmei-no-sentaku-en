@@ -6,9 +6,9 @@
   "bytes": 26,
   "box": "t_msg",
   "jp": "メニューを選んでください",
-  "en": "",
+  "en": "Select an option.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18,9 +18,9 @@
   "bytes": 28,
   "box": "t_msg",
   "jp": "説明の内容を選んでください",
-  "en": "",
+  "en": "Choose a topic.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30,9 +30,9 @@
   "bytes": 12,
   "box": "t_msg",
   "jp": "で移動です",
-  "en": "",
+  "en": "to move",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,9 +42,9 @@
   "bytes": 10,
   "box": "t_msg",
   "jp": "を押して",
-  "en": "",
+  "en": "plus",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,9 +54,9 @@
   "bytes": 6,
   "box": "t_msg",
   "jp": "です",
-  "en": "",
+  "en": "to dash",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,9 +66,9 @@
   "bytes": 14,
   "box": "t_msg",
   "jp": "だけ押します",
-  "en": "",
+  "en": "on its own",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,9 +78,9 @@
   "bytes": 12,
   "box": "t_msg",
   "jp": "を押します",
-  "en": "",
+  "en": "Press this.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "bytes": 12,
   "box": "t_msg",
   "jp": "で攻撃です",
-  "en": "",
+  "en": "to attack",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,9 +102,9 @@
   "bytes": 22,
   "box": "t_msg",
   "jp": "を押してPSYゲージ",
-  "en": "",
+  "en": "Fills the PSY Gauge",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,9 +114,9 @@
   "bytes": 12,
   "box": "t_msg",
   "jp": "を溜めます",
-  "en": "",
+  "en": "when pressed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,9 +126,9 @@
   "bytes": 28,
   "box": "t_msg",
   "jp": "超能力技はキャラクター毎に",
-  "en": "",
+  "en": "Psychic Technique commands and",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "bytes": 34,
   "box": "t_msg",
   "jp": "コマンド、PSY消費量が違います",
-  "en": "",
+  "en": "PSY costs vary by character.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,9 +150,9 @@
   "bytes": 32,
   "box": "t_msg",
   "jp": "決められた連続タイミング押しで",
-  "en": "",
+  "en": "Press buttons with the right timing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,9 +162,9 @@
   "bytes": 24,
   "box": "t_msg",
   "jp": "隙のない連続攻撃が可能",
-  "en": "",
+  "en": "to chain attacks without any gaps.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,9 +174,9 @@
   "bytes": 14,
   "box": "t_msg",
   "jp": "で防御します",
-  "en": "",
+  "en": "to guard",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "bytes": 12,
   "box": "t_msg",
   "jp": "を押します",
-  "en": "",
+  "en": "Press this.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,9 +198,9 @@
   "bytes": 18,
   "box": "t_msg",
   "jp": "吹き飛ばされた時",
-  "en": "",
+  "en": "When sent flying",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,9 +210,9 @@
   "bytes": 12,
   "box": "t_msg",
   "jp": "を押します",
-  "en": "",
+  "en": "press this.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,9 +222,9 @@
   "bytes": 10,
   "box": "t_msg",
   "jp": "接近して",
-  "en": "",
+  "en": "Get close, then",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "bytes": 18,
   "box": "t_msg",
   "jp": "を同時に押します",
-  "en": "",
+  "en": "press together.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,9 +246,9 @@
   "bytes": 10,
   "box": "t_msg",
   "jp": "接近して",
-  "en": "",
+  "en": "Get close and",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,9 +258,9 @@
   "bytes": 12,
   "box": "t_msg",
   "jp": "を押します",
-  "en": "",
+  "en": "press this.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,9 +270,9 @@
   "bytes": 18,
   "box": "t_msg",
   "jp": "ダウンしている時",
-  "en": "",
+  "en": "While down,",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "bytes": 14,
   "box": "t_msg",
   "jp": "を連打します",
-  "en": "",
+  "en": "mash this.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -55,3 +55,8 @@ Per **D5**, all graphics text is in scope (titles, menus, banners, cards, move l
 - `クイックダッシュについて` (`136×12`): `2_TEACH.D#21` and `2_TEACH.D#22`.
 - `0_ASAVE.D` and `0_MCMSG.D` share identical wording on 14 memory-card prompts (keep translations consistent via one shared TSV!).
 - `0_LD00..0A.D#04` and `0_LD10..1A.D#04` are P1/P2 pairs for the 11 fighters.
+
+## English redraws
+- `script/gfx.tsv` (labels, `G:<pack>#<TIM>`; `H:` = text shared by the command lists) and `script/lists.tsv` (command lists, `L:<list>:<row>:<x range>`) hold the English. `python -X utf8 tools/gfx.py` redraws all 436 pictures from the original dump into `work/gfx/` with before/after sheets (13 s) and fails if a row is not drawn or does not fit. `gfx.insert(assets)` writes them into an unpacked asset folder; phase 7 has to call it from `build.py`.
+- `tools/gfx_seals.py` draws the Clear screen (stone plaque, ring of names) and widens the Arashi sprite to 48×48 in the `1_PFS.B` sprite table. `tools/gfx_lists.py` draws the eleven command lists.
+- Edit copies in `gfx.tsv` once: pictures with the same pixels are matched automatically.

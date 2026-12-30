@@ -46,7 +46,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 東京駅 | Tokyo Station | | Stage `G05` | |
 | 井の頭公園 | Inokashira Park | | Stage `G06` | |
 | 刀隠神社 | Togakushi Shrine | | Stage `G07` | |
-| 都庁 | Tokyo Metro Gov. Building | | Stage `G08` (full: Tokyo Metropolitan Government Building if space allows) | |
+| 都庁 | Tokyo Metropolitan Government Building / Tokyo Metro Gov. Building | | Stage `G08`; the short form only where the full one does not fit | |
 | 新宿 | Shinjuku | | Stage `G09` | |
 | 夢の中 | Inside a Dream | | Stage `G0A` (or Dreamscape; keep consistent across `G0A`/`G0B`) | |
 | 夢の中2 | Inside a Dream 2 | | Stage `G0B` | |
@@ -54,9 +54,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 天の龍 | Dragons of Heaven | | Seven Seals faction | Heaven's Dragons |
-| 地の龍 | Dragons of Earth | | Seven Angels faction | Earth's Dragons |
-| 運命の選択 | The Selection of the Destiny | | Game subtitle (already on title bar `THE SELECTION OF THE DESTINY`; or `Choice of Destiny` for prose) | |
+| 天の龍 | Dragons of Heaven / Heaven | | Seven Seals faction; plain `Heaven` only in the command lists' corner emblem | Heaven's Dragons |
+| 地の龍 | Dragons of Earth / Earth | | Seven Angels faction; plain `Earth` only in the command lists' corner emblem | Earth's Dragons |
+| 運命の選択 | The Selection of the Destiny / Selection of Destiny | | Game subtitle (already on title bar `THE SELECTION OF THE DESTINY`); the short form is the save title, 25 characters at most | |
 | 超能力技 | Psychic Technique | | Special move category (matches `TYPICAL TECHNIQUES` / `PSY` terminology) | |
 | PSYゲージ | PSY Gauge | | Psychic power meter | |
 | PSYゲージ・チャージ | PSY Gauge Charge | | Tutorial topic | |
@@ -71,7 +71,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | オートガード | Auto Guard | | Matches `0_OP01.D` `AUTO GUARD` | |
 | ダイレクトキー | Direct Key | | Shortcut L1/L2 special move binding | |
 | 予兆 | Omen | | Kanji motif for Introduction / Tutorial mode | |
-| 対峙 | Confrontation | | Kanji motif for VS Mode | |
+| 対峙 | Face-Off / Confrontation | | Kanji motif for VS Mode; the 72 px picture has no room for `Confrontation` | |
 | 夢見 | Dreamgazer | | Kanji motif for Gallery (CLAMP *X* term for Hinoto/Kakyo) | |
 | 獣 | Beast | | Kanji motif for Option (Satsuki's supercomputer `BEAST`) | |
 

@@ -6,9 +6,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "CAST",
-  "en": "",
+  "en": "CAST",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18,9 +18,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "キャスト",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30,9 +30,9 @@
   "bytes": 60,
   "box": "staff",
   "jp": "KAMUI SHIROU{tab}KENICHI SUZUMURA",
-  "en": "",
+  "en": "Kamui Shiro{tab}Kenichi Suzumura",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,9 +42,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "司狼　神威{tab}鈴村　健一",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,9 +54,9 @@
   "bytes": 52,
   "box": "staff",
   "jp": "FUMA MONOU{tab}JUNICHI SUWABE",
-  "en": "",
+  "en": "Fuma Monou{tab}Junichi Suwabe",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,9 +66,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "桃生　封真{tab}諏訪部　順一",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,9 +78,9 @@
   "bytes": 50,
   "box": "staff",
   "jp": "KOTORI MONOU{tab}MAMIKO NOTO",
-  "en": "",
+  "en": "Kotori Monou{tab}Mamiko Noto",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,9 +90,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "桃生　小鳥{tab}能登　麻美子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,9 +102,9 @@
   "bytes": 64,
   "box": "staff",
   "jp": "SUBARU SUMERAGI{tab}TOMOKAZU SUGITA",
-  "en": "",
+  "en": "Subaru Sumeragi{tab}Tomokazu Sugita",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,9 +114,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "皇　　昴流{tab}杉田　智和",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,9 +126,9 @@
   "bytes": 66,
   "box": "staff",
   "jp": "SORATA ARISUGAWA{tab}MITSUAKI MADONO",
-  "en": "",
+  "en": "Sorata Arisugawa{tab}Mitsuaki Madono",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,9 +138,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "有洙川　空汰{tab}真殿　光昭",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,9 +150,9 @@
   "bytes": 52,
   "box": "staff",
   "jp": "ARASHI KISHU{tab}RYOKA YUZUKI",
-  "en": "",
+  "en": "Arashi Kishu{tab}Ryoka Yuzuki",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,9 +162,9 @@
   "bytes": 22,
   "box": "staff",
   "jp": "鬼咒　嵐{tab}柚木　涼香",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,9 +174,9 @@
   "bytes": 54,
   "box": "staff",
   "jp": "YUZURIHA NEKOI{tab}KUMI SAKUMA",
-  "en": "",
+  "en": "Yuzuriha Nekoi{tab}Kumi Sakuma",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,9 +186,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "猫依　護刃{tab}佐久間　紅美",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,9 +198,9 @@
   "bytes": 66,
   "box": "staff",
   "jp": "SEISHIRO SAKURAZUKA{tab}OTOYA KAWANO",
-  "en": "",
+  "en": "Seishiro Sakurazuka{tab}Otoya Kawano",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,9 +210,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "桜塚　星史郎{tab}かわのをとや",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,9 +222,9 @@
   "bytes": 54,
   "box": "staff",
   "jp": "YUTO KIGAI{tab}MICHIAKI FURUYA",
-  "en": "",
+  "en": "Yuto Kigai{tab}Michiaki Furuya",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "麒飼　遊人{tab}古屋　道秋",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,9 +246,9 @@
   "bytes": 40,
   "box": "staff",
   "jp": "NATAKU{tab}MOTOKO KUMAI",
-  "en": "",
+  "en": "Nataku{tab}Motoko Kumai",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,9 +258,9 @@
   "bytes": 20,
   "box": "staff",
   "jp": "那吒{tab}くまいもとこ",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,9 +270,9 @@
   "bytes": 58,
   "box": "staff",
   "jp": "KUSANAGI SHIYU{tab}MASAKI AIZAWA",
-  "en": "",
+  "en": "Shiyu Kusanagi{tab}Masaki Aizawa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "志勇　草薙{tab}相沢　正輝",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,9 +294,9 @@
   "bytes": 48,
   "box": "staff",
   "jp": "KAREN KASUMI{tab}YOKO SOUMI",
-  "en": "",
+  "en": "Karen Kasumi{tab}Yoko Soumi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,9 +306,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "夏澄　火煉{tab}沢海　陽子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,9 +318,9 @@
   "bytes": 68,
   "box": "staff",
   "jp": "SEIICHIRO AOKI{tab}TOSHIYUKI MORIKAWA",
-  "en": "",
+  "en": "Seiichiro Aoki{tab}Toshiyuki Morikawa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "蒼軌　征一狼{tab}森川　智之",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,9 +342,9 @@
   "bytes": 64,
   "box": "staff",
   "jp": "SATSUKI YATOUJI{tab}HOUKO KUWASHIMA",
-  "en": "",
+  "en": "Satsuki Yatoji{tab}Houko Kuwashima",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,9 +354,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "八頭司　颯姫{tab}桑島　法子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,9 +366,9 @@
   "bytes": 48,
   "box": "staff",
   "jp": "KAKYOU KUDUKI{tab}YUJI UEDA",
-  "en": "",
+  "en": "Kakyo Kuzuki{tab}Yuji Ueda",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,9 +378,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "玖月　牙暁{tab}上田　祐司",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
   "bytes": 6,
   "box": "staff",
   "jp": "原作",
-  "en": "",
+  "en": "ORIGINAL WORK",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,9 +438,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　ＣＬＡＭＰ",
-  "en": "",
+  "en": "  CLAMP",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,9 +450,9 @@
   "bytes": 36,
   "box": "staff",
   "jp": "　　月刊ＡＳＵＫＡ（角川書店）連載",
-  "en": "",
+  "en": "  Serialized in Monthly ASUKA (Kadokawa Shoten)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "企画協力",
-  "en": "",
+  "en": "PLANNING ASSISTANCE",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -498,9 +498,9 @@
   "bytes": 52,
   "box": "staff",
   "jp": "　KEIICHI SEGAWA(KADOKAWA)",
-  "en": "",
+  "en": "  Keiichi Segawa (Kadokawa)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -510,9 +510,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　瀬川　圭一（角川書店）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -558,9 +558,9 @@
   "bytes": 20,
   "box": "staff",
   "jp": "アニメーション製作",
-  "en": "",
+  "en": "ANIMATION PRODUCTION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "　マッドハウス",
-  "en": "",
+  "en": "  Madhouse",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,9 +606,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "作画監督",
-  "en": "",
+  "en": "ANIMATION DIRECTOR",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　SATOSHI TASAKI",
-  "en": "",
+  "en": "  Satoshi Tasaki",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -630,9 +630,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　田崎　聡",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,9 +666,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "コンテ・演出",
-  "en": "",
+  "en": "STORYBOARD & DIRECTION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -678,9 +678,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　HIDEO HAYASHI",
-  "en": "",
+  "en": "  Hideo Hayashi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -690,9 +690,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　林　秀夫",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -726,9 +726,9 @@
   "bytes": 6,
   "box": "staff",
   "jp": "原画",
-  "en": "",
+  "en": "KEY ANIMATION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -738,9 +738,9 @@
   "bytes": 62,
   "box": "staff",
   "jp": "　MASAHIKO OTA{tab}HIROSHI HAMASAKI",
-  "en": "",
+  "en": "  Masahiko Ota{tab}Hiroshi Hamasaki",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -750,9 +750,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　大田　雅彦{tab}浜崎　博嗣",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
   "bytes": 68,
   "box": "staff",
   "jp": "　HARUO SOTOZAKI{tab}TOSHIHIRO KIKUCHI",
-  "en": "",
+  "en": "  Haruo Sotozaki{tab}Toshihiro Kikuchi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -774,9 +774,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　外崎　春男{tab}菊池　聡延",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -786,9 +786,9 @@
   "bytes": 68,
   "box": "staff",
   "jp": "　NORIMITSU SUZUKI{tab}SHINPEI TOMOOKA",
-  "en": "",
+  "en": "  Norimitsu Suzuki{tab}Shinpei Tomooka",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -798,9 +798,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　鈴木　典光{tab}友岡　新平",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,9 +810,9 @@
   "bytes": 60,
   "box": "staff",
   "jp": "　YOSHIKO OKUDA{tab}MASAHITO EMOTO",
-  "en": "",
+  "en": "  Yoshiko Okuda{tab}Masahito Emoto",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -822,9 +822,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　奥田　佳子{tab}江本　正弘{tab}",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "第２原画",
-  "en": "",
+  "en": "SECOND KEY ANIMATION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -870,9 +870,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＢＡＥＫ　ＳＯＮＧ－ＯＫ",
-  "en": "",
+  "en": "  Baek Song-ok",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -882,9 +882,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＣＨＯ　ＹＯＮＧ－ＲＡＥ",
-  "en": "",
+  "en": "  Cho Yong-rae",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -894,9 +894,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　ＬＥＥ　ＤＯＮＧ－ＷＯＯＫ",
-  "en": "",
+  "en": "  Lee Dong-wook",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -930,9 +930,9 @@
   "bytes": 6,
   "box": "staff",
   "jp": "美術",
-  "en": "",
+  "en": "ART",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -942,9 +942,9 @@
   "bytes": 40,
   "box": "staff",
   "jp": "　NORIHIKO YOKOMATSU",
-  "en": "",
+  "en": "  Norihiko Yokomatsu (Studio Wyeth)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　横松　紀彦（スタジオワイエス）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -990,9 +990,9 @@
   "bytes": 6,
   "box": "staff",
   "jp": "背景",
-  "en": "",
+  "en": "BACKGROUND ART",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,9 +1002,9 @@
   "bytes": 66,
   "box": "staff",
   "jp": "　HITOSHI NAGASAKI{tab}YUKO KOBAYASHI",
-  "en": "",
+  "en": "  Hitoshi Nagasaki{tab}Yuko Kobayashi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1014,9 +1014,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　長崎　斉{tab}小林　祐子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1026,9 +1026,9 @@
   "bytes": 62,
   "box": "staff",
   "jp": "　SHINICHI UEHARA{tab}HIDEYUKI UENO",
-  "en": "",
+  "en": "  Shinichi Uehara{tab}Hideyuki Ueno",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1038,9 +1038,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　上原　伸一{tab}上野　秀行",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,9 +1050,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　ＬＥＥ　ＣＨＥＯＮ－ＢＯＫ",
-  "en": "",
+  "en": "  Lee Cheon-bok",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1062,9 +1062,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＫＩＭ　ＣＨＵＬ－ＫＹＵ",
-  "en": "",
+  "en": "  Kim Chul-kyu",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,9 +1098,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "背景・スキャン",
-  "en": "",
+  "en": "BACKGROUNDS & SCANNING",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1110,9 +1110,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　HIROAKI SATO",
-  "en": "",
+  "en": "  Hiroaki Sato",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1122,9 +1122,9 @@
   "bytes": 18,
   "box": "staff",
   "jp": "　さとうひろあき",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1158,9 +1158,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "動画検査",
-  "en": "",
+  "en": "IN-BETWEEN CHECKING",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1170,9 +1170,9 @@
   "bytes": 62,
   "box": "staff",
   "jp": "　KAYO SAKAZUME{tab}SAKIKO WATANABE",
-  "en": "",
+  "en": "  Kayo Sakazume{tab}Sakiko Watanabe",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1182,9 +1182,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　坂詰　かよ{tab}渡辺　佐紀子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1218,9 +1218,9 @@
   "bytes": 6,
   "box": "staff",
   "jp": "動画",
-  "en": "",
+  "en": "IN-BETWEEN ANIMATION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　ERIKO KUBOKAWA",
-  "en": "",
+  "en": "  Eriko Kubokawa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1242,9 +1242,9 @@
   "bytes": 18,
   "box": "staff",
   "jp": "　久保川　絵梨子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1254,9 +1254,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　MASAYUKI KOJIMA",
-  "en": "",
+  "en": "  Masayuki Kojima",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1266,9 +1266,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　小島　昌之",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1278,9 +1278,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　LEE GA JIN",
-  "en": "",
+  "en": "  Lee Ga Jin",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　李　佳珍",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1302,9 +1302,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　TETSUO HIRAKAWA",
-  "en": "",
+  "en": "  Tetsuo Hirakawa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1314,9 +1314,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　平川　哲夫",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1326,9 +1326,9 @@
   "bytes": 36,
   "box": "staff",
   "jp": "　YOSHIHIRO KANEKO",
-  "en": "",
+  "en": "  Yoshihiro Kaneko",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1338,9 +1338,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　金子　好宏",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1350,9 +1350,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　KANAE MIYOSHI",
-  "en": "",
+  "en": "  Kanae Miyoshi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1362,9 +1362,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "　三好　加奈江",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1374,9 +1374,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　KEIKO YAMASHITA",
-  "en": "",
+  "en": "  Keiko Yamashita",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,9 +1386,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　山下　佳子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1398,9 +1398,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　HIDEHIKO SAWADA",
-  "en": "",
+  "en": "  Hidehiko Sawada",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1410,9 +1410,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　澤田　英彦",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1422,9 +1422,9 @@
   "bytes": 36,
   "box": "staff",
   "jp": "　MAKOTO YOSHIMURA",
-  "en": "",
+  "en": "  Makoto Yoshimura",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1434,9 +1434,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　吉村　誠",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1446,9 +1446,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　KAYO IKEDA",
-  "en": "",
+  "en": "  Kayo Ikeda",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1458,9 +1458,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　池田　佳代",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1470,9 +1470,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　MICHIKO NAGANO",
-  "en": "",
+  "en": "  Michiko Nagano",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　長野　路子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1494,9 +1494,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　KAZUAKI IMAI",
-  "en": "",
+  "en": "  Kazuaki Imai",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1506,9 +1506,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　今井　一暁",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1518,9 +1518,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　ＹＯＮＵＮ　ＭＹＵＮＧ－ＨＥＥ",
-  "en": "",
+  "en": "  Yonun Myung-hee",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1530,9 +1530,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　ＨＷＡＮＧ　ＳＯＯＮ－ＨＡ",
-  "en": "",
+  "en": "  Hwang Soon-ha",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1542,9 +1542,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　ＪＥＯＮＧ　ＹＯＵＮ－ＨＥＥ",
-  "en": "",
+  "en": "  Jeong Youn-hee",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1554,9 +1554,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　ＫＩＭ　ＥＵＮ－ＳＵＮ",
-  "en": "",
+  "en": "  Kim Eun-sun",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1566,9 +1566,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＪＡＮＧ　ＣＨＥＬ－ＨＯ",
-  "en": "",
+  "en": "  Jang Chel-ho",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1578,9 +1578,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　ＫＩＭ　ＭＩ－ＳＵＫ",
-  "en": "",
+  "en": "  Kim Mi-suk",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1590,9 +1590,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　ＰＡＲＫ　ＳＥ－ＲＡ",
-  "en": "",
+  "en": "  Park Se-ra",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1602,9 +1602,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　ＰＡＲＫ　ＨＯＵ－ＪＵＮＧ",
-  "en": "",
+  "en": "  Park Hou-jung",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1614,9 +1614,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＳＥＯ　ＫＵＭ－ＳＯＯＫ",
-  "en": "",
+  "en": "  Seo Kum-sook",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1626,9 +1626,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＡＮ　ＭＩ－ＫＹＯＵＮＧ",
-  "en": "",
+  "en": "  An Mi-kyoung",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1638,9 +1638,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　ＹＡＮＧ　ＹＵＮ－ＪＵ",
-  "en": "",
+  "en": "  Yang Yun-ju",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1650,9 +1650,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　ＬＥＥ　ＳＯＯＮ－ＹＯＵＮＧ",
-  "en": "",
+  "en": "  Lee Soon-young",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1686,9 +1686,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "色彩設計",
-  "en": "",
+  "en": "COLOR DESIGN",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1698,9 +1698,9 @@
   "bytes": 38,
   "box": "staff",
   "jp": "　SATOSHI HASHIMOTO",
-  "en": "",
+  "en": "  Satoshi Hashimoto",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1710,9 +1710,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　橋本　賢",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1746,9 +1746,9 @@
   "bytes": 18,
   "box": "staff",
   "jp": "デジタルペイント",
-  "en": "",
+  "en": "DIGITAL PAINT",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1758,9 +1758,9 @@
   "bytes": 40,
   "box": "staff",
   "jp": "　YOSHINORI HORIKAWA",
-  "en": "",
+  "en": "  Yoshinori Horikawa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1770,9 +1770,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　堀川　佳典",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1782,9 +1782,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　MASAKO TORIKATA",
-  "en": "",
+  "en": "  Masako Torikata",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1794,9 +1794,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　鳥形　昌子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1806,9 +1806,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　MAYUMI HORIE",
-  "en": "",
+  "en": "  Mayumi Horie",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1818,9 +1818,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "　堀江　真由美",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1830,9 +1830,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　RIE FUJIWARA",
-  "en": "",
+  "en": "  Rie Fujiwara",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1842,9 +1842,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　藤原　里恵",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1854,9 +1854,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　NORIKO KIKUI",
-  "en": "",
+  "en": "  Noriko Kikui",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1866,9 +1866,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　菊井　紀子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1878,9 +1878,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　YUYA NISHIDA",
-  "en": "",
+  "en": "  Yuya Nishida",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1890,9 +1890,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　西田　祐也",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1902,9 +1902,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　KENJI TAKAOKA",
-  "en": "",
+  "en": "  Kenji Takaoka",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1914,9 +1914,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　高岡　賢児",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1926,9 +1926,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　ＳＥＯ　ＳＡＥＮＧ－ＨＯＥ",
-  "en": "",
+  "en": "  Seo Saeng-hoe",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1938,9 +1938,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　ＣＨＯＩ　ＨＥＥ－ＫＹＯＵＮＧ",
-  "en": "",
+  "en": "  Choi Hee-kyoung",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1950,9 +1950,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　ＫＩＭ　ＹＥＯ－ＲＯＫ",
-  "en": "",
+  "en": "  Kim Yeo-rok",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1962,9 +1962,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　ＬＥＥ　ＹＯＵＮＧ－ＳＩＥ",
-  "en": "",
+  "en": "  Lee Young-sie",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1974,9 +1974,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　ＫＡＮＧ　ＥＵＮ－ＹＯＵＮＧ",
-  "en": "",
+  "en": "  Kang Eun-young",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1986,9 +1986,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＫＩＭ　ＨＹＵＮ－ＳＵＫ",
-  "en": "",
+  "en": "  Kim Hyun-suk",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1998,9 +1998,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　ＣＨＯＩ　ＳＵ－ＲＡ",
-  "en": "",
+  "en": "  Choi Su-ra",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2010,9 +2010,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　ＣＨＯＩ　ＢＯ－ＲＡ",
-  "en": "",
+  "en": "  Choi Bo-ra",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2022,9 +2022,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　ＳＨＩＮ　ＨＹＥ－ＭＩ",
-  "en": "",
+  "en": "  Shin Hye-mi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2034,9 +2034,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＳＥＯ　ＳＵＮＧ－ＨＥＥ",
-  "en": "",
+  "en": "  Seo Sung-hee",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2046,9 +2046,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　ＣＨＯＩ　ＫＩ－ＪＥＯＮＧ",
-  "en": "",
+  "en": "  Choi Ki-jeong",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2058,9 +2058,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　ＣＨＯＩ　ＹＯＵＮＧ－ＳＯＯＮ",
-  "en": "",
+  "en": "  Choi Young-soon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2070,9 +2070,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＪＵＮ　ＪＵＮＧ－ＳＵＫ",
-  "en": "",
+  "en": "  Jun Jung-suk",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2082,9 +2082,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＹＩＭ　ＪＥＯＮＧ－ＡＨ",
-  "en": "",
+  "en": "  Yim Jeong-ah",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2094,9 +2094,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＣＨＯＩ　ＨＹＵＮ－ＯＫ",
-  "en": "",
+  "en": "  Choi Hyun-ok",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2106,9 +2106,9 @@
   "bytes": 20,
   "box": "staff",
   "jp": "　ＮＡ　ＭＩ－ＡＥ",
-  "en": "",
+  "en": "  Na Mi-ae",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2118,9 +2118,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＫＡＮＧ　ＯＨ－ＳＯＯＮ",
-  "en": "",
+  "en": "  Kang Oh-soon",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2130,9 +2130,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　ＫＩＭ　ＫＹＯＵＮＧ－ＭＩ",
-  "en": "",
+  "en": "  Kim Kyoung-mi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2142,9 +2142,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　ＲＡ　ＹＯＵＮＧ－ＳＵＫ",
-  "en": "",
+  "en": "  Ra Young-suk",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2178,9 +2178,9 @@
   "bytes": 6,
   "box": "staff",
   "jp": "特効",
-  "en": "",
+  "en": "SPECIAL EFFECTS",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2190,9 +2190,9 @@
   "bytes": 62,
   "box": "staff",
   "jp": "　KUMIKO TANIGUCHI{tab}SACHI SUZUKI",
-  "en": "",
+  "en": "  Kumiko Taniguchi{tab}Sachi Suzuki",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2202,9 +2202,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　谷口　久美子{tab}鈴木　さち",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2238,9 +2238,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "撮影監督",
-  "en": "",
+  "en": "DIRECTOR OF PHOTOGRAPHY",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,9 +2250,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　TAKAHIRO MIYATA",
-  "en": "",
+  "en": "  Takahiro Miyata",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2262,9 +2262,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　宮田　崇弘",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2298,9 +2298,9 @@
   "bytes": 6,
   "box": "staff",
   "jp": "撮影",
-  "en": "",
+  "en": "PHOTOGRAPHY",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2310,9 +2310,9 @@
   "bytes": 52,
   "box": "staff",
   "jp": "　TAKASHI KUDOU{tab}KOH OIZUMI",
-  "en": "",
+  "en": "  Takashi Kudou{tab}Koh Oizumi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2322,9 +2322,9 @@
   "bytes": 22,
   "box": "staff",
   "jp": "　工藤　崇{tab}大泉　鉱",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2358,9 +2358,9 @@
   "bytes": 18,
   "box": "staff",
   "jp": "オフライン・編集",
-  "en": "",
+  "en": "OFFLINE EDITING",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2370,9 +2370,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　SEYAMA EDITOR",
-  "en": "",
+  "en": "  Seyama Editing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2382,9 +2382,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　瀬山編集",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2394,9 +2394,9 @@
   "bytes": 66,
   "box": "staff",
   "jp": "　TAKESHI SEYAMA{tab}MUTSUMI TAKEMIYA",
-  "en": "",
+  "en": "  Takeshi Seyama{tab}Mutsumi Takemiya",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2406,9 +2406,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　瀬山　武司{tab}武宮　睦",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2442,9 +2442,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "オンライン編集",
-  "en": "",
+  "en": "ONLINE EDITING",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2454,9 +2454,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　Q-TEC",
-  "en": "",
+  "en": "  Q-TEC",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2466,9 +2466,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "　キューテック",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2478,9 +2478,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　KAZUNORI OKADA",
-  "en": "",
+  "en": "  Kazunori Okada",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2490,9 +2490,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　岡田　和憲",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2526,9 +2526,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "音響監督",
-  "en": "",
+  "en": "SOUND DIRECTOR",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2538,9 +2538,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　YASUNORI HONDA",
-  "en": "",
+  "en": "  Yasunori Honda",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2550,9 +2550,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　本田　保則",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2586,9 +2586,9 @@
   "bytes": 6,
   "box": "staff",
   "jp": "効果",
-  "en": "",
+  "en": "SOUND EFFECTS",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2598,9 +2598,9 @@
   "bytes": 58,
   "box": "staff",
   "jp": "　SHIZUO KURAHASHI(SOUND BOX)",
-  "en": "",
+  "en": "  Shizuo Kurahashi (Sound Box)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2610,9 +2610,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　倉橋　静男（サウンドボックス）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2646,9 +2646,9 @@
   "bytes": 6,
   "box": "staff",
   "jp": "録音",
-  "en": "",
+  "en": "RECORDING",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2658,9 +2658,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　OSAMU ICHIKAWA",
-  "en": "",
+  "en": "  Osamu Ichikawa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2670,9 +2670,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　市川　修",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2706,9 +2706,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "録音助手",
-  "en": "",
+  "en": "RECORDING ASSISTANT",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2718,9 +2718,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　ERINA WATANABE",
-  "en": "",
+  "en": "  Erina Watanabe",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2730,9 +2730,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "　渡辺　絵理奈",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2766,9 +2766,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "録音スタジオ",
-  "en": "",
+  "en": "RECORDING STUDIO",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2778,9 +2778,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　TAVAC",
-  "en": "",
+  "en": "  TAVAC",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2790,9 +2790,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　タバック",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2826,9 +2826,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "音響制作",
-  "en": "",
+  "en": "SOUND PRODUCTION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2838,9 +2838,9 @@
   "bytes": 50,
   "box": "staff",
   "jp": "　ARTS PRO(KAORU MACHIDA)",
-  "en": "",
+  "en": "  Arts Pro (Kaoru Machida)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2850,9 +2850,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　アーツプロ（町田　薫）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2886,9 +2886,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "制作担当",
-  "en": "",
+  "en": "PRODUCTION MANAGER",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2898,9 +2898,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　AKIRA SHINOHARA",
-  "en": "",
+  "en": "  Akira Shinohara",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2910,9 +2910,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　篠原　昭",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2946,9 +2946,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "制作進行",
-  "en": "",
+  "en": "PRODUCTION ASSISTANT",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2958,9 +2958,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　TOMOHIKO ITO",
-  "en": "",
+  "en": "  Tomohiko Ito",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2970,9 +2970,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　伊藤　智彦",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3006,9 +3006,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "デジタル・制作",
-  "en": "",
+  "en": "DIGITAL PRODUCTION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3018,9 +3018,9 @@
   "bytes": 38,
   "box": "staff",
   "jp": "　YOSHIMICHI MURATA",
-  "en": "",
+  "en": "  Yoshimichi Murata",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3030,9 +3030,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　村田　好通",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3042,9 +3042,9 @@
   "bytes": 62,
   "box": "staff",
   "jp": "　AKI ITAGAKI{tab}RYOUHEI TAKAHASHI",
-  "en": "",
+  "en": "  Aki Itagaki{tab}Ryouhei Takahashi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3054,9 +3054,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　板垣　亜紀{tab}高橋　亮平",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3090,9 +3090,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "イラスト",
-  "en": "",
+  "en": "ILLUSTRATION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3102,9 +3102,9 @@
   "bytes": 66,
   "box": "staff",
   "jp": "　SATOSHI TAZAKI{tab}KUNIHIKO SAKURAI",
-  "en": "",
+  "en": "  Satoshi Tasaki{tab}Kunihiko Sakurai",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3114,9 +3114,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　田崎　聡{tab}桜井　邦彦",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3126,9 +3126,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　YOSHIKO OKUDA",
-  "en": "",
+  "en": "  Yoshiko Okuda",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3138,9 +3138,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　奥田　佳子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3186,9 +3186,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "ゲームソフトウェア制作",
-  "en": "",
+  "en": "GAME SOFTWARE PRODUCTION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3198,9 +3198,9 @@
   "bytes": 22,
   "box": "staff",
   "jp": "　株式会社　タイトー",
-  "en": "",
+  "en": "  Taito Corporation",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3210,9 +3210,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　株式会社　アトリエドゥーブル",
-  "en": "",
+  "en": "  Atelier Double Co., Ltd.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3246,9 +3246,9 @@
   "bytes": 22,
   "box": "staff",
   "jp": "ゲームプロデューサー",
-  "en": "",
+  "en": "GAME PRODUCERS",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3258,9 +3258,9 @@
   "bytes": 66,
   "box": "staff",
   "jp": "　TAKESHI KAMIMURA{tab}KOKI TAKAHASHI",
-  "en": "",
+  "en": "  Takeshi Kamimura{tab}Koki Takahashi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3270,9 +3270,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　神村　武{tab}高橋　光規",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3306,9 +3306,9 @@
   "bytes": 20,
   "box": "staff",
   "jp": "ゲームディレクター",
-  "en": "",
+  "en": "GAME DIRECTORS",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3318,9 +3318,9 @@
   "bytes": 66,
   "box": "staff",
   "jp": "　TOMOHISA YAMASHITA{tab}TAKASHI MUTO",
-  "en": "",
+  "en": "  Tomohisa Yamashita{tab}Takashi Muto",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3330,9 +3330,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　山下　智久{tab}武藤　孝",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3366,9 +3366,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "ゲームデザイン",
-  "en": "",
+  "en": "GAME DESIGN",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3378,9 +3378,9 @@
   "bytes": 66,
   "box": "staff",
   "jp": "　TOMOHISA YAMASHITA{tab}KENGO MIYATA",
-  "en": "",
+  "en": "  Tomohisa Yamashita{tab}Kengo Miyata",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3390,9 +3390,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　山下　智久{tab}宮田　健吾",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3402,9 +3402,9 @@
   "bytes": 62,
   "box": "staff",
   "jp": "　SHINGO MOCHIZUKI{tab}AKIHIRO TODA",
-  "en": "",
+  "en": "  Shingo Mochizuki{tab}Akihiro Toda",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3414,9 +3414,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　望月　進吾{tab}戸田　明宏",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3426,9 +3426,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　TAKASHI MUTO",
-  "en": "",
+  "en": "  Takashi Muto",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3438,9 +3438,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　武藤　孝",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3474,9 +3474,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "ソフトウェア",
-  "en": "",
+  "en": "SOFTWARE",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3486,9 +3486,9 @@
   "bytes": 62,
   "box": "staff",
   "jp": "　SHINGO MOCHIZUKI{tab}TAKASHI MUTO",
-  "en": "",
+  "en": "  Shingo Mochizuki{tab}Takashi Muto",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3498,9 +3498,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　望月　進吾{tab}武藤　孝",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3510,9 +3510,9 @@
   "bytes": 56,
   "box": "staff",
   "jp": "　JUN AJIKI{tab}SHIGERU TAKEYAMA",
-  "en": "",
+  "en": "  Jun Ajiki{tab}Shigeru Takeyama",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3522,9 +3522,9 @@
   "bytes": 22,
   "box": "staff",
   "jp": "　安食　潤{tab}武山　茂",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3558,9 +3558,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "グラフィック",
-  "en": "",
+  "en": "GRAPHICS",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3570,9 +3570,9 @@
   "bytes": 50,
   "box": "staff",
   "jp": "　AKIHIRO TODA{tab}YOKO HONMA",
-  "en": "",
+  "en": "  Akihiro Toda{tab}Yoko Honma",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3582,9 +3582,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　戸田　明宏{tab}本間　陽子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3594,9 +3594,9 @@
   "bytes": 62,
   "box": "staff",
   "jp": "　TORU SASAKI{tab}MASAHIKO ICHIMARU",
-  "en": "",
+  "en": "  Toru Sasaki{tab}Masahiko Ichimaru",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3606,9 +3606,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　佐々木　徹{tab}市丸　雅彦",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3618,9 +3618,9 @@
   "bytes": 64,
   "box": "staff",
   "jp": "　TOMOHIRO ABE{tab}NOBUHIRO FUJIMOTO",
-  "en": "",
+  "en": "  Tomohiro Abe{tab}Nobuhiro Fujimoto",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3630,9 +3630,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　阿部　智広{tab}藤本　信弘",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3642,9 +3642,9 @@
   "bytes": 62,
   "box": "staff",
   "jp": "　HISASHI NANAMI{tab}FUMIE ISHINAKA",
-  "en": "",
+  "en": "  Hisashi Nanami{tab}Fumie Ishinaka",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3654,9 +3654,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　名波　久志{tab}石中　史恵",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3666,9 +3666,9 @@
   "bytes": 68,
   "box": "staff",
   "jp": "　YASUTOKU TAKAHASHI{tab}TAKAFUMI MAJA",
-  "en": "",
+  "en": "  Yasutoku Takahashi{tab}Takafumi Maja",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3678,9 +3678,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　高橋　保徳{tab}真謝　高史",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3690,9 +3690,9 @@
   "bytes": 68,
   "box": "staff",
   "jp": "　KURIKO KASHIMA{tab}NORITAKA KAWAMOTO",
-  "en": "",
+  "en": "  Kuriko Kashima{tab}Noritaka Kawamoto",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3702,9 +3702,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　鹿島　久里子{tab}河本　憲孝",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3738,9 +3738,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "サウンド",
-  "en": "",
+  "en": "SOUND",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3750,9 +3750,9 @@
   "bytes": 38,
   "box": "staff",
   "jp": "　SHIGERU MATSUYAMA",
-  "en": "",
+  "en": "  Shigeru Matsuyama",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3762,9 +3762,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　松山　繁",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3774,9 +3774,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　SHINYA FUKUDA",
-  "en": "",
+  "en": "  Shinya Fukuda",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3786,9 +3786,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　福田　真也",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3798,9 +3798,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　KOU HAYASHI",
-  "en": "",
+  "en": "  Kou Hayashi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3810,9 +3810,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　林　　康",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3858,9 +3858,9 @@
   "bytes": 6,
   "box": "staff",
   "jp": "監修",
-  "en": "",
+  "en": "SUPERVISION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3870,9 +3870,9 @@
   "bytes": 56,
   "box": "staff",
   "jp": "　YUICHIROU SAITO(MAD HOUSE)",
-  "en": "",
+  "en": "  Yuichirou Saito (Madhouse)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3882,9 +3882,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　斎藤　優一郎（マッドハウス）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3894,9 +3894,9 @@
   "bytes": 56,
   "box": "staff",
   "jp": "　AKIRA SHINOHARA(MAD HOUSE)",
-  "en": "",
+  "en": "  Akira Shinohara (Madhouse)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3906,9 +3906,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　篠原　昭（マッドハウス）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3918,9 +3918,9 @@
   "bytes": 56,
   "box": "staff",
   "jp": "　KEISUKE SUGAWARA(KADOKAWA)",
-  "en": "",
+  "en": "  Keisuke Sugawara (Kadokawa)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3930,9 +3930,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　菅原　啓介（角川書店）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3978,9 +3978,9 @@
   "bytes": 10,
   "box": "staff",
   "jp": "特別出演",
-  "en": "",
+  "en": "SPECIAL APPEARANCE",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3990,9 +3990,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　MYUJI/K-ROCK ",
-  "en": "",
+  "en": "  Myuji / K-ROCK ",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4002,9 +4002,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　美勇士／Ｋ－ＲＯＣＫ",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4038,9 +4038,9 @@
   "bytes": 20,
   "box": "staff",
   "jp": "スペシャルサンクス",
-  "en": "",
+  "en": "SPECIAL THANKS",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4050,9 +4050,9 @@
   "bytes": 64,
   "box": "staff",
   "jp": "　HIROSHI AOKI{tab}NORITAKA KAWAMOTO",
-  "en": "",
+  "en": "  Hiroshi Aoki{tab}Noritaka Kawamoto",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4062,9 +4062,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　青木　洋{tab}河本　憲孝",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4074,9 +4074,9 @@
   "bytes": 66,
   "box": "staff",
   "jp": "　TSUTOMU MATSUDA{tab}KOUJIROU MODEKI",
-  "en": "",
+  "en": "  Tsutomu Matsuda{tab}Koujirou Modeki",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4086,9 +4086,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　松田　勉{tab}茂出木　浩二郎",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4098,9 +4098,9 @@
   "bytes": 62,
   "box": "staff",
   "jp": "　HIROSHI KANDA{tab}MASAKI ISHIKAWA",
-  "en": "",
+  "en": "  Hiroshi Kanda{tab}Masaki Ishikawa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4110,9 +4110,9 @@
   "bytes": 24,
   "box": "staff",
   "jp": "　神田　潤{tab}石川　雅樹",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4122,9 +4122,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　KAZUYA KOZU",
-  "en": "",
+  "en": "  Kazuya Kozu",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4134,9 +4134,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　神津　和也",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4158,9 +4158,9 @@
   "bytes": 34,
   "box": "staff",
   "jp": "　SATOSHI HIRAYAE",
-  "en": "",
+  "en": "  Satoshi Hirayae",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4170,9 +4170,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　平八重　諭",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4182,9 +4182,9 @@
   "bytes": 40,
   "box": "staff",
   "jp": "　TAKAHIRO SHIMAMOTO",
-  "en": "",
+  "en": "  Takahiro Shimamoto",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4194,9 +4194,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　島本　尚宏",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4206,9 +4206,9 @@
   "bytes": 42,
   "box": "staff",
   "jp": "　KENTAROU MICHISHITA",
-  "en": "",
+  "en": "  Kentarou Michishita",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4218,9 +4218,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "　道下　顕太郎",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4242,9 +4242,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　株式会社　オフィスクリエイト",
-  "en": "",
+  "en": "  Office Create Co., Ltd.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4278,9 +4278,9 @@
   "bytes": 62,
   "box": "staff",
   "jp": "　SHINNOSUKE WATANABE(KADOKAWA)",
-  "en": "",
+  "en": "  Shinnosuke Watanabe (Kadokawa)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4290,9 +4290,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　渡辺　慎之介（角川書店）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4302,9 +4302,9 @@
   "bytes": 54,
   "box": "staff",
   "jp": "　MAKIKO NAKAMITI(KADOKAWA)",
-  "en": "",
+  "en": "  Makiko Nakamiti (Kadokawa)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4314,9 +4314,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　中道　真記子（角川書店）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4326,9 +4326,9 @@
   "bytes": 44,
   "box": "staff",
   "jp": "　ASUKA ITOI(KADOKAWA)",
-  "en": "",
+  "en": "  Asuka Itoi (Kadokawa)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4338,9 +4338,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　糸井　明日香（角川書店）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4350,9 +4350,9 @@
   "bytes": 50,
   "box": "staff",
   "jp": "　SEIITI HATIYA(KADOKAWA)",
-  "en": "",
+  "en": "  Seiiti Hatiya (Kadokawa)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4362,9 +4362,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　蜂屋　誠一　（角川書店）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4374,9 +4374,9 @@
   "bytes": 60,
   "box": "staff",
   "jp": "　SHINJI KOMORI(BANDAI VISUAL)",
-  "en": "",
+  "en": "  Shinji Komori (Bandai Visual)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4386,9 +4386,9 @@
   "bytes": 38,
   "box": "staff",
   "jp": "　小森　伸二　（バンダイビジュアル）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4398,9 +4398,9 @@
   "bytes": 48,
   "box": "staff",
   "jp": "　YUUSUKE SASAKI(BANDAI)",
-  "en": "",
+  "en": "  Yuusuke Sasaki (Bandai)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4410,9 +4410,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　佐々木　祐介（バンダイ）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4446,9 +4446,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "プロモーション",
-  "en": "",
+  "en": "PROMOTION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4458,9 +4458,9 @@
   "bytes": 48,
   "box": "staff",
   "jp": "　SEIKO FUJISAWA(BANDAI)",
-  "en": "",
+  "en": "  Seiko Fujisawa (Bandai)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4470,9 +4470,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　藤沢　聖子（バンダイ）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4482,9 +4482,9 @@
   "bytes": 48,
   "box": "staff",
   "jp": "　KATSUNORI KUBO(BANDAI)",
-  "en": "",
+  "en": "  Katsunori Kubo (Bandai)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4494,9 +4494,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　久保　勝範（バンダイ）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4506,9 +4506,9 @@
   "bytes": 42,
   "box": "staff",
   "jp": "　GO KUROSAWA(BANDAI)",
-  "en": "",
+  "en": "  Go Kurosawa (Bandai)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4518,9 +4518,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　黒澤　豪　（バンダイ）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4530,9 +4530,9 @@
   "bytes": 50,
   "box": "staff",
   "jp": "　YOUKO YATSUZUKA(BANDAI)",
-  "en": "",
+  "en": "  Youko Yatsuzuka (Bandai)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4542,9 +4542,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　八束　洋子（バンダイ）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4578,9 +4578,9 @@
   "bytes": 6,
   "box": "staff",
   "jp": "営業",
-  "en": "",
+  "en": "SALES",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4590,9 +4590,9 @@
   "bytes": 48,
   "box": "staff",
   "jp": "　TOSHIHIKO UEDA(BANDAI)",
-  "en": "",
+  "en": "  Toshihiko Ueda (Bandai)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4602,9 +4602,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　植田　貴彦（バンダイ）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4614,9 +4614,9 @@
   "bytes": 52,
   "box": "staff",
   "jp": "　FUYUKI NISHIZAWA(BANDAI)",
-  "en": "",
+  "en": "  Fuyuki Nishizawa (Bandai)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4626,9 +4626,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　西澤　冬樹（バンダイ）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4638,9 +4638,9 @@
   "bytes": 40,
   "box": "staff",
   "jp": "　RIO NAKATA(BANDAI)",
-  "en": "",
+  "en": "  Rio Nakata (Bandai)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4650,9 +4650,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "　中田　理生（バンダイ）",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4686,9 +4686,9 @@
   "bytes": 16,
   "box": "staff",
   "jp": "プロデューサー",
-  "en": "",
+  "en": "PRODUCER",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4698,9 +4698,9 @@
   "bytes": 30,
   "box": "staff",
   "jp": "　MASAZUMI KATO",
-  "en": "",
+  "en": "  Masazumi Kato",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4710,9 +4710,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　加藤　正純",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4758,9 +4758,9 @@
   "bytes": 22,
   "box": "staff",
   "jp": "チーフプロデューサー",
-  "en": "",
+  "en": "CHIEF PRODUCERS",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4770,9 +4770,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　TAKASHI AOYAMA",
-  "en": "",
+  "en": "  Takashi Aoyama",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4782,9 +4782,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "　青山　高",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4794,9 +4794,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "　SEIKO FUJISAWA",
-  "en": "",
+  "en": "  Seiko Fujisawa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4806,9 +4806,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　藤沢　聖子",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4854,9 +4854,9 @@
   "bytes": 32,
   "box": "staff",
   "jp": "エグゼクティブ・プロデューサー",
-  "en": "",
+  "en": "EXECUTIVE PRODUCER",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4866,9 +4866,9 @@
   "bytes": 28,
   "box": "staff",
   "jp": "　SHIN UNOZAWA",
-  "en": "",
+  "en": "  Shin Unozawa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4878,9 +4878,9 @@
   "bytes": 14,
   "box": "staff",
   "jp": "　鵜之澤　伸",
-  "en": "",
+  "en": "{merged}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4926,9 +4926,9 @@
   "bytes": 12,
   "box": "staff",
   "jp": "企画・製作",
-  "en": "",
+  "en": "PLANNING & PRODUCTION",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4938,9 +4938,9 @@
   "bytes": 22,
   "box": "staff",
   "jp": "　株式会社　バンダイ",
-  "en": "",
+  "en": "  Bandai Co., Ltd.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4962,9 +4962,9 @@
   "bytes": 46,
   "box": "staff",
   "jp": "©ＣＬＡＭＰ・角川書店／ＴＶ「Ｘ」製作委員会",
-  "en": "",
+  "en": "(C)CLAMP/Kadokawa Shoten/X Production Committee",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4974,9 +4974,9 @@
   "bytes": 26,
   "box": "staff",
   "jp": "©ＢＡＮＤＡＩ 2002",
-  "en": "",
+  "en": "(C)BANDAI 2002",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]
