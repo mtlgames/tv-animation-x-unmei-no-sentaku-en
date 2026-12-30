@@ -13,7 +13,10 @@ All findings below are **verified** against the dump in `rom.sha1` (`work/disc-i
 
 ## `PSY2.D` archive table and loader
 - **Table location:** `SLPS_034.59` file offset `0xBF3C` (RAM `0x8001B73C`).
-  - 791 records × 12 bytes: `char name[9]` (ASCII, NUL-padded), `u8 dir` (`0..4`), `u16 start_sector` (2048-byte sector index into `PSY2.D`), followed by a sentinel record at `0xE450` with `dir = 0xFF` and `start_sector = 0xFFF2` (65,522 = archive sector count). **verified** (`tests/test_disc.py`, `tools/archive.py`, disassembly).
+  - Each of the 791 records holds `char name[9]` (ASCII, NUL-padded), `u8 dir` (`0..4`) and `u16 start_sector` (little-endian, 2048-byte sectors into `PSY2.D`).
+  - The blank record at `0xE450` has `dir = 4` and `start_sector = 0xFFF2` (65,522 sectors). This sets the end of `4_TITLE.V`. A separate blank record at `0xE45C` has `dir = 0xFF` and sector zero, terminating the directory. **verified** against the EXE bytes.
+- **Rebuild** (`tools/archive.py`, `tests/test_disc.py`). Both build modes unpack the members to `work/disc-<name>/assets/NNNN_<dir>_<name>`. Edit members there during the build, preserving any original padding needed for roundtrips. The packer follows EXE order, pads partial sectors with zeros and writes only the sector fields through `0xE45A`. It rejects empty members and totals above 65,535 sectors. Check runtime buffer sizes separately before expanding an asset. Compressed model files pass through as stored.
+  - Original `PSY2.D` SHA-1 is `91722f8f84c5d7b6439721ae83efd4454fa78a21`. Original `SLPS_034.59` SHA-1 is `74f35f5be5b79e9003ed02b9bf32f042d1711e31`.
 - **Dynamic lookup & sizing (no hardcoded sectors/sizes):**
   - `0x80010BB4` -> `0x80010BD8(0, 0)` scans `0x8001B73C` until `dir == 0xFF` and builds a per-directory index table at `0x800204C8` (count at `0x800204F0`). **verified** (disassembly).
   - Virtual paths use `@<dir>:<name>` (e.g. `@0:mcmsg.d`, `@1:pfs.b`, `@2:t.msg`). `0x80010DD8` parses `<dir>` and `<name>`; `0x80010D74` looks up the record pointer via `0x80010BD8`; `0x80010DA0` computes byte size as `(next_record.start_sector - cur_record.start_sector) << 11`. **verified** (disassembly).

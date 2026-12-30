@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build — next (Phase 2 passed 2026-12-30). The build packs the disc unpatched so far.
+- **Phase:** 4. Extract — next (Phase 3 passed 2026-12-30). The build still contains the original Japanese assets.
 - **Done:**
   - Phase 0 (setup) passed 2026-12-30: repo wired, emulator/BIOS/mkpsxiso/armips/xdelta3 fetched, `emu.py --selfcheck` passed, `tools/routes/boot.txt` reaches the title screen, disc unpack+repack byte-identical (`tests/test_disc.py`).
   - Phase 1 (research and recon) passed 2026-12-30:
@@ -12,7 +12,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/save_layout.md` + `tools/debug/save.py` + `tests/test_save.py`: full PS1 Memory Card (`BISLPS-03459-X`) 17-block XOR-checksummed save format documented, CLI `inspect`/`edit`, unit tests passing (`tools/check.py`). Real `work/saves/base.mcd` captured from game and edited into `work/saves/unlocked.mcd` (all 11 fighters, all 344/344 gallery items, 99999 pts), verified auto-loading on cold boot via `--sav-cases` (`0x8002855A=0xFF`, `28/28 ok`).
     - `tools/debug/viewer.lua`: renders any string id in the game's own renderer with `TEXT <group>:<hex>` logging for all three text tables — `0_C.MSG` (64/64 verified), `2_T.MSG` (24/24 verified), and Staff Roll (415 lines via `SR_BASE`, verified).
     - `docs/re/graphics.md`: live 3D battle intro (`2_PM*.H`) visually verified 100% English (`READY` / `GO`), no Japanese 3D text.
-- **Next:** Phase 3 (Identity build). The disc half already passes (`tests/test_disc.py`); implement `PSY2.D` unpack + byte-identical repack (updating directory/sector table if needed, identity mode matching original `PSY2.D` SHA-1) and wire into `build.py` + tests.
+  - Phase 3 (identity build) passed 2026-12-30:
+    - Both build modes unpack all 791 `PSY2.D` members to `work/disc-<name>/assets/`, then rebuild the archive and EXE sector table. See `docs/re/disc.md` for hashes and the two trailing records.
+    - `python -X utf8 build.py --identity` compared the raw BIN byte for byte with both original tracks. `tools/check.py` passed all 6 tests, including archive and EXE SHA-1 checks, relocation, padding, size mismatch and overflow. The regular `build/x_en.cue` passed the cold-boot smoke test at the title screen (`work/qa/smoke/final.png`). Both BINs had SHA-1 `9cfa6017a8579b39c90779c6ae2f01e131b6aa83`.
+- **Next:** Phase 4 (extract). Use `docs/re/text.md` to extract `0_C.MSG`, `2_T.MSG`, the staff roll and memory card save title in `1_PFS.B`. Test byte-exact decode/encode and complete text-range coverage.
 - **Emulator slots:** the 8 machine-wide slots can stay full for 20-35 minutes at a time; queue emulator runs in the background and do static work meanwhile.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.
