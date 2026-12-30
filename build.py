@@ -1,8 +1,11 @@
 """Build build/x_en.cue + .bin from the dump in rom/ (checked against rom.sha1 first).
 
-    python -X utf8 build.py              -> build/x_en.cue
+    python -X utf8 build.py              -> build/x_en.cue (markers until translation)
+    python -X utf8 build.py --markers    -> build/markers.cue
+    python -X utf8 build.py --glyphs     -> build/glyphs.cue
     python -X utf8 build.py --identity   -> build/identity.cue, verified against both original tracks
 """
+import argparse
 import shutil
 import subprocess
 import sys
@@ -39,7 +42,7 @@ def verify_identity(image):
     print("Both tracks are byte-identical to the original dump.")
 
 
-def build(name="x_en", patch=True):
+def build(name="x_en", patch=True, mode="markers"):
     if MKPSXISO is None:
         sys.exit("mkpsxiso missing: python -X utf8 tools/skill.py fetch_emu.py mkpsxiso")
     check_rom.check()
@@ -52,7 +55,8 @@ def build(name="x_en", patch=True):
     tree, assets = ROOT / disc / "tree", ROOT / disc / "assets"
     archive.unpack(tree, assets)
     if patch:
-        pass  # phases 5-7 edit archive members in assets/ and standalone files in tree/
+        import english
+        english.insert(tree, assets, mode)
     archive.repack(tree, assets)
     run(MKPSXISO, "-y", "-o", f"build/{name}.bin", "-c", f"build/{name}.cue", disc / "layout.xml")
     cue = ROOT / "build" / f"{name}.cue"
@@ -62,4 +66,15 @@ def build(name="x_en", patch=True):
 
 
 if __name__ == "__main__":
-    print(build("identity", patch=False) if "--identity" in sys.argv[1:] else build())
+    parser = argparse.ArgumentParser(description=__doc__)
+    modes = parser.add_mutually_exclusive_group()
+    for option in ("identity", "markers", "glyphs", "english"):
+        modes.add_argument("--" + option, action="store_true")
+    args = parser.parse_args()
+    if args.identity:
+        print(build("identity", patch=False))
+    elif args.markers or args.glyphs:
+        mode = "glyphs" if args.glyphs else "markers"
+        print(build(mode, mode=mode))
+    else:
+        print(build(mode="english" if args.english else "markers"))

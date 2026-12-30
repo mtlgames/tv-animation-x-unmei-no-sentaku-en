@@ -2,6 +2,9 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `platform-ps1.md` — SLPS-03459's tutorial can leave alternating scanlines black even in successive captures. Doubling every Latin bitmap row preserves the glyphs in either field.
+- `emulator-qa.md` — For a BIOS memory card tour PCSX-Redux needs explicit `-no-fastboot` as well as omitting `-loadiso` when portable settings have FastBoot enabled. See `tools/debug/card.py`.
+
 - `platform-ps1.md` — Sort staff font pages by VRAM X before mapping cells. SLPS-03459 loads TIMs 1, 2, 4, 5, 3, 0 in page order and shares the last page with two smaller fonts.
 - `setup.md`: `setup_repo.py --rom X.cue` hashes only the cue; list the track .bin files in `rom.sha1` by hand, or a wrong dump passes.
 - `setup.md`: PCSX-Redux's window ignores a tap from `orca computer press-key` (too short). WM_KEYDOWN, 400 ms, WM_KEYUP posted to the window registers, without focus.

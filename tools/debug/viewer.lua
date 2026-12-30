@@ -13,6 +13,8 @@
 -- Optional vars:
 --   START_ID=0, END_ID=...   restrict id range (inclusive)
 --   HOLD=6                   frames to show each page before shooting and advancing
+--   LESSONS=1                t_msg: show the two prompts and 14 real lesson layouts,
+--                            including the original PS1 icons. Requires --debugger.
 
 local function peek(a) return PCSX.getMemPtr()[a % 0x200000] end
 local function poke(a, v) PCSX.getMemPtr()[a % 0x200000] = v % 256 end
@@ -57,6 +59,39 @@ local page_start_frame = nil
 local calls_this_frame = 0
 local cur_batch = {}
 local logged = {}
+local pool = nil
+local watched = false
+if WATCH_MSG then
+  L.on_exec(0x80019E48, function()
+    pool = tonumber(PCSX.getRegisters().GPR.n.a0)
+  end)
+end
+
+local function select_layout()
+  if page == 1 then
+    poke32(0x800DD574, 0x3404FFB2)  -- topic x = -78
+    poke32(0x800DD578, 0x3405FFCC)  -- y = -52
+    poke32(0x800DD580, 0x24060001)
+    PCSX.invalidateCache()
+  elseif page == 2 then
+    poke32(0x800DD57C, 0x0C037E7B)  -- jal 800df9ec
+    poke32(0x800DD580, 0x02A02021)  -- move a0,s5
+    PCSX.invalidateCache()
+  end
+end
+
+if LESSONS then
+  -- At the Tutorial Menu draw site, temporarily call the game's lesson
+  -- renderer with the live tutorial object. No disc or state edits.
+  L.on_exec(0x800DD574, function()
+    if not ready_frame then return end
+    local obj = PCSX.getRegisters().GPR.n.s5
+    if page >= 2 then
+      poke(obj + 0x29C, page - (page >= 8 and 3 or 2))
+      poke(obj + 0x2A1, page == 8 and 1 or 0)
+    end
+  end)
+end
 
 local function log_text(prefix, id)
   local key = string.format("%s:%04X", prefix, id)
@@ -75,6 +110,10 @@ if VIEW == "c_msg" or VIEW == "t_msg" then
       return
     end
     if not ready_frame then return end
+    if LESSONS then
+      log_text("T", PCSX.getRegisters().GPR.n.a2)
+      return
+    end
     calls_this_frame = calls_this_frame + 1
     local id = cur_batch[calls_this_frame]
     if id ~= nil and id < count then
@@ -142,6 +181,14 @@ local c_step = 0
 
 L.on_frame(function(n)
   calls_this_frame = 0
+  if pool and not watched then
+    local first = pool + (VIEW == "c_msg" and 0x3B6 or 0x1CC)
+    L.on_write(first, pool + 0x7FF, function(addr)
+      error(string.format("MSG tail overwritten at %08X", addr))
+    end)
+    watched = true
+    L.log(string.format("WATCH_MSG %08X..%08X frame %d", first, pool + 0x7FF, n))
+  end
   if not warped and peek(0x80010000) == 0x4D and peek(OVL_CUR) == 0 and peek16(G_MODE) == 0 and peek16(G_PHASE) == 1 and peek16(0x800C5DF0) >= 1 then
     enter_target()
     warped = true
@@ -224,6 +271,7 @@ L.on_frame(function(n)
     local total = peek16(MSG_COUNT)
     local lo = START_ID or 0
     local hi = math.min(END_ID or (total - 1), total - 1)
+    if LESSONS then hi = 15 end
     local id = lo + page
     if id > hi then
       L.log("VIEW_DONE t_msg")
@@ -234,6 +282,7 @@ L.on_frame(function(n)
     if n - page_start_frame >= HOLD then
       L.shot(string.format("t_%03d.png", id))
       page = page + 1
+      if LESSONS then select_layout() end
       page_start_frame = n
     end
 

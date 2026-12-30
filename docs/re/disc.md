@@ -45,7 +45,7 @@ All findings below are **verified** against the dump in `rom.sha1` (`work/disc-i
 - **Free space and BSS caution:**
   - Almost every large zero run in `SLPS_034.59` is **active BSS or overlay RAM**, NOT free space: `0x8009499C..0x800E8800` (343 KB) is the main overlay area + BSS, `0x800E8800..0x80100000` is secondary overlays, and `0x8001FFF9..0x800559F0` zero runs have hundreds of `lui` references. **verified** (static `lui` xref scan).
   - Similarly, the trailing zeros of `1_PFS.B` (`+0x298D8..+0x2E000`, RAM `0x800C5DF8..0x800CA520`) and `1_PFM.B` (`+0x47570..+0x4C800`) are **overlay BSS** (e.g. `1_PFS.B` stores pointers at `0x800C77C8`, `0x800C77CC`, `0x800C77D0`). **verified** (disassembly).
-  - **Free-space candidates (must prove with write watch before relying on them in Phase 5):**
+  - **Free-space candidates.** Phase 5 verified the MSG tails from initialization through viewer completion with `WATCH_MSG=1`. No writes hit physical RAM 0x1C408E–0x1C44D7 (C) or 0x1D392C–0x1D3F5F (T) during the respective marker tours. The watch uses the live pointer passed to `msg_init`. The other candidates below remain unused.
     - `0_C.MSG` has **1,098 B** unused zero tail inside its existing 2048-byte sector (`0x3B6..0x800`). **verified**.
     - `2_T.MSG` has **1,588 B** unused zero tail inside its existing 2048-byte sector (`0x1CC..0x800`). **verified**.
     - `SLPS_034.59` zero runs with 0 static `lui` refs: `0x8001E926..0x8001FFF8` (5,840 B, **guess** — verify not indexed from `0x8001E794` XA table) and `0x80093F98..0x8009419A` (514 B, **guess**). Also `0x80019E64..0x8001A0D4` (`msg_draw`, 624 B) can be rewritten in place for VWF/half-width text.

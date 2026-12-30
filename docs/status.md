@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build — next (Phase 4 passed 2026-12-30). The build still contains the original Japanese assets.
+- **Phase:** 6. Translate — next (Phase 5 passed 2026-12-30). The default build contains IDs and test text. Japanese bitmap labels and movies are unchanged.
 - **Done:**
   - Phase 0 (setup) passed 2026-12-30: repo wired, emulator/BIOS/mkpsxiso/armips/xdelta3 fetched, `emu.py --selfcheck` passed, `tools/routes/boot.txt` reaches the title screen, disc unpack+repack byte-identical (`tests/test_disc.py`).
   - Phase 1 (research and recon) passed 2026-12-30:
@@ -18,7 +18,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 4 (extract) passed 2026-12-30:
     - `python -X utf8 tools/extract.py check` verified 504 records against a fresh unpack of the original dump. All 10,685 bytes of text and terminators roundtrip with no unknown glyphs or unexplained gaps. `tools/check.py` passed 13 tests.
     - `script/` holds 64 moves, 24 tutorial entries, 415 credit lines (103 spacers) and the Shift-JIS save title. See `docs/re/text.md` for the JSON fields, control codes, font page order, alignment and 50-byte in-place title limit. The gallery command lists also have bitmap-only text.
-- **Next:** Phase 5. Patch fonts and rendering, insert markers using the script IDs, measure each text group in game, and run the width gate. Keep blank credit rows and the save filename unchanged. The viewer logs C/T/S IDs. Verify M:0000 through a newly created memory card save.
+  - Phase 5 (engine spike and marker build) passed 2026-12-30:
+    - `python -X utf8 tools/markers.py check` passed. All 401 nonempty IDs rendered, including the 25-character M:0000 save in the BIOS. The 103 staff spacers stay blank. Original message tails were write-watched. All printable ASCII and double spaces passed the glyph tour. The 13 layouts in `docs/boxes.tsv` passed `boxes.py` with zero problems.
+    - `tools/check.py` passed 19 tests. `build/x_en.cue` cold-booted to the title. Its BIN matched `build/markers.bin` (SHA-1 `3f41a0456202889685a029909036bf0f0cfce147`). The earlier `work/states/` files still have original code and VRAM. Regenerate states on the new build before using them.
+- **Next:** Phase 6. Adapt the skill's batch tooling to `script/*.json` and the per-ID and per-column limits in `tools/english.py`. Read the Phase 5 section of `docs/re/text.md`. Preserve tabs, spacers, and the save filename. Use `tools/markers.py english` for the translated width gate and `build.py --english` for insertion. Switch the default once the script is populated. Include graphic redraws from `docs/re/graphics.md` (the C/T/staff font cells are already handled), voiced movies per `docs/re/media.md`, and independent Codex reviews. Set the Phase 6 check to cover its full done-when.
 - **Emulator slots:** the 8 machine-wide slots can stay full for 20-35 minutes at a time; queue emulator runs in the background and do static work meanwhile.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

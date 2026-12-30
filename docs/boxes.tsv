@@ -1,0 +1,14 @@
+# group	wrap	line_max	shot	note
+move	none	24	work/qa/markers/moves/c_000_006.png	Direct Key list x74..289, 9px letters, 20px pitch, ends inside red selection bar
+header	none	24	work/qa/markers/moves/c_000_006.png	Direct Key assignment x80..295, y82 above VS, 9px
+menu	none	24	work/qa/markers/lessons/t_000.png	Centered above menu x248..391, y174, 6px
+topic	none	26	work/qa/markers/lessons/t_001.png	Centered topic prompt x242..397, y188, 6px
+button	none	13	work/qa/markers/lessons/t_002.png	Right of controller, x396..473 to vertical rule, 6px
+psy	none	20	work/qa/markers/lessons/t_007.png	Charge pair x354..473 at y174/192, 6px
+lesson	none	37	work/qa/markers/lessons/t_008.png	Two prose rows after portrait, x250..471 at y156/174, 6px
+down	none	16	work/qa/markers/lessons/t_012.png	Knockback/down, x378..473 at y174/192 under banner, 6px
+near	none	16	work/qa/markers/lessons/t_013.png	Approach, x378..473 at y174/202 under banner, 6px
+staff	none	48	work/qa/markers/staff/sr_000_009.png	Single line x20..595, 12px letters, 24px pairs
+left	none	24	work/qa/markers/staff/sr_000_009.png	Before tab x20..307, 12px gutter
+right	none	24	work/qa/markers/staff/sr_000_009.png	After tab x320..607, 12px letters
+card	px	25	work/qa/markers/bios/final.png	BIOS x~68..467, 25 fullwidth 16px cells. Encoder enforces 50 Shift-JIS bytes.
