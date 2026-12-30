@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: next (Phase 6 passed 2026-12-30). All text is translated and all pictures are drawn, but the default build still contains IDs and test text, Japanese pictures and unsubtitled movies.
+- **Phase:** 8. QA in the emulator: next (Phase 7 passed 2026-12-31). `build.py` now makes the full English disc.
 - **Done:**
+  - Phase 7 passed 2026-12-31: English text, 237 pictures and 21 movie subtitles in the default build (`docs/re/media.md` §Subtitle hook); `tools/romcheck.py` gates what may change. All 27 warp states regenerated (28/28 with the save); all 21 cues shot and read; battle by buttons matches the original disc; menus reload after a battle.
   - Phase 0 (setup) passed 2026-12-30: repo wired, emulator/BIOS/mkpsxiso/armips/xdelta3 fetched, `emu.py --selfcheck` passed, `tools/routes/boot.txt` reaches the title screen, disc unpack+repack byte-identical (`tests/test_disc.py`).
   - Phase 1 (research and recon) passed 2026-12-30:
     - `docs/re/disc.md`, `docs/re/text.md`, `docs/re/graphics.md`, `docs/re/media.md`, `glossary.md` complete and verified.
@@ -27,11 +28,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `python -X utf8 tools/gfx.py` redraws all 237 pictures into `work/gfx/` and fails if an id in `docs/re/graphics_ids.txt` is missing (see `docs/re/graphics.md`). Checked by eye on the before/after sheets only, not yet in the game.
     - Codex reviewed all four chapters for accuracy, then again as a story pass: every chapter `ok`, Minors fixed or waived in `docs/polish.md`.
     - The phase review's findings are fixed: "TV" in the staff roll's copyright notice, Korean staff names given name first, the two checks above, and whole HEAVEN / EARTH emblems on five command lists. `F:2:09` has speaker `?` (Fuma or Kamui).
-- **Next:** Phase 7.
-  1. Make English the default in `build.py` (now `--english`) and call `gfx.insert(assets)` there, after `english.insert`. `gfx.insert` also edits the `1_PFS.B` sprite table.
-  2. Draw the `script/fmv.tsv` subtitles at runtime from a hook in the movie player (`docs/re/media.md`): white, 2 px dark outline, no box, 2 lines of 40.
-  3. Set the phase 7 check: lint, tests, build, `romdiff.py` on allowed ranges, `docs/polish.md` ticked.
-  4. Look first at: the widened Arashi seal on the Clear screen, `HEAVEN`/`EARTH` on the command lists, tutorial button plates.
+- **Next:** Phase 8.
+  1. Set its check (`qa_gate.py` through `tools/skill.py`), tour the warp states, dialogue crops at `--zoom 2`.
+  2. **Battle, pause, VS result, tutorial: do not trust the warp shots** (garbled or blank on some runs, on the original disc too). Use `tools/routes/battle.txt` or extend it; fix `warp.lua` if a button route can't reach a scene.
+  3. Look first at: the widened Arashi seal on the Clear screen, `HEAVEN`/`EARTH` on the command lists, tutorial button plates, the credits (the staff roll shot looks sparse beside its still).
+  4. Ending subtitles: `tools/debug/subs_shots.lua` after `warp.lua` shoots all 21.
 - **Emulator slots:** the 8 machine-wide slots can stay full for 20-35 minutes at a time; queue emulator runs in the background and do static work meanwhile.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing that stops work. Three defaults to overrule if you disagree, D9 to D11 in `docs/decisions.md`: doubled names shown once, the faded command-list emblem redrawn as HEAVEN / EARTH, voice clips outside the two ending movies left without subtitles. One subtitle rests on a mumbled word: `F:1:04`, "20 parfaits".

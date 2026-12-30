@@ -1,0 +1,17 @@
+# Cold boot -> main menu -> battle mode -> a CPU battle (HUD from about frame 5400).
+# Use this, not the battle warp, to judge the battle: the warp is timing-flaky on the original disc too.
+2100 -
+4 start
+240 -
+4 down
+30 -
+4 circle
+240 -
+4 circle
+240 -
+4 circle
+240 -
+4 circle
+240 -
+4 circle
+3600 -

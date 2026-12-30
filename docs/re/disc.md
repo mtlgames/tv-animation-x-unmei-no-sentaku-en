@@ -48,6 +48,7 @@ All findings below are **verified** against the dump in `rom.sha1` (`work/disc-i
   - **Free-space candidates.** Phase 5 verified the MSG tails from initialization through viewer completion with `WATCH_MSG=1`. No writes hit physical RAM 0x1C408E–0x1C44D7 (C) or 0x1D392C–0x1D3F5F (T) during the respective marker tours. The watch uses the live pointer passed to `msg_init`. The other candidates below remain unused.
     - `0_C.MSG` has **1,098 B** unused zero tail inside its existing 2048-byte sector (`0x3B6..0x800`). **verified**.
     - `2_T.MSG` has **1,588 B** unused zero tail inside its existing 2048-byte sector (`0x1CC..0x800`). **verified**.
+    - **Disproved at runtime (phase 7):** `0x8001E928..0x80020268` is written from early boot (load buffer), and `0x80100000..0x80116200` is scratch in battle and title. Do not use either; see `media.md` for where the subtitle payload lives.
     - `SLPS_034.59` zero runs with 0 static `lui` refs: `0x8001E926..0x8001FFF8` (5,840 B, **guess** — verify not indexed from `0x8001E794` XA table) and `0x80093F98..0x8009419A` (514 B, **guess**). Also `0x80019E64..0x8001A0D4` (`msg_draw`, 624 B) can be rewritten in place for VWF/half-width text.
 
 ## Containers and compression

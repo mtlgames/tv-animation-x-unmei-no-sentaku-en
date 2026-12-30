@@ -1,6 +1,6 @@
 """Build build/x_en.cue + .bin from the dump in rom/ (checked against rom.sha1 first).
 
-    python -X utf8 build.py              -> build/x_en.cue (markers until translation)
+    python -X utf8 build.py              -> build/x_en.cue (English text, pictures, movie subtitles)
     python -X utf8 build.py --markers    -> build/markers.cue
     python -X utf8 build.py --glyphs     -> build/glyphs.cue
     python -X utf8 build.py --identity   -> build/identity.cue, verified against both original tracks
@@ -42,7 +42,7 @@ def verify_identity(image):
     print("Both tracks are byte-identical to the original dump.")
 
 
-def build(name="x_en", patch=True, mode="markers"):
+def build(name="x_en", patch=True, mode="english"):
     if MKPSXISO is None:
         sys.exit("mkpsxiso missing: python -X utf8 tools/skill.py fetch_emu.py mkpsxiso")
     check_rom.check()
@@ -57,6 +57,11 @@ def build(name="x_en", patch=True, mode="markers"):
     if patch:
         import english
         english.insert(tree, assets, mode)
+        if mode == "english":
+            import gfx
+            import subs
+            gfx.insert(assets)
+            subs.insert(tree, assets)
     archive.repack(tree, assets)
     run(MKPSXISO, "-y", "-o", f"build/{name}.bin", "-c", f"build/{name}.cue", disc / "layout.xml")
     cue = ROOT / "build" / f"{name}.cue"
@@ -68,7 +73,7 @@ def build(name="x_en", patch=True, mode="markers"):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
-    for option in ("identity", "markers", "glyphs", "english"):
+    for option in ("identity", "markers", "glyphs"):
         modes.add_argument("--" + option, action="store_true")
     args = parser.parse_args()
     if args.identity:
@@ -77,4 +82,4 @@ if __name__ == "__main__":
         mode = "glyphs" if args.glyphs else "markers"
         print(build(mode, mode=mode))
     else:
-        print(build(mode="english" if args.english else "markers"))
+        print(build())

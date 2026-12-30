@@ -20,6 +20,12 @@ All findings below are **verified** against the disc in `rom.sha1` (`work/disc-i
 - **Subtitle script:** `script/fmv.tsv` (`F:1` = `ED_1`, `F:2` = `ED_2`; start and end in seconds of the movie). Transcribed with faster-whisper large-v3; speakers named from the frame at each line, off-screen ones from voice pitch. Unsure: `F:1:04`, where パフェ is the best fit for a mumbled word; the narrator of `F:2:01`; whether Fuma or Kamui says `F:2:09` (speaker `?` in the sheet: the figure has its back turned, and music masks the pitch, median 176 Hz against 107-182 Hz for both men's other lines).
 - **Subtitle strategy (Phase 7):** Per `SKILL.md` ("Voiced FMVs get English subtitles: plain outlined text, no background box, each line in its speaker's voice") and `platform-ps1.md` (`patchaudit.py` fails patches carrying >16 MB of re-encoded original movie footage), **draw subtitles at runtime** from a hook in the movie player (`0x80026894..0x80026B50`) rather than re-encoding `ED_1.STR` / `ED_2.STR` (93.7 MB combined).
 
+### Subtitle hook (built, `tools/asm/subs.asm` + `tools/subs.py`)
+- Player `0x80026D48`; frames 15 fps. `strNext` (`0x80027438`) reads the STR header frame number at `0x80027484` with `s1` = movie record. The `DecDCTout` callback (`0x8002726C`) uploads each decoded slice with `LoadImage` at `0x80027380` (16 px wide, 240 rows, RGB888). **verified**.
+- Hooks on both composite white text with a 2 px dark outline into the slice. 24-bit framebuffer, so no sprites. Cues are matched by movie record and frame.
+- Payload (code + cues + text + font) is appended to `1_PFS.B` (4 KB at its original end, `0x800CA520`). The EXE's overlay init table (`0x8001B724`, entry 0) points at a stub there, which copies it to `0x801FC800` (never written in battle, title, endings, staff roll, gallery, tutorial, result), zeroes the source and jumps to the original init `0x8009D70C`. The EXE's own zero runs are load buffers. **verified**.
+- `tools/debug/subs_shots.lua` (after `warp.lua`) shoots every cue.
+
 ## XA Audio (`XA/*.XA` + `1_*.XCH`)
 - Master table in `SLPS_034.59` at **`0x8001E794`** (8 `XA` path pointers) and **`0x8001E7B4`** (8 `.XCH` name pointers).
 - Each `.XCH` in `PSY2.D` dir 1 holds `u32 count` followed by `count` × 12-byte records `(u32 start_sector, u32 end_sector, u32 channel_id)` (18.9 kHz stereo 4-bit XA-ADPCM, `ci = 0x05`, subheader `file = 1`, `ch = channel_id & 0xF`). **verified** (decoded samples with pure-Python XA decoder + `faster-whisper`).

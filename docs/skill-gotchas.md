@@ -13,3 +13,8 @@ One line each: the reference file it belongs in, then the fact.
 - `platform-ps1.md`: `faster_whisper.WhisperModel.transcribe(wav_path)` fails with `TypeError: av.open() got an unexpected keyword argument 'metadata_errors'` on older PyAV; load the WAV with `wave` + `numpy` as a 16 kHz `float32` array and pass the array directly.
 - `translation.md` §Story pass: `qa_gate.py check` compares the manifest with the saved chapter files only, so a script edited after the review still passes. Regenerate the chapters into a temp dir in `batches.py lint` and compare those hashes with the manifest.
 - `graphics.md`: a redraw tool that checks "every row in the TSV was drawn" passes when a row is deleted. Keep an id inventory taken from the survey and compare against that.
+- `platform-ps1.md`: a zero run in the EXE with no static `lui` refs can still be a load buffer. Watch it on the original disc across scenes before putting code there.
+- `platform-ps1.md`: with no free RAM in the EXE, append to the overlay that needs the code and copy it under the stack from the overlay's init (page-watch to prove it is never written).
+- `emulator-qa.md` §Debug tool: the warp into battle skips the frontend's setup and is timing-flaky on the untouched disc too (stuck on a VRAM-garbage screen, untextured fighters); 2 extra sectors on the disc flips it. Prove battle bugs with a button route on both discs: `2100 -;4 start;240 -;4 down;30 -;` then `4 circle;240 -` five times.
+- `platform-ps1.md`: runtime subtitles on a 24-bit STR: composite into the decoded slice right before the player's `LoadImage`.
+- `emu.py`: a `.cue` whose `.bin` is missing boots black and exits 0; `--script` lines are silently absent. Check the image exists before trusting a run.
