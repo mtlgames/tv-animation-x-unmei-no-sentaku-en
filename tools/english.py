@@ -135,6 +135,7 @@ def insert(tree, assets, mode):
     rows = script(mode)
     pfs, pfm = member("1_PFS.B"), member("1_PFM.B")
     subprocess.run([ROOT / "tools/armips/armips.exe", ROOT / "tools/asm/english.asm", "-erroronwarning",
+                    "-equ", "IS_ENGLISH", "1" if mode == "english" else "0",
                     "-strequ", "exe_file", tree / "SLPS_034.59",
                     "-strequ", "pfs_file", pfs, "-strequ", "pfm_file", pfm], check=True)
     for group, name, image, index, advance, page in (
@@ -154,3 +155,35 @@ def insert(tree, assets, mode):
     for i, index in enumerate((1, 2, 4)):
         paint(data, index, words[i*100:i*100+100], 12, (640+64*i, 0))
     member("0_SR00.D").write_bytes(data)
+
+
+def export_qa(out_dir=None):
+    """Write build/text.tsv (for boxes.py and qa_gate.py) and build/strings.tsv (for textcover.py)."""
+    out = Path(out_dir) if out_dir else ROOT / "build"
+    out.mkdir(parents=True, exist_ok=True)
+    rows = script("english")
+    with (out / "text.tsv").open("w", encoding="utf8", newline="\n") as f:
+        print("id", "group", "jp", "en", sep="\t", file=f)
+        for table in rows.values():
+            for r in table:
+                if not columns(r):
+                    continue
+                jp = r["jp"].removesuffix("{tab}").split("{tab}")
+                for g, src, en in zip(groups(r), jp, columns(r), strict=True):
+                    key = r["id"] + ("#2" if g == "right" else "")
+                    print(key, g, src, en, sep="\t", file=f)
+                    if g == "move":
+                        print(key + "#2", "header", src, en, sep="\t", file=f)
+    import subs
+    with (out / "strings.tsv").open("w", encoding="utf8", newline="\n") as f:
+        print("# id", "hex_id", sep="\t", file=f)
+        for i, r in enumerate(rows["c_msg"]):
+            print(r["id"], f"{0x10000 + i:05X}", sep="\t", file=f)
+        for i, r in enumerate(rows["t_msg"]):
+            print(r["id"], f"{0x20000 + i:05X}", sep="\t", file=f)
+        for i, r in enumerate(rows["staff"]):
+            print(r["id"], f"{0x30000 + i:05X}", sep="\t", file=f)
+        print(rows["save_title"][0]["id"], f"{0x40000:05X}", sep="\t", file=f)
+        for r in subs.rows():
+            _, movie, idx = r["id"].split(":")
+            print(r["id"], f"{0x50000 + int(movie) * 0x100 + int(idx):05X}", sep="\t", file=f)

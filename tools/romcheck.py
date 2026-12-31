@@ -15,7 +15,8 @@ OVERLAYS = {
     "1_PFS.B": (0x1000, [(0x510, 0x588), (0x7A0, 0x7D4),          # sprite table, save title
                          (0x50B8, 0x50D8), (0x19454, 0x19770),    # asm/english.asm
                          (0x26ADC, 0x2983C)]),                    # staff pool and pointers
-    "1_PFM.B": (0, [(0x43718, 0x439A4), (0x44EB8, 0x44EE8)]),     # asm/english.asm
+    "1_PFM.B": (0, [(0x41054, 0x41058), (0x41788, 0x4178C),       # tutorial prompt centring
+                    (0x43718, 0x439A4), (0x44EB8, 0x44EE8)]),     # asm/english.asm
 }
 
 

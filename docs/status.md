@@ -2,8 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: next (Phase 7 passed 2026-12-31). `build.py` now makes the full English disc.
+- **Phase:** 9. Release: next (Phase 8 passed 2026-12-31). `build/x_en.cue` (BIN SHA-1 `3078c81b879411af3177b5e8fa855c6af7ebdc77`) passed all Phase 8 QA gates.
 - **Done:**
+  - Phase 8 (QA in the emulator) passed 2026-12-31:
+    - Added `tools/tour.py`, `tools/debug/tour_helper.lua`, `docs/visual-qa-brief.md`, `english.export_qa()` (`build/text.tsv`, `build/strings.tsv`), and `COVER=1` logging in `viewer.lua` and `subs_shots.lua`.
+    - Fixed all Round 1 visual-QA and story-pass polish findings: centred tutorial menu prompts (`Select an option.` / `Choose a topic.`) in `tools/asm/english.asm` + `tools/romcheck.py`; tightened letter spacing and halo on `named()` and `0_CS00.D#02/#03` faction plates in `tools/gfx.py`; shortened stage `G:0_CS00.D#52` to `Tokyo Metro Gov. Building` and matched past tense on `G:0_CL00.D#10` (`The Dragons of Heaven's Seal Has Held`); normalized remaining Hepburn/kunrei/Korean staff names in `script/staff.json`; fixed `gallery_cmd` row/col selection and fade waits, `staff_roll` start frame, and `stress_menu` detail-view capture in `tools/debug/tour_helper.lua`.
+    - Story-pass re-reviews (`claude:claude-sonnet-5-6`) for chapters 02 and 04 passed (`4/4` ok, `0` unticked lines in `docs/polish.md`).
+    - Full cold-boot EN tour (`39/39` cases, `76` sheets) paired against JP reference (`work/qa/tour_jp`), covering all 237 pictures, all 11 command lists 1:1, all 64 moves (`--zoom 2` crops), all 16 tutorial lesson layouts (`--zoom 2`), all 415 staff lines, all 21 ending movie subtitles (`--zoom 2`), BIOS card manager, and 3 stress saves (`stress_empty.mcd`, `stress_partial.mcd`, `stress_max.mcd`).
+    - 2-pass independent visual QA (`vqa.py` with `claude:claude-sonnet-5-6`): `76/76` sheets passing (`0` issues, `0` stale, `qa_gate.py scope`: `0` scenes to re-tour).
+    - `textcover.py`: `525/525` strings shown (`0` waived, `0` failing). `ocr_jp.py`: `0` genuine Japanese UI hits across all `76` sheets (7 false positives on stylized icons/BIOS header). `inkbox.py` passed (`exit 0`, 0-2 px) on centered tutorial prompts, memory card Save/Load dialogs, and auto-save dialogs.
+    - Cold-boot smoke passed (`work/qa/smoke`), `tools/check.py` passed (`29` tests, `881` lint entries, `0` box/romcheck errors), and all 27 warp states + `unlocked.mcd` regenerated on the final build (`28/28 ok`).
+    - What Phase 8 gates do not cover (for Phase 9): full live agent playtesting through gameplay flows, `jp_left.py` binary scan, `docs/screenshots/` 4 page shots, README base ROM hashes, and `tools/release.py` patch/re-apply/zip verification.
   - Phase 7 passed 2026-12-31: English text, 237 pictures and 21 movie subtitles in the default build (`docs/re/media.md` §Subtitle hook); `tools/romcheck.py` gates what may change. All 27 warp states regenerated (28/28 with the save); all 21 cues shot and read; battle by buttons matches the original disc; menus reload after a battle.
   - Phase 7 review fixes (2026-12-31): `tools/check.py` now runs tests, lint, box gate, build and `romcheck.py`; `romcheck.py` lists the exact 52 archive members and the overlay byte ranges; `build.py` checks the three patched binaries' SHA-1 first. Phase 7 check exits 0, disc unchanged. Not done (Minor): ending movie under `--debugger`, `FlushCache`.
   - Phase 0 (setup) passed 2026-12-30: repo wired, emulator/BIOS/mkpsxiso/armips/xdelta3 fetched, `emu.py --selfcheck` passed, `tools/routes/boot.txt` reaches the title screen, disc unpack+repack byte-identical (`tests/test_disc.py`).
@@ -29,11 +38,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `python -X utf8 tools/gfx.py` redraws all 237 pictures into `work/gfx/` and fails if an id in `docs/re/graphics_ids.txt` is missing (see `docs/re/graphics.md`). Checked by eye on the before/after sheets only, not yet in the game.
     - Codex reviewed all four chapters for accuracy, then again as a story pass: every chapter `ok`, Minors fixed or waived in `docs/polish.md`.
     - The phase review's findings are fixed: "TV" in the staff roll's copyright notice, Korean staff names given name first, the two checks above, and whole HEAVEN / EARTH emblems on five command lists. `F:2:09` has speaker `?` (Fuma or Kamui).
-- **Next:** Phase 8.
-  1. Set its check (`qa_gate.py` through `tools/skill.py`), tour the warp states, dialogue crops at `--zoom 2`.
-  2. **Battle, pause, VS result, tutorial: do not trust the warp shots** (garbled or blank on some runs, on the original disc too). Use `tools/routes/battle.txt` or extend it; fix `warp.lua` if a button route can't reach a scene.
-  3. Look first at: the widened Arashi seal on the Clear screen, `HEAVEN`/`EARTH` on the command lists, tutorial button plates, the credits (the staff roll shot looks sparse beside its still).
-  4. Ending subtitles: `tools/debug/subs_shots.lua` after `warp.lua` shoots all 21.
+- **Next:** Phase 9 (Release).
+  1. Write/update `tools/release.py`, capture 4 committed screenshots in `docs/screenshots/`, verify `jp_left.py` and README base ROM hashes, and run `tools/release.py --version 1.0` (patch + re-apply compare + zip; stop before `gh release create`).
+  2. Run agent playtesters over the release candidate (`docs/bugs.md`) and verify `qa_gate.py scope` lists nothing.
 - **Emulator slots:** the 8 machine-wide slots can stay full for 20-35 minutes at a time; queue emulator runs in the background and do static work meanwhile.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing that stops work. Three defaults to overrule if you disagree, D9 to D11 in `docs/decisions.md`: doubled names shown once, the faded command-list emblem redrawn as HEAVEN / EARTH, voice clips outside the two ending movies left without subtitles. One subtitle rests on a mumbled word: `F:1:04`, "20 parfaits".

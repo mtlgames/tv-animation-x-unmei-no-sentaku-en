@@ -69,6 +69,7 @@ def build(name="x_en", patch=True, mode="english"):
             import subs
             gfx.insert(assets)
             subs.insert(tree, assets)
+            english.export_qa()
     archive.repack(tree, assets)
     run(MKPSXISO, "-y", "-o", f"build/{name}.bin", "-c", f"build/{name}.cue", disc / "layout.xml")
     cue = ROOT / "build" / f"{name}.cue"

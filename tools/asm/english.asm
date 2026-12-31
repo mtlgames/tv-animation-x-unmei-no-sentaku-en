@@ -81,6 +81,13 @@
 .close
 
 .open pfm_file, 0x8009c520
+.if IS_ENGLISH
+; Centre the two Tutorial menu prompts over the NEXT/CONTENTS/EXIT box (x=160).
+.org 0x800dd574
+    ori a0, zero, 0xffcd        ; "Select an option." (17*6=102px -> -51)
+.org 0x800ddca8
+    ori a0, zero, 0xffd3        ; "Choose a topic." (15*6=90px -> -45)
+.endif
 ; In 480i the tutorial may show only one field. Double each bitmap row.
 .org 0x800e13d8
     addiu v0, zero, 6

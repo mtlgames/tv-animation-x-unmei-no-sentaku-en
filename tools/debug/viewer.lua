@@ -69,7 +69,7 @@ end
 
 local function select_layout()
   if page == 1 then
-    poke32(0x800DD574, 0x3404FFB2)  -- topic x = -78
+    poke32(0x800DD574, COVER and 0x3404FFD3 or 0x3404FFB2)  -- topic x = -45 (EN centred) or -78 (original)
     poke32(0x800DD578, 0x3405FFCC)  -- y = -52
     poke32(0x800DD580, 0x24060001)
     PCSX.invalidateCache()
@@ -93,8 +93,9 @@ if LESSONS then
   end)
 end
 
+local HEX_BASE = { C = 0x10000, T = 0x20000, S = 0x30000 }
 local function log_text(prefix, id)
-  local key = string.format("%s:%04X", prefix, id)
+  local key = COVER and string.format("%05X", HEX_BASE[prefix] + id) or string.format("%s:%04X", prefix, id)
   if not logged[key] then
     logged[key] = true
     L.log("TEXT " .. key)
@@ -129,21 +130,26 @@ local function enter_target()
     poke16(G_NEXT, 5)
     poke16(G_PHASE, 2)
   elseif VIEW == "t_msg" then
-    -- Tutorial (Introduction): loads 2_T.MSG; pressing Select opens the Tutorial Menu which calls msg_draw every frame
-    poke16(0x8002850A, 0)
-    poke16(0x8002852E, 5)
-    poke16(G_HUMAN, 3)
-    poke16(G_MODE, 0x12)
-    poke16(G_CPUMASK, 0)
-    poke16(G_STAGE, 0)
-    poke(G_GUIDE, 0)
-    for idx = 0, 1 do
-      local base = G_BASE + idx * 0x24
-      poke16(base + 0x0E, 0); poke16(base + 0x12, 1); poke16(base + 0x14, 0); poke16(base + 0x1C, 3)
+    if VIA_MENU then
+      poke16(G_NEXT, 5)
+      poke16(G_PHASE, 2)
+    else
+      -- Tutorial (Introduction): loads 2_T.MSG; pressing Start opens the Tutorial Menu which calls msg_draw every frame
+      poke16(0x8002850A, 0)
+      poke16(0x8002852E, 5)
+      poke16(G_HUMAN, 3)
+      poke16(G_MODE, 0x12)
+      poke16(G_CPUMASK, 0)
+      poke16(G_STAGE, 0)
+      poke(G_GUIDE, 0)
+      for idx = 0, 1 do
+        local base = G_BASE + idx * 0x24
+        poke16(base + 0x0E, 0); poke16(base + 0x12, 1); poke16(base + 0x14, 0); poke16(base + 0x1C, 3)
+      end
+      poke16(0x80055678, 3); poke16(0x8005567A, 0); poke16(0x8005567C, 0); poke16(0x8005567E, 0)
+      poke(0x80028C46, 2); poke(0x80050792, 1)
+      poke32(OVL_NEXT, 1)
     end
-    poke16(0x80055678, 3); poke16(0x8005567A, 0); poke16(0x8005567C, 0); poke16(0x8005567E, 0)
-    poke(0x80028C46, 2); poke(0x80050792, 1)
-    poke32(OVL_NEXT, 1)
   elseif VIEW == "staff" then
     poke16(0x8002850A, 0)
     poke(0x80028559, 0)
@@ -252,10 +258,26 @@ L.on_frame(function(n)
     end
 
   elseif VIEW == "t_msg" then
+    if VIA_MENU and sub_step < 2 then
+      if sub_step == 0 and peek(OVL_CUR) == 0 and peek16(G_MODE) == 5 and peek16(G_PHASE) == 1 and peek(MM_ST) == 2 then
+        if c_step == 0 then c_step = n + 20 end
+        if n >= c_step then
+          poke16(MM_CUR, 0)
+          L.press("circle", 6)
+          sub_step = 1
+          c_step = n + 90
+        end
+      elseif sub_step == 1 and n >= c_step then
+        L.press("circle", 6)
+        sub_step = 2
+        c_step = 0
+      end
+      return
+    end
     if not ready_frame then
       if peek(OVL_CUR) == 1 and peek16(G_MODE) == 0x12 and peek16(MSG_COUNT) > 0 then
         if saw_msg_draw then
-          if sub_step == 0 then sub_step = n + 10 end
+          if sub_step < 3 then sub_step = n + 10 end
           if n >= sub_step then
             ready_frame = n
             page_start_frame = n

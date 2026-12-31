@@ -133,8 +133,8 @@ def over(base, cover, value):
 def named(shape, text, size=22, left=False):
     """Character and faction names: italic with a light-to-grey ramp and a dark drop shadow."""
     h, w = shape
-    m = layout(shape, text, "bi", size, (3, 0, w - 5, h - 3), "l" if left else "c")
-    return over(shift(m, 2, 2) * 85, m, ramp(shape, 250, 150, 6, h - 6))
+    m = layout(shape, text, "bi", size, (3, 0, w - 5, h - 3), "l" if left else "c", least=.90)
+    return over(np.maximum(grow(m) * 45, shift(m, 2, 2) * 85), m, ramp(shape, 250, 150, 6, h - 6))
 
 
 def outlined(shape, text, name, size, box=None, align="c", rim=90, **kw):
@@ -179,7 +179,7 @@ def draw(key, orig, text, pal):
         return over(np.zeros(shape), layout(shape, text, "narrow", 16, (1, 3, w - 1, h - 3), "l", pitch=23, valign="t"), 255)
     if pack == "0_CS00.D":
         if n in (2, 3):
-            m = layout(shape, text, "bi", 27, (4, 2, w - 8, h - 6), pitch=26)
+            m = layout(shape, text, "bi", 24, (4, 2, w - 8, h - 6), pitch=25, least=.90)
             return over(shift(m, 4, 4) * 60, m, 255)
         if n in (13, 54, 60, 61):
             m = layout(shape, text, "narrow", 15, (2, 2, w - 2, h - 2), pitch=18)
