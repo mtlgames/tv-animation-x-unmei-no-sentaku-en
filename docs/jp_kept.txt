@@ -1,0 +1,8 @@
+# Known non-text false positives in SLPS_034.59 for jp_left.py --sjis.
+# Each offset is verified as part of two identical 16-bit little-endian monotonic
+# numeric lookup tables (step +0x000F per entry: 0x8236, 0x8245, ..., 0x840C) in
+# the PS1 SDK math/SPU data section, not Japanese text.
+0x0832DF  # 16-bit ramp table 1 (0x82AF..0x82EB, step +0x0F -> decodes as けだはまろ)
+0x0832F3  # 16-bit ramp table 1 (0x8346..0x8392, step +0x0F -> decodes as ェザヅフャヲ)
+0x0833FF  # 16-bit ramp table 2 (0x82AF..0x82EB, step +0x0F -> decodes as けだはまろ)
+0x083413  # 16-bit ramp table 2 (0x8346..0x8392, step +0x0F -> decodes as ェザヅフャヲ)

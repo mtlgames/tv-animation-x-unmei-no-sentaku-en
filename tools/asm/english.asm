@@ -115,23 +115,27 @@
     ori a1, zero, 0xffbe
 .org 0x800dfcb8
     ori a1, zero, 0xffbe
-; Align both two-line button layouts to x=378, leaving 96px to the rule.
+; Two-line button lessons: keep line 1 above the top button pill (0xffaa = -86,
+; 2px higher than original 0xffac for the 16px font) and align all four to x=58.
 .org 0x800dfd3c
     addiu a0, zero, 58
-    ori a1, zero, 0xffbe
+    ori a1, zero, 0xffaa
 .org 0x800dfd4c
     addiu a0, zero, 58
     ori a1, zero, 0xffd0
 .org 0x800dfd84
     addiu a0, zero, 58
-    ori a1, zero, 0xffbe
+    ori a1, zero, 0xffaa
 .org 0x800dfd94
     addiu a0, zero, 58
-.org 0x800dfe1c
-    ori a1, zero, 0xffbe
+.org 0x800dfe18
+    addiu a0, zero, 58
+    ori a1, zero, 0xffaa
+.org 0x800dfe28
+    addiu a0, zero, 58
 .org 0x800dfeac
     addiu a0, zero, 58
-    ori a1, zero, 0xffbe
+    ori a1, zero, 0xffaa
 .org 0x800dfebc
     addiu a0, zero, 58
     ori a1, zero, 0xffd0

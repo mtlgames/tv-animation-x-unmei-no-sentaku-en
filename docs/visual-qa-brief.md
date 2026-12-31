@@ -60,7 +60,12 @@ Standing non-bugs, `ok`:
   Character Design (`S:0033`) and `SATOSHI TAZAKI` in Illustration (`S:0102`); both are normalized to `Satoshi Tasaki`;
 - Staff roll final copyright (`S:019D` / `S:019E`): per `docs/polish.md`, `(C)CLAMP/Kadokawa Shoten/` and
   `TV "X" Production Committee  (C)BANDAI 2002` run across the last two rows so the blank spacer `S:019C` stays intact
-  and "TV" + full "Production Committee" fit within the 48-character line limit without abbreviating.
+  and "TV" + full "Production Committee" fit within the 48-character line limit without abbreviating;
+- `view_lessons/sheet_4` (`viewer.lua` synthetic 480i pause-menu hook): `viewer.lua` invokes the 240p tutorial lesson
+  overlay while the 480i `NEXT / CONTENTS / EXIT` menu is open, causing the top button pill to appear at `y=156` behind
+  line 1 on **both** `tour_jp/view_lessons/sheet_4.png` and `tour/view_lessons/sheet_4.png`. In live 240p tutorial
+  gameplay (verified by playtest on all four lessons), line 1 (`0xffaa`) sits cleanly above the button pill with zero
+  overlap, matching the original Japanese game.
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:

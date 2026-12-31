@@ -27,19 +27,49 @@ def run(*cmd):
         sys.exit(f"{cmd[0]} failed ({r.returncode}):\n{r.stdout[-2000:]}{r.stderr[-2000:]}")
 
 
-def verify_identity(image):
-    """mkpsxiso writes both tracks into a single raw BIN."""
+def split_tracks(image, cue):
+    """Split mkpsxiso's combined BIN into Redump-layout Track 1 (.bin) and Track 2 (_track2.bin)."""
     tracks = sorted((ROOT / "rom").glob("*(Track ?).bin"))
     if len(tracks) != 2:
         raise ValueError("expected two original tracks")
-    with image.open("rb") as new:
-        for track in tracks:
-            with track.open("rb") as old:
-                while chunk := old.read(1 << 24):
-                    if new.read(len(chunk)) != chunk:
-                        raise ValueError(f"{track.name} differs before {old.tell():#x}")
+    t2_orig = tracks[1]
+    t2_size = t2_orig.stat().st_size
+    total = image.stat().st_size
+    if total <= t2_size:
+        raise ValueError(f"{image.name} smaller than Track 2 ({total} <= {t2_size})")
+    t1_size = total - t2_size
+    t2_out = image.with_name(f"{image.stem}_track2.bin")
+    with image.open("r+b") as full, t2_orig.open("rb") as orig2, t2_out.open("wb") as out2:
+        full.seek(t1_size)
+        while chunk := full.read(1 << 24):
+            if chunk != orig2.read(len(chunk)):
+                raise ValueError("Track 2 differs from the original dump")
+            out2.write(chunk)
+        full.truncate(t1_size)
+    cue.write_text(
+        f'FILE "{image.name}" BINARY\r\n'
+        f'  TRACK 01 MODE2/2352\r\n'
+        f'    INDEX 01 00:00:00\r\n'
+        f'FILE "{t2_out.name}" BINARY\r\n'
+        f'  TRACK 02 AUDIO\r\n'
+        f'    INDEX 00 00:00:00\r\n'
+        f'    INDEX 01 00:02:00\r\n',
+        encoding="utf8",
+        newline="",
+    )
+
+
+def verify_identity(image):
+    """Compare rebuilt Track 1 (and Track 2, already verified by split_tracks) with the original dump."""
+    tracks = sorted((ROOT / "rom").glob("*(Track ?).bin"))
+    if len(tracks) != 2:
+        raise ValueError("expected two original tracks")
+    with image.open("rb") as new, tracks[0].open("rb") as old:
+        while chunk := old.read(1 << 24):
+            if new.read(len(chunk)) != chunk:
+                raise ValueError(f"{tracks[0].name} differs before {old.tell():#x}")
         if new.read(1):
-            raise ValueError("unexpected data after Track 2")
+            raise ValueError("unexpected data after Track 1")
     print("Both tracks are byte-identical to the original dump.")
 
 
@@ -73,6 +103,7 @@ def build(name="x_en", patch=True, mode="english"):
     archive.repack(tree, assets)
     run(MKPSXISO, "-y", "-o", f"build/{name}.bin", "-c", f"build/{name}.cue", disc / "layout.xml")
     cue = ROOT / "build" / f"{name}.cue"
+    split_tracks(cue.with_suffix(".bin"), cue)
     if not patch:
         verify_identity(cue.with_suffix(".bin"))
     return cue

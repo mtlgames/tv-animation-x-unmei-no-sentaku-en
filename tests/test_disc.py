@@ -28,6 +28,8 @@ def test_identity():
         assert hashlib.sha1((tree / archive.EXE).read_bytes()).hexdigest() == "74f35f5be5b79e9003ed02b9bf32f042d1711e31"
     finally:
         out.unlink(missing_ok=True)
+        out.with_name(f"{out.stem}_track2.bin").unlink(missing_ok=True)
+        out.with_suffix(".cue").unlink(missing_ok=True)
 
 
 @pytest.fixture
