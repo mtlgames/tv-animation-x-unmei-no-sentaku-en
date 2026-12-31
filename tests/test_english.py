@@ -20,7 +20,7 @@ def test_font(width):
         assert not cell[:, -1].any()  # room for shadow even on the widest letter
 
 
-@pytest.mark.parametrize("mode", ["markers", "glyphs"])
+@pytest.mark.parametrize("mode", ["markers", "glyphs", "english"])
 def test_packed(mode):
     rows = english.script(mode)
     for group in ("c_msg", "t_msg"):
@@ -41,9 +41,9 @@ def test_packed(mode):
     for row, address in zip(rows["staff"], struct.unpack_from("<415I", data, size)):
         assert address == english.BASE + english.POOL + pos
         end = data.index(255, pos, size)
-        assert "".join("{tab}" if i == 254 else words[i] for i in data[pos:end]) == row["en"]
+        assert "".join("{tab}" if i == 254 else words[i] for i in data[pos:end]) == row["en"].replace(english.MERGED, "")
         pos = end + 1
-    assert len(english.full(rows["save_title"][0]["en"]).encode("shift_jis")) == 50
+    assert len(english.full(rows["save_title"][0]["en"]).encode("shift_jis")) <= 50  # LIMIT["card"] full-width letters
     if mode == "glyphs":
         for group in ("c_msg", "t_msg", "staff"):
             text = "".join(r["en"] for r in rows[group])

@@ -6,6 +6,7 @@
     python -X utf8 build.py --identity   -> build/identity.cue, verified against both original tracks
 """
 import argparse
+import hashlib
 import shutil
 import subprocess
 import sys
@@ -55,6 +56,12 @@ def build(name="x_en", patch=True, mode="english"):
     tree, assets = ROOT / disc / "tree", ROOT / disc / "assets"
     archive.unpack(tree, assets)
     if patch:
+        # Every hook site is at a fixed address: refuse to patch anything but the original code.
+        for path, sha1 in ((tree / "SLPS_034.59", "74f35f5be5b79e9003ed02b9bf32f042d1711e31"),
+                           (next(assets.glob("????_1_PFM.B")), "0d55823eadffb0a6ae423000ba75d3308cc6f3ec"),
+                           (next(assets.glob("????_1_PFS.B")), "7030faa4feb86a26cbd9101f3f2cacc755bbe8ee")):
+            if hashlib.sha1(path.read_bytes()).hexdigest() != sha1:
+                sys.exit(f"{path.name}: not the original bytes")
         import english
         english.insert(tree, assets, mode)
         if mode == "english":

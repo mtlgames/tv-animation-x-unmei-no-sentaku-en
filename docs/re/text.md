@@ -42,7 +42,7 @@ The original formats below still apply to extraction. For insertion use `tools/e
 
 `python -X utf8 tools/markers.py check` builds separate marker and glyph discs, runs cold boots and checks the logged IDs plus expected foreground pixels for all nonempty C/T/S rows. The Direct Key header is sampled at C:0000. `LESSONS=1` reuses the menu draw site for the topic prompt and the actual lesson renderer, including all 13 switch cases and both states of the charge lesson. It does not simulate every input sequence. The two-column and single-column staff layouts are paged through the real drawer. A separate cold boot exercises the normal rolling credits. The BIOS check samples the title edges and checks the full saved string. Proofs are local under `work/qa/{markers,glyphs}/`.
 
-`python -X utf8 tools/markers.py verify` rechecks existing captures. `python -X utf8 tools/markers.py english` exports the actual translated rows and runs the same width gate against those measurements. `python -X utf8 build.py --english` requires populated translations. Normal builds currently use markers. The width gate covers extracted rows, not bitmap labels, subtitles, or other undiscovered text.
+`python -X utf8 tools/markers.py verify` rechecks existing captures. `python -X utf8 tools/markers.py english` exports the actual translated rows and runs the same width gate against those measurements. `python -X utf8 build.py` builds the English disc (`--markers` for markers). The width gate covers extracted rows, not bitmap labels, subtitles, or other undiscovered text.
 
 ## 1. Shared `.MSG` engine (`0_C.MSG` and `2_T.MSG`)
 

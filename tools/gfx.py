@@ -29,7 +29,7 @@ BLANK = [f"G:0_LD{side}{n:X}.D#04" for side in "01" for n in range(11)] + ["G:0_
 
 @lru_cache(None)
 def font(name, size):
-    return ImageFont.truetype(str(ROOT / "fonts" / FONTS[name]), size)
+    return ImageFont.truetype(str(ROOT / "fonts" / FONTS[name]), size, layout_engine=ImageFont.Layout.BASIC)
 
 
 def ink(text, name, size, squeeze=1.0):

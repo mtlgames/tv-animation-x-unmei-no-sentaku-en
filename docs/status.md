@@ -5,6 +5,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 8. QA in the emulator: next (Phase 7 passed 2026-12-31). `build.py` now makes the full English disc.
 - **Done:**
   - Phase 7 passed 2026-12-31: English text, 237 pictures and 21 movie subtitles in the default build (`docs/re/media.md` §Subtitle hook); `tools/romcheck.py` gates what may change. All 27 warp states regenerated (28/28 with the save); all 21 cues shot and read; battle by buttons matches the original disc; menus reload after a battle.
+  - Phase 7 review fixes (2026-12-31): `tools/check.py` now runs tests, lint, box gate, build and `romcheck.py`; `romcheck.py` lists the exact 52 archive members and the overlay byte ranges; `build.py` checks the three patched binaries' SHA-1 first. Phase 7 check exits 0, disc unchanged. Not done (Minor): ending movie under `--debugger`, `FlushCache`.
   - Phase 0 (setup) passed 2026-12-30: repo wired, emulator/BIOS/mkpsxiso/armips/xdelta3 fetched, `emu.py --selfcheck` passed, `tools/routes/boot.txt` reaches the title screen, disc unpack+repack byte-identical (`tests/test_disc.py`).
   - Phase 1 (research and recon) passed 2026-12-30:
     - `docs/re/disc.md`, `docs/re/text.md`, `docs/re/graphics.md`, `docs/re/media.md`, `glossary.md` complete and verified.
