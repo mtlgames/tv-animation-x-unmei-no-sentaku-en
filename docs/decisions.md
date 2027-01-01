@@ -17,6 +17,7 @@ D1-D8 are the owner's standing answers for unattended runs, given with the harne
 | D7 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` |
 | D8 | 2026-12-30 | Publishing | - | Stop at a built and verified release zip: never `gh release create`, never change the repo's visibility |
 | D12 | 2027-01-01 | Spoken tutorial lines (both guides) | subtitle, leave (D11) | Subtitle them, drawn at run time. Win, clear, ending-still and gallery clips stay as in D11 |
+| D13 | 2027-01-01 | Publishing the rebuilt release | publish the old v1.0, build v1.1 | Ship the new build as v1.0 (the earlier zip was never published), skip the full re-tour, publish it, then clean up. Lifts D8's ban on `gh release create` for v1.0 only; the repo's visibility is still the owner's call |
 
 Defaults the agent picked on its own, for the owner to overrule:
 
