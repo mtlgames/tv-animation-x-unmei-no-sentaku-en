@@ -1,0 +1,87 @@
+id	speaker	jp	en
+V:0:00:0	Seiichiro	それでは、操作の説明をいたしましょう。	Now then, let me explain the controls.
+V:0:00:1	Seiichiro	説明を先に進めるときは、○ボタンです。	To move on to the next explanation, press the Circle button.
+V:0:00:2	Seiichiro	説明項目を選ぶときは、△ボタンです。	To choose a topic, press the Triangle button.
+V:0:00:3	Seiichiro	操作説明自体を終わるときには、スタートボタンを押してください。	To end the tutorial altogether, please press the START button.
+V:0:00:4	Seiichiro	それでは、ゆっくり理解していきましょう。	Now then, let's take it nice and slow.
+V:0:01:0	Seiichiro	それでは、移動の説明です。	Now, let me explain how to move.
+V:0:01:1	Seiichiro	移動は、方向キーで移動します。	You move with the D-pad.
+V:0:02:0	Seiichiro	それでは、ダッシュの説明です。	Now, let me explain dashing.
+V:0:02:1	Seiichiro	移動したい方向とダッシュボタンを押すと、ノーマルダッシュです。	Press a direction and the Dash button together to do a Normal Dash.
+V:0:02:2	Seiichiro	行きたい方向に素早く動けます。	It moves you quickly in the direction you want.
+V:0:03:0	Seiichiro	移動方向を入れないでダッシュボタンを押すと、クイックダッシュです。	Press the Dash button without a direction to do a Quick Dash.
+V:0:03:1	Seiichiro	自動的に相手のいる方へ向かいます。	It takes you toward your opponent automatically.
+V:0:04:0	Seiichiro	スライドダッシュボタンを押すと、スライドダッシュです。	Press the Slide Dash button to do a Slide Dash.
+V:0:04:1	Seiichiro	弧を描くように素早く移動するので、避けることができます。	You move quickly in an arc, so you can dodge.
+V:0:05:0	Seiichiro	それでは、攻撃の説明です。	Now, let me explain attacking.
+V:0:05:1	Seiichiro	弱攻撃ボタン、強攻撃ボタンで行います。	You attack with the Light Attack and Strong Attack buttons.
+V:0:05:2	Seiichiro	攻撃は相手との距離によって技が変わります。	Your attacks change depending on your distance from your opponent.
+V:0:05:3	Seiichiro	基本的には近いと打撃で、遠いと超能力で攻撃します。	Basically, you strike up close and use psychic powers from farther away.
+V:0:06:0	Seiichiro	それでは、超能力技の説明です。	Now, let me explain Psychic Techniques.
+V:0:06:1	Seiichiro	超能力技は、画面横にあるサイキックゲージを使います。	Psychic Techniques use the PSY Gauge at the side of the screen.
+V:0:06:2	Seiichiro	サイキックゲージは、何もしないと回復していきます。	The PSY Gauge recovers over time if you do nothing.
+V:0:06:3	Seiichiro	超能力技は、皆さん一人一人特徴があって、サイキックゲージの消費量は技によって違います。	Everyone's Psychic Techniques are unique, and each one uses a different amount of the PSY Gauge.
+V:0:06:4	Seiichiro	サイキックゲージに注意しつつ、強力な超能力技で戦いを勝ち抜いてください。	Keep an eye on the PSY Gauge, and fight your way to victory with powerful Psychic Techniques.
+V:0:07:0	Seiichiro	これらの攻撃は、決められた連続タイミングで押すことで、隙のない連続攻撃を行います。	Press the buttons with the right timing to chain these attacks without any gaps.
+V:0:08:0	Seiichiro	それでは、ガードの説明です。	Now, let me explain guarding.
+V:0:08:1	Seiichiro	ガードはガードボタンで行います。	You guard with the Guard button.
+V:0:08:2	Seiichiro	ガードボタンを押すと、ノーマルガードです。	Press the Guard button to do a Normal Guard.
+V:0:08:3	Seiichiro	打撃の攻撃を防いでくれますが、投げや超能力技は防げません。	It blocks strikes, but it can't stop throws or Psychic Techniques.
+V:0:09:0	Seiichiro	バリアガードボタンを押すと、バリアガードです。	Press the Barrier Guard button to do a Barrier Guard.
+V:0:09:1	Seiichiro	これで全ての攻撃をガードできますが、サイキックゲージを消費しますので注意してください。	This blocks every attack, but please be careful, as it costs PSY Gauge.
+V:0:10:0	Seiichiro	相手に吹き飛ばされたときに、バリアガードボタンを押すと、回避バリアが使えます。	Press the Barrier Guard button when you're sent flying, and you can use the Retreat Barrier.
+V:0:10:1	Seiichiro	サイキックゲージを消費しますが、これで相手の連続攻撃を防ぐことができます。	It costs PSY Gauge, but it lets you stop your opponent's combo.
+V:0:11:0	Seiichiro	それでは、つかみ攻撃の説明です。	Now, let me explain grab attacks.
+V:0:11:1	Seiichiro	相手の至近距離で強攻撃ボタンプラス弱攻撃ボタンで相手をつかむ攻撃ができます。	Right next to your opponent, press Strong Attack and Light Attack together to grab them.
+V:0:12:0	Seiichiro	それでは、特殊な技の説明をします。上手に使うことで、戦いを有利に進められるでしょう。	Now, let me explain some special moves. Use them well, and you'll have the upper hand.
+V:0:12:1	Seiichiro	1つ目は、バリアを打ち破る攻撃、バリアブレイクです。	The first is Barrier Break, an attack to break through barriers.
+V:0:12:2	Seiichiro	相手の至近距離で、方向キープラス強攻撃です。	Right next to your opponent, press a direction and Strong Attack together.
+V:0:12:3	Seiichiro	サイキックゲージを消費しますが、完全防御のバリアを壊せる唯一の攻撃です。	It costs PSY Gauge, but it's the only attack that can break a barrier's perfect defense.
+V:0:13:0	Seiichiro	2つ目は、ダウンから起き上がるときに攻撃するサイキックインパルスです。	The second is Psychic Impulse, an attack you make as you get up from being knocked down.
+V:0:13:1	Seiichiro	ダウンしているときに攻撃ボタンを連打します。	While you're down, press the attack buttons rapidly.
+V:0:13:2	Seiichiro	サイキックゲージは25%消費しますが、周囲にフィールドを作って接近している相手を攻撃します。	It uses 25% of the PSY Gauge, but it creates a field around you that hits nearby opponents.
+V:0:13:3	Seiichiro	以上で、操作説明は終わりです。それでは、頑張ってくださいね。	That's the end of the tutorial. Well then, good luck out there.
+V:0:13:4	Seiichiro	ボタンは標準設定で説明していますので、注意してくださいね。	These explanations use the default button settings, so please keep that in mind.
+V:1:00:0	Satsuki	操作の説明をするわ。	I'll explain the controls.
+V:1:00:1	Satsuki	○ボタンで説明を先に進めるわ。	Circle moves on to the next explanation.
+V:1:00:2	Satsuki	△ボタンで説明項目を選べるから。	Triangle lets you choose a topic.
+V:1:00:3	Satsuki	操作説明自体を終わるときにはスタートボタンよ。	START ends the tutorial altogether.
+V:1:00:4	Satsuki	ゆっくり理解していって。	Take your time with it.
+V:1:01:0	Satsuki	それでは、移動の説明。	Now, movement.
+V:1:01:1	Satsuki	移動は方向キーで移動よ。	You move with the D-pad.
+V:1:02:0	Satsuki	それでは、ダッシュの説明。	Now, dashing.
+V:1:02:1	Satsuki	移動したい方向とダッシュボタンを押すと、ノーマルダッシュ。	Press a direction and the Dash button for a Normal Dash.
+V:1:02:2	Satsuki	行きたい方向に素早く動けるわ。	It gets you where you want to go, fast.
+V:1:03:0	Satsuki	移動方向を入れないでダッシュボタンを押すと、クイックダッシュ。	Press the Dash button with no direction for a Quick Dash.
+V:1:03:1	Satsuki	自動的に相手のいる方へ向かうわ。	It takes you toward your opponent automatically.
+V:1:04:0	Satsuki	スライドダッシュボタンを押すと、スライドダッシュ。	For a Slide Dash, press the Slide Dash button.
+V:1:04:1	Satsuki	弧を描くように素早く移動。素早く避けられるわ。	You move quickly in an arc. It's a fast way to dodge.
+V:1:05:0	Satsuki	それでは、攻撃の説明。	Now, attacking.
+V:1:05:1	Satsuki	弱攻撃ボタン、強攻撃ボタンで攻撃できるわ。	Attack with the Light Attack and Strong Attack buttons.
+V:1:05:2	Satsuki	攻撃は相手との距離によって技が変わるわ。	Your attacks change with your distance from the opponent.
+V:1:05:3	Satsuki	基本的に、近いと打撃、遠いと超能力で攻撃よ。	Basically, it's strikes up close and psychic powers from afar.
+V:1:06:0	Satsuki	それでは、超能力技の説明。	Now, Psychic Techniques.
+V:1:06:1	Satsuki	超能力技は、画面横にあるサイキックゲージを使うわ。	Psychic Techniques use the PSY Gauge at the side of the screen.
+V:1:06:2	Satsuki	サイキックゲージは何もしないと回復する。	Do nothing, and the PSY Gauge recovers.
+V:1:06:3	Satsuki	超能力技は一人一人特徴があって、サイキックゲージの消費量は技によって違うわ。	Everyone's Psychic Techniques are different. How much PSY Gauge they use depends on the move.
+V:1:06:4	Satsuki	サイキックゲージに注意しつつ、強力な超能力技で戦いに勝つのね。	Watch your PSY Gauge, and win with powerful Psychic Techniques.
+V:1:07:0	Satsuki	これらの攻撃は、決められた連続タイミングで押すことで、隙のない連続攻撃を行えるから覚えておいて。	Time your button presses to chain these attacks without gaps. Remember that.
+V:1:08:0	Satsuki	それでは、ガードの説明。	Now, guarding.
+V:1:08:1	Satsuki	ガードはガードボタンで行うわ。	You guard with the Guard button.
+V:1:08:2	Satsuki	ガードボタンを押すと、ノーマルガード。	Press the Guard button for a Normal Guard.
+V:1:08:3	Satsuki	打撃の攻撃を防いでくれる。でも、投げや超能力技は防げないわ。	It blocks strikes. But it won't stop throws or Psychic Techniques.
+V:1:09:0	Satsuki	バリアガードボタンを押すと、バリアガード。	For a Barrier Guard, press the Barrier Guard button.
+V:1:09:1	Satsuki	これで全ての攻撃をガードできるわ。サイキックゲージを消費するから注意して。	This blocks every attack. It costs PSY Gauge, so be careful.
+V:1:10:0	Satsuki	相手に吹き飛ばされたときに、バリアガードボタンを押すと、回避バリア。	Sent flying? Press the Barrier Guard button for a Retreat Barrier.
+V:1:10:1	Satsuki	サイキックゲージを消費するけど、これで相手の連続攻撃を防ぐことができるわ。	It costs PSY Gauge, but it lets you stop your opponent's combo.
+V:1:11:0	Satsuki	それでは、つかみ攻撃の説明。	Now, grab attacks.
+V:1:11:1	Satsuki	相手の至近距離で強攻撃ボタンプラス弱攻撃ボタンで相手をつかむ攻撃ができるわ。	Right next to your opponent, Strong Attack plus Light Attack grabs them.
+V:1:12:0	Satsuki	それでは、特殊な技の説明。上手に使うことで戦いを有利に進められるから。	Now, special moves. Use them well, and you'll have the upper hand.
+V:1:12:1	Satsuki	1つ目はバリアを打ち破る攻撃。バリアブレイク。	First, an attack that breaks through barriers. Barrier Break.
+V:1:12:2	Satsuki	相手の至近距離で、方向キープラス強攻撃を。	Right next to your opponent, press a direction plus Strong Attack.
+V:1:12:3	Satsuki	サイキックゲージを消費するけど、完全防御のバリアを壊せる唯一の攻撃よ。	It costs PSY Gauge, but it's the only attack that can break a barrier's perfect defense.
+V:1:13:0	Satsuki	2つ目はダウンから起き上がるときに攻撃するサイキックインパルス。	Second, Psychic Impulse. An attack you make as you get up from being knocked down.
+V:1:13:1	Satsuki	ダウンしているときに攻撃ボタンを連打して。	While you're down, mash the attack buttons.
+V:1:13:2	Satsuki	サイキックゲージは25%消費するけど、周囲にフィールドを作って接近している相手を攻撃するわ。	It uses 25% of the PSY Gauge, but it makes a field around you that hits nearby opponents.
+V:1:13:3	Satsuki	以上で操作説明は終わり。それじゃあね。	That's the end of the tutorial. See you.
+V:1:13:4	Satsuki	ボタンは標準設定で説明するから注意して。	These explanations use the default buttons. Keep that in mind.

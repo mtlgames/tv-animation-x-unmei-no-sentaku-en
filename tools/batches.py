@@ -35,6 +35,7 @@ from collections import Counter
 from pathlib import Path
 
 import english
+import subs
 
 ROOT = Path(__file__).resolve().parents[1]
 TL= ROOT / "work/tl"
@@ -147,10 +148,13 @@ def width(line, entry):
 
 
 def width_problems(entry, en):
-    """The encoder's own per-column limits (english.LIMIT) for script rows, 2 lines of 40 for movie subtitles."""
+    """The encoder's own per-column limits (english.LIMIT) for script rows, 2 lines of 40 for movie subtitles, the
+    build's own wrap for tutorial speech."""
     if entry["id"].startswith("F"):
         rows = en.split(NEWLINE)
         return [] if len(rows) <= 2 and max(map(len, rows)) <= 40 else ["over 2 lines of 40"]
+    if entry["id"].startswith("V"):
+        return [] if len(subs.wrap(en)) <= subs.VOICE_ROWS else [f"over {subs.VOICE_ROWS} rows of {subs.VOICE_MAX}"]
     if entry["id"][0] in "GHL":  # drawn as pictures: tools/gfx.py fails a label that doesn't fit
         return []
     try:

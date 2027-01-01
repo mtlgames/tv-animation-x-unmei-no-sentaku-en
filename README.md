@@ -13,19 +13,19 @@ memory card (`.mcd`) or screenshot helps most.
 
 | Part | Status |
 |---|---|
-| Ending FMVs (`ED_1.STR`, `ED_2.STR`) | Translated (runtime English subtitles) |
+| Ending FMVs (`ED_1.STR`, `ED_2.STR`) and the tutorial's spoken lines | Translated (runtime English subtitles) |
 | Menus, move names, tutorial, memory card dialogs, save title | Translated |
 | Title screen, mode cards, clear seals, command lists, graphics with text | Translated (all 237 Japanese-bearing graphics redrawn; `HANDYCAP` fixed to `HANDICAP`) |
 | Credits roll | Translated (all 415 lines in English) |
 | Name entry | None in this game |
-| Opening song (*eX dream*) and short in-game voice clips (victory, clear, tutorial narration, gallery sound test) | Left in Japanese (no on-screen text box in original; see `docs/decisions.md` D11) |
+| Opening song (*eX dream*) and short in-game voice clips (victory, clear, ending stills, gallery sound test) | Left in Japanese (no on-screen text box in original; see `docs/decisions.md` D11) |
 
 Known issues:
 - None critical. See [Issues](../../issues) for player reports.
 - **Standing choices** (`docs/decisions.md` D9–D11): duplicated kanji+romaji names on battle loading screens and the
   staff roll are shown once in English; on the five Dragons of Earth gallery command lists, a very faint residual
   outline of the kanji 龍 (~6 brightness levels) remains behind the translucent table panel; voice clips outside the
-  two ending movies remain unsubtitled; one line in `ED_1.STR` (`F:1:04`, "20 parfaits") transcribes a partially
+  two ending movies and the tutorial remain unsubtitled; one line in `ED_1.STR` (`F:1:04`, "20 parfaits") transcribes a partially
   mumbled word.
 - **Cold boot required:** do not load savestates made on the Japanese disc (or an older patch version) into the
   patched disc; start from a cold boot or a PlayStation memory card (`.mcd`).

@@ -14,7 +14,7 @@ TUTORIAL = ("menu", "topic", *["button"]*6, "psy", "psy", *["lesson"]*4,
             "button", "button", "down", "down", "near", "near",
             "button", "button", "down", "down")
 LIMIT = dict(move=24, header=24, menu=24, topic=26, button=13, psy=20, lesson=37,
-             down=16, near=16, staff=48, left=24, right=24, card=25)
+             down=16, near=16, staff=48, left=24, right=24, card=25, voice=36)
 # The disc credits each name twice, romaji then kanji. English uses the first row; this blanks the second.
 MERGED = "{merged}"
 
@@ -90,16 +90,16 @@ def script(mode):
     return result
 
 
-def msg(rows):
+def msg(rows, size=2048):
     data = bytearray(2 + 2 * len(rows))
     struct.pack_into("<H", data, 0, len(rows))
     for i, row in enumerate(rows):
         struct.pack_into("<H", data, 2 + 2*i, len(data) - 2)
         data.extend(ASCII.index(c) for c in row["en"])
         data.append(255)
-    if len(data) > 2048:
-        raise ValueError("MSG exceeds one sector")
-    return data.ljust(2048, b"\0")
+    if len(data) > size:
+        raise ValueError(f"MSG needs {len(data)} bytes, only {size} available")
+    return data.ljust(size, b"\0")
 
 
 def staff(rows):
@@ -174,7 +174,10 @@ def export_qa(out_dir=None):
                     print(key, g, src, en, sep="\t", file=f)
                     if g == "move":
                         print(key + "#2", "header", src, en, sep="\t", file=f)
-    import subs
+        import subs
+        for r in subs.voice_rows():
+            for n, en in enumerate(subs.wrap(r["en"]), 1):
+                print(r["id"] + (f"#{n}" if n > 1 else ""), "voice", r["jp"], en, sep="\t", file=f)
     with (out / "strings.tsv").open("w", encoding="utf8", newline="\n") as f:
         print("# id", "hex_id", sep="\t", file=f)
         for i, r in enumerate(rows["c_msg"]):
@@ -187,3 +190,6 @@ def export_qa(out_dir=None):
         for r in subs.rows():
             _, movie, idx = r["id"].split(":")
             print(r["id"], f"{0x50000 + int(movie) * 0x100 + int(idx):05X}", sep="\t", file=f)
+        for i, r in enumerate(subs.voice_rows()):
+            if r["id"][4:] not in subs.UNPLAYED:
+                print(r["id"], f"{0x60000 + i:05X}", sep="\t", file=f)

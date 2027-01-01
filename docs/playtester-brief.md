@@ -42,7 +42,7 @@ calls as the command that makes it.
 - **Standing non-bugs (do NOT report as issues):**
   - D9: Single English name on loading screens and staff roll (duplicate row blanked).
   - D10: Very faint residual kanji 龍 (~6 brightness levels) behind the white table panel on Earth command lists.
-  - D11: Unsubtitled Japanese voice clips outside the two ending FMVs (`ED_1.STR` / `ED_2.STR`).
+  - D11, D12: Unsubtitled Japanese voice clips outside the two ending FMVs (`ED_1.STR` / `ED_2.STR`) and the tutorial.
   - Original unmodified English UI art (`THE SELECTION OF THE DESTINY`, `TYPICAL TECHNIQUES`, `PRESS START button`, `KAMUI`, etc.) and 480i interlaced scanline alternation.
 
 ## Watch for (each shot)

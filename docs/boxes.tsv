@@ -12,3 +12,4 @@ staff	none	48	work/qa/markers/staff/sr_000_009.png	Single line x20..595, 12px le
 left	none	24	work/qa/markers/staff/sr_000_009.png	Before tab x20..307, 12px gutter
 right	none	24	work/qa/markers/staff/sr_000_009.png	After tab x320..607, 12px letters
 card	px	25	work/qa/markers/bios/final.png	BIOS x~68..467, 25 fullwidth 16px cells. Encoder enforces 50 Shift-JIS bytes.
+voice	self	36	work/qa/voice/boxes.png	Spoken tutorial lines (no Japanese box; the build wraps the English), up to three rows centred on x131 (gauge to portrait), tops y136/152/168, 6px, black outline

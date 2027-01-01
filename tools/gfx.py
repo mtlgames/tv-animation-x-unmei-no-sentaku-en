@@ -229,8 +229,9 @@ def draw(key, orig, text, pal):
 
 
 # Tutorial button plates, all one pill 73 px wide: per row, the columns where dark rim, middle tone and fill begin.
-PILL = [(5, 36, 36), (3, 6, 36), (2, 3, 5), (1, 2, 3), (1, 2, 3), *[(1, 1, 2)] * 5, (1, 2, 3), (1, 2, 3), (2, 3, 5),
-        (3, 6, 36), (5, 36, 36)]
+# 37 = none in that row.
+PILL = [(5, 37, 37), (3, 6, 37), (2, 3, 5), (1, 2, 3), (1, 2, 3), *[(1, 1, 2)] * 5, (1, 2, 3), (1, 2, 3), (2, 3, 5),
+        (3, 6, 37), (5, 37, 37)]
 
 
 def button(orig, text):

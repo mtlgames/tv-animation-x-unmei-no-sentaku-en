@@ -47,20 +47,19 @@ Tested end-to-end in **PCSX-Redux** (with Japanese BIOS `SCPH-5500`).
 
 | Part | Status |
 |---|---|
-| Ending FMVs (`ED_1.STR`, `ED_2.STR`) | Translated (runtime English subtitles) |
+| Ending FMVs (`ED_1.STR`, `ED_2.STR`) and the tutorial's spoken lines | Translated (runtime English subtitles) |
 | Menus, move names, tutorial, memory card dialogs, save title | Translated |
 | Title screen, mode cards, clear seals, command lists, graphics with text | Translated (all 237 Japanese-bearing graphics redrawn; `HANDYCAP` fixed to `HANDICAP`) |
 | Credits roll | Translated (all 415 lines in English) |
 | Name entry | None in this game |
-| Opening song (*eX dream*) and short in-game voice clips (victory, clear, tutorial narration, gallery sound test) | Left in Japanese (no on-screen text box in original) |
+| Opening song (*eX dream*) and short in-game voice clips (victory, clear, ending stills, gallery sound test) | Left in Japanese (no on-screen text box in original) |
 
 ## Known issues and notes
 
 - Duplicated kanji+romaji names on battle loading screens and the staff roll are shown once in English.
 - On the five Dragons of Earth gallery command lists, a very faint residual outline of the kanji 龍 (~6 brightness
   levels) remains behind the translucent table panel.
-- Spoken voice clips outside the two ending FMVs remain unsubtitled; tutorial instructions are fully translated in
-  the on-screen captions.
+- Spoken voice clips outside the two ending FMVs and the tutorial remain unsubtitled.
 - One line in the Dragons of Heaven ending FMV ("20 parfaits") transcribes a partially mumbled word.
 - Found a bug? Report it at https://github.com/mtlgames/tv-animation-x-unmei-no-sentaku-en/issues (attaching a `.mcd`
   memory card or screenshot helps most).

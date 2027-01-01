@@ -410,7 +410,7 @@ local TOURS = {
       elseif st == 4 and n >= wait then
         snap("tut_load")
         st = 5; wait = 0
-      elseif st == 5 and peek(OVL_CUR) == 1 and peek16(G_MODE) == 0x12 then
+      elseif st == 5 and not VOICES and peek(OVL_CUR) == 1 and peek16(G_MODE) == 0x12 then  -- VOICES=1: let it talk
         if wait == 0 then wait = n + 120 end
         if n >= wait then
           snap("tut_intro")

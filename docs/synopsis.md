@@ -31,3 +31,10 @@ both.
 
 ## Staff roll
 scripts: staff.json
+
+## Tutorial speech
+scripts: voices.tsv
+
+The guide's spoken lines, shown as subtitles: the same 43 lines by Seiichiro (`V:0`, polite) and Satsuki (`V:1`, flat and
+terse). `V:guide:bank:program`; bank 0 is the introduction, banks 1 to 13 are the lessons. The build wraps them: at most
+three rows of 36 letters.

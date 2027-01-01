@@ -241,6 +241,16 @@ def build_cases(is_en: bool) -> dict[str, dict]:
         }
     # EN-only captures (runtime subtitle hook + English BIOS card title)
     if is_en:
+        for guide, name in enumerate(("satsuki", "seiichiro")):
+            cases[f"voices_{name}"] = {
+                "emu": ["--script", "tools/debug/tour_helper.lua", "--script", "tools/debug/voice_log.lua",
+                        "--var", "TOUR='tutorial_flow'", "--var", f"GUIDE={guide}", "--var", "VOICES=1",
+                        "--var", "COVER=1", "--frames", "18600"],
+                "glob": "voice_*.png",
+                "max_tiles": 4,
+                "cover": True,
+                "timeout": 900,
+            }
         cases["subs_heaven"] = {
             "emu": ["--script", "tools/debug/warp.lua", "--script", "tools/debug/subs_shots.lua",
                     "--var", "SCENE='ending_heaven'", "--var", "COVER=1", "--frames", "9800"],
@@ -272,7 +282,7 @@ def case_key(rom_sha: str, name: str, spec: dict) -> str:
     h.update(name.encode())
     h.update(repr(spec).encode())
     for p in ("tools/debug/tour_helper.lua", "tools/debug/viewer.lua",
-              "tools/debug/warp.lua", "tools/debug/subs_shots.lua"):
+              "tools/debug/warp.lua", "tools/debug/subs_shots.lua", "tools/debug/voice_log.lua"):
         h.update((ROOT / p).read_bytes())
     return h.hexdigest()[:16]
 

@@ -22,4 +22,4 @@ def test_script_edited_after_the_story_pass_is_noticed(tmp_path, monkeypatch):
     assert batches.unreviewed(manifest) == ["01_movie_endings.txt"]
 
     manifest.write_text("".join(rows[:-1]), encoding="utf8")
-    assert batches.unreviewed(manifest) == ["01_movie_endings.txt", "04_staff_roll.txt"]
+    assert batches.unreviewed(manifest) == ["01_movie_endings.txt", "05_tutorial_speech.txt"]

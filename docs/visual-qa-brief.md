@@ -47,8 +47,8 @@ Standing non-bugs, `ok`:
 - D10: on the Dragons of Earth gallery command lists (Fuma, Seishiro, Yuto, Nataku, Kusanagi), a very faint residual
   outline of the kanji 龍 (~6 brightness levels) remains behind the translucent white table panel in the upper-right
   corner; this is accepted per D10;
-- D11: spoken Japanese battle/victory/clear/ending-still/tutorial voice clips have no on-screen subtitles (only the two
-  ending FMVs ED_1.STR and ED_2.STR are subtitled);
+- D11, D12: spoken Japanese battle/victory/clear/ending-still voice clips have no on-screen subtitles (only the two
+  ending FMVs ED_1.STR and ED_2.STR and the tutorial's speech are subtitled);
 - PS1 480i interlaced display: single-field scanline alternation in PCSX-Redux captures is identical to the original disc;
 - Original unmodified English UI art: `THE SELECTION OF THE DESTINY`, `TYPICAL TECHNIQUES`, `PRESS START button`,
   `BATTLE`, `VS`, `GALLERY`, `OPTION`, `INTRODUCTION`, `COMMAND`, `SOUND`, `OPENING`, `ENDING`, `SPECIAL`, `YES`/`NO`,

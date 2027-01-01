@@ -106,6 +106,7 @@ if VIEW == "c_msg" or VIEW == "t_msg" then
   L.on_exec(MSG_HOOK, function()
     local count = peek16(MSG_COUNT)
     if count == 0 then return end
+    if VIEW == "t_msg" and PCSX.getRegisters().GPR.n.a2 >= 24 then return end  -- a spoken line's row (asm/voices.asm)
     if VIEW == "t_msg" and not ready_frame and peek(OVL_CUR) == 1 then
       saw_msg_draw = true
       return
@@ -290,9 +291,8 @@ L.on_frame(function(n)
       end
       return
     end
-    local total = peek16(MSG_COUNT)
     local lo = START_ID or 0
-    local hi = math.min(END_ID or (total - 1), total - 1)
+    local hi = math.min(END_ID or 23, 23)  -- the rest are spoken lines, shot by voice_log.lua
     if LESSONS then hi = 15 end
     local id = lo + page
     if id > hi then

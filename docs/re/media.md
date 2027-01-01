@@ -34,12 +34,20 @@ All findings below are **verified** against the disc in `rom.sha1` (`work/disc-i
 | Idx | XA File | XCH File | Clips | Size | Content (verified by sample decoding) |
 |---:|---|---|---:|---:|---|
 | 0 | `BGM.XA` | `BGM.XCH` | 17 | 65.0 MB | Background music tracks (~86 s avg) |
-| 1 | `VT1.XA` | `VT1.XCH` | 43 | 4.5 MB | Tutorial spoken narration (Seiichiro Aoki; accompanies on-screen `2_T.MSG` & `2_TEACH.D`) |
+| 1 | `VT1.XA` | `VT1.XCH` | 43 | 4.5 MB | Unused early takes of the tutorial narration (Seiichiro Aoki). The game plays `4_TC0NN.V` instead: see below |
 | 2 | `VWIN.XA` | `VWIN.XCH` | 156 | 9.9 MB | Post-battle victory/taunt lines (11 fighters, ~1.5–4.9 s each; no on-screen text box in original) |
-| 3 | `VT2.XA` | `VT2.XCH` | 43 | 4.3 MB | Tutorial spoken narration (Satsuki Yatoji; accompanies on-screen `2_T.MSG` & `2_TEACH.D`) |
+| 3 | `VT2.XA` | `VT2.XCH` | 43 | 4.3 MB | Unused early takes of the tutorial narration (Satsuki Yatoji). The game plays `4_TC1NN.V` instead |
 | 4 | `VSYS.XA` | `VSYS.XCH` | 62 | 3.3 MB | Short system/menu/character-select voice calls (~0.6–1.1 s) |
 | 5 | `VCLR.XA` | `VCLR.XCH` | 15 | 1.7 MB | Battle-mode Clear screen voice lines (~2.4–3.7 s, played over `0_CL00.D`/`0_CL01.D` seal animation; e.g. *"封印は無事守りました"*, *"これで封印は一つ壊れたようだな"*) |
 | 6 | `VEND.XA` | `VEND.XCH` | 22 | 4.1 MB | Character ending voice lines (11 fighters × 2 clips, ~1.5–2.1 s, played over `0_E10..E1A.TIM` ending stills; e.g. *"余計な真似を"*, *"天の龍は滅びた"*) |
 | 7 | `VGYA.XA` | `VGYA.XCH` | 57 | 3.7 MB | Gallery voice clips (character sound test) |
+
+## Tutorial speech (`4_TCgNN.V`) and its subtitles (`tools/asm/voices.asm` + `tools/subs.py`)
+- The tutorial makes no XA request. Each lesson loads a VAB, `TC%03d` (`0x80024130`; guide 0 = Seiichiro, 1 = Satsuki; bank 00 introduction, 01..13 lessons), 43 samples a guide, one per program. **verified** (call trace, `tools/voices.py`).
+- Speech is effects 100..104 (programs 0..4) through `0x80025274`, which always keys SPU voice 1 (`0x8002534C`, `SsUtKeyOnV`). The normal effect player `0x800250F8` skips voice 1. **verified** (disassembly, call trace).
+- The played takes differ from the XA ones in the instructions: Retreat Barrier is the Barrier Guard button (XA: Guard), grabs are Strong + Light Attack (XA: Guard + Light Attack), and only Psychic Impulse names a cost (25%). `script/voices.tsv` follows the played samples (faster-whisper large-v3, two passes).
+- Renderer: the key-on hook notes the program; the end of every tutorial frame (`0x800DC24C`) draws the line with the game's `msg_draw` while voice 1's envelope (`0x1F801C1C`) is not zero, so there is no timing table and a skipped line vanishes with its voice. White pass plus four black diagonal passes for the outline.
+- The code and lines are in `2_T.MSG` (grown from 2 KB to 8 KB, on the heap); the stubs and state bytes use `msg_draw`'s dead divide checks (`0x80019EFC..0x80019F17`, `0x80019F48..0x80019F57`).
+- `tools/debug/voice_log.lua` shoots every line and logs the packet buffer's peak (`0xA220` of `0xB400` in a full run). A run with no buttons pressed plays 38 of a guide's 43 lines; programs 1..4 of bank 00 (the button hints) and program 4 of bank 13 (default settings) never key on. Speech is motion command `0x11` + program (handler `0x80012F14`), and `2_TEACH.MT` holds exactly those 38 (`0xCE4`..`0x18B8`), so the five are dead data. **verified** (both guides' full runs, file scan). They are translated all the same, and left out of the coverage list (`subs.UNPLAYED`).
 
 - **Note on unsubtitled XA voices:** Unlike the two full story FMVs (`ED_1.STR`, `ED_2.STR`), `VCLR.XA` (15 clips), `VEND.XA` (22 clips), `VWIN.XA` (156 clips), `VSYS.XA` (62), and `VGYA.XA` (57) are standard fighting-game Japanese voice clips without native subtitle boxes; only `ED_1.STR` and `ED_2.STR` are required under the skill's Voiced FMV rule (optional runtime subtitles for `VEND.XA`/`VCLR.XA` can be considered later if desired, without altering XA audio).
