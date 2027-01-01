@@ -422,11 +422,22 @@ local TOURS = {
         st = 7; wait = n + 180
       elseif st == 7 and n >= wait then
         snap("tut_lesson2")
+        st = 7.5
+      elseif st == 7.5 and peek(0x800E3A88) == 1 then  -- before this START is ignored
         L.press("start", 8)
-        st = 8; wait = n + 40
+        st = 8; wait = n + 60
       elseif st == 8 and n >= wait then
         snap("tut_menu")
-        L.stop()
+        L.press("down", 6)
+        st = 9; wait = n + 30
+      elseif st == 9 and n >= wait then
+        L.press("circle", 6)  -- CONTENTS: the topic list, five titles at a time
+        st = 10; wait = n + 60; idx = 0
+      elseif st == 10 and n >= wait then
+        snap(string.format("tut_topics_%d", idx))
+        idx = idx + 1
+        if idx == 16 then L.stop() end
+        L.press("down", 6); wait = n + 40
       end
     end,
   },

@@ -158,11 +158,11 @@ def build_cases(is_en: bool) -> dict[str, dict]:
             "glob": "s*.png",
         },
         "tutorial_satsuki": {
-            "emu": ["--script", "tools/debug/tour_helper.lua", "--var", "TOUR='tutorial_flow'", "--var", "GUIDE=0", "--frames", "4200"],
+            "emu": ["--script", "tools/debug/tour_helper.lua", "--var", "TOUR='tutorial_flow'", "--var", "GUIDE=0", "--frames", "5400"],
             "glob": "s*.png",
         },
         "tutorial_seiichiro": {
-            "emu": ["--script", "tools/debug/tour_helper.lua", "--var", "TOUR='tutorial_flow'", "--var", "GUIDE=1", "--frames", "4200"],
+            "emu": ["--script", "tools/debug/tour_helper.lua", "--var", "TOUR='tutorial_flow'", "--var", "GUIDE=1", "--frames", "5400"],
             "glob": "s*.png",
         },
         "clear_heaven": {

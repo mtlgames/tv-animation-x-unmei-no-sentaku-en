@@ -220,8 +220,8 @@ def draw(key, orig, text, pal):
     if pack == "2_TEACH.D":
         if h == 16 and w == 76:
             return button(orig, text)
-        if h == 12:
-            return layout(shape, text, "serif", 12, (0, 0, w, h - 2), "l", least=.68) * 215
+        if h == 12:  # topic titles: the game centres the whole picture, in the list and on the lesson banner
+            return layout(shape, text, "serif", 12, (0, 0, w, h - 2), least=.68) * 215
         if n == 43:
             return layout(shape, text, "serif", 14, (0, 0, w, h)) * 215
         return layout(shape, text, "bi", 13, (0, 0, w, h), pitch=11, least=.7) * 215
